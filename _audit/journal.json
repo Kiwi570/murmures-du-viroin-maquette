@@ -72,7 +72,7 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-12-16T20:03:37+01:00",
-          "fin": "",
+          "fin": "2026-12-16T20:03:49+01:00",
           "horloge": true
         },
         {
@@ -87,6 +87,27 @@
           "budget": 0,
           "debut": "2026-12-16T18:53:17+01:00",
           "fin": "2026-12-16T18:58:42+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "audit complet à la validation",
+          "budget": 45,
+          "debut": "2026-12-16T20:17:52+01:00",
+          "fin": "2026-12-16T20:39:53+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "analyse, bibliothèque et questions (suite)",
+          "budget": 0,
+          "debut": "2026-12-16T20:39:53+01:00",
+          "fin": "2026-12-16T20:39:53+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "analyse, bibliothèque et questions (suite)",
+          "budget": 0,
+          "debut": "2026-12-16T20:39:53+01:00",
+          "fin": "",
           "horloge": true
         }
       ],
@@ -117,8 +138,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 56,
-        "passes": 6,
-        "minutesDePasses": 36,
+        "passes": 7,
+        "minutesDePasses": 57,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -208,6 +229,19 @@
             "minutes": 2.1,
             "echecs": 0,
             "aRegarder": 5,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261216-201752-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-16T20:17:52+01:00",
+            "fin": "2026-12-16T20:39:14+01:00",
+            "minutes": 21.4,
+            "echecs": 0,
+            "aRegarder": 15,
             "statut": "complet",
             "parControle": {}
           }
