@@ -1,0 +1,17 @@
+{
+ "id": "20261216-200108-complet-cible-partiel",
+ "date": "2026-12-16T19:03:13.027Z",
+ "date_locale": "2026-12-16T20:03:13+01:00",
+ "niveau": "complet",
+ "pages": "/,/le-gite",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 5,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

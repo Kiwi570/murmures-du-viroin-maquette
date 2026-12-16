@@ -1,0 +1,1424 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "56 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "52 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Le gîte »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "151 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Tarifs et réservation »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "110 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Autour du gîte »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "59 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "113 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > a.pastille-mois > span.pastille-mois-nom:nth-of-type(1) « Décembre »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-accueil-texte.conteneur > p.ouv-intro.ouv-part:nth-of-type(2) « Une maison de brique, un verger qui descend jusqu’ »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "53 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "49 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Le gîte »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "143 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Tarifs et réservation »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "104 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Autour du gîte »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "56 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "107 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "53 × 40 px",
+      "etape": "mesures",
+      "page": "/autour-du-gite",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "49 × 40 px",
+      "etape": "mesures",
+      "page": "/autour-du-gite",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Le gîte »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "145 × 40 px",
+      "etape": "mesures",
+      "page": "/autour-du-gite",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Tarifs et réservation »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "105 × 40 px",
+      "etape": "mesures",
+      "page": "/autour-du-gite",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Autour du gîte »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "56 × 40 px",
+      "etape": "mesures",
+      "page": "/autour-du-gite",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "108 × 40 px",
+      "etape": "mesures",
+      "page": "/autour-du-gite",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "53 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "49 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Le gîte »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "143 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Tarifs et réservation »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "104 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Autour du gîte »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "56 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "107 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "56 × 40 px",
+      "etape": "mesures",
+      "page": "/le-gite",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "52 × 40 px",
+      "etape": "mesures",
+      "page": "/le-gite",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Le gîte »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "151 × 40 px",
+      "etape": "mesures",
+      "page": "/le-gite",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Tarifs et réservation »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "110 × 40 px",
+      "etape": "mesures",
+      "page": "/le-gite",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Autour du gîte »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "59 × 40 px",
+      "etape": "mesures",
+      "page": "/le-gite",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "113 × 40 px",
+      "etape": "mesures",
+      "page": "/le-gite",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/le-gite",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": ".lr-etiquette--simples",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.2 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-tarifs-texte > div.grand-prix.ouv-part > span.tampon.tampon-pose « Charges comprises »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case.est-aujourdhui:nth-of-type(16) « 16 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(19) « 19 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(20) « 20 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(21) « 21 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(22) « 22 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(23) « 23 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(24) « 24 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(25) « 25 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(26) « 26 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(27) « 27 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(29) « 29 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(30) « 30 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "43 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.demande-gauche > div.calendrier.cal-vu > div.cal-grille:nth-of-type(2) > button.cal-case:nth-of-type(31) « 31 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "53 × 40 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "49 × 40 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Le gîte »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "145 × 40 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Tarifs et réservation »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "105 × 40 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Autour du gîte »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "56 × 40 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "108 × 40 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.2 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.ouv-tarifs-texte > div.grand-prix.ouv-part > span.tampon « Charges comprises »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "page large de 401 px — largeurs : 320 à 760 px (12 largeurs)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "balayage 320–1920",
+      "mode": "normal",
+      "lieux": [
+        "balayage 320–1920 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut.ouv-accueil.ecran",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/le-gite",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut.ouv-page.ouv-gite",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "tarifs.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#a-pied « Tout le village à deux pas Garez la voiture : le r »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#debut > a.pastille-mois > span.pastille-mois-saison:nth-of-type(2) « Basse saison »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/autour-du-gite",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#fin « La farde d’accueil vous attend au gîte Nos plus be »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-contact-texte > p.ouv-info.ouv-part:nth-of-type(5) « Une place de parking privée, les autres voitures a »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#commerces « Tout ce qu’il faut, à deux pas Le détail et les ho »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#question > form.formulaire > p.mention-donnees:nth-of-type(1) « Vos coordonnées servent seulement à vous répondre. »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/le-gite",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#equipements « Tout est déjà là Il ne reste qu’à apporter un sac  »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/le-gite",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#fin « Les dates vous tentent ? Week-end dès 240 €, charg »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#saisons « Trois saisons, deux formules Basse saison 240 € le »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#demande « Demander vos dates Choisissez vos nuits dans le ca »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#conditions « Les conditions, en clair Paiement Caution Ménage A »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#question « Une question avant de réserver ? Appelez-nous ou é »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-tarifs-texte > div.grand-prix.ouv-part > span.tampon.tampon-pose « Charges comprises »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.ouv-tarifs-texte > div.grand-prix.ouv-part > span.tampon « Charges comprises »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 83 ms (différence 41 %) (films/retour-avant-1366.png)",
+      "etape": "films",
+      "page": "/le-gite",
+      "taille": "1366×768",
+      "mode": "retour avant",
+      "lieux": [
+        "1366×768 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour arrière : changement brusque",
+      "detail": "à 85 ms (différence 32 %) (films/retour-arrière-390.png)",
+      "etape": "films",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "retour arrière",
+      "lieux": [
+        "390×844 retour arrière"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 72 ms (différence 31 %) (films/retour-avant-390.png)",
+      "etape": "films",
+      "page": "/le-gite",
+      "taille": "390×844",
+      "mode": "retour avant",
+      "lieux": [
+        "390×844 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "roue : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "svg",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "film de l'ouverture /contact 1366×768",
+      "raison": "cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "bords de l’écran /autour-du-gite 1366×768",
+      "raison": "cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page (3 tentatives)",
+      "etape": "bords"
+    },
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 5,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1,
+    "mesures": 66,
+    "balayage": 5,
+    "films d’ouverture": 9,
+    "films de transition": 10,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 16,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 5,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 11,
+    "souris immobile": 2,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 6 étape(s) notée(s), 38 min de travail pour 55 min de budget, 154 min d’attente de l’utilisateur.",
+    "Journal : « aperçu de l'accueil en films (attente de la réponse notée à part) » 7 min pour 5 prévues.",
+    "Audit standard : étapes lourdes sur /, /autour-du-gite, /contact, /le-gite, /tarifs.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Ouverture / (1366×768) : 2594 ms depuis le premier octet",
+    "Ouverture /autour-du-gite (1366×768) : 2585 ms depuis le premier octet",
+    "Ouverture /le-gite (1366×768) : 2640 ms depuis le premier octet",
+    "Ouverture /tarifs (1366×768) : 2688 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2765 ms depuis le premier octet",
+    "Ouverture /autour-du-gite (390×844) : 2587 ms depuis le premier octet",
+    "film de l'ouverture /autour-du-gite 390×844 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /contact (390×844) : 2768 ms depuis le premier octet",
+    "Ouverture /le-gite (390×844) : 2691 ms depuis le premier octet",
+    "Ouverture /tarifs (390×844) : 2663 ms depuis le premier octet",
+    "film de l'ouverture /tarifs 390×844 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 382 images d’intro, 22 de voile et 111 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran / : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /autour-du-gite : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /le-gite : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /tarifs : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 293, tâche la plus longue 0 ms",
+    "Fluidité /autour-du-gite 1366×768 (molette) : 0 % d'images lentes sur 301, tâche la plus longue 0 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 176, tâche la plus longue 0 ms",
+    "Fluidité /le-gite 1366×768 (molette) : 0 % d'images lentes sur 278, tâche la plus longue 0 ms",
+    "Fluidité /tarifs 1366×768 (molette) : 0 % d'images lentes sur 173, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1419, tâche la plus longue 0 ms",
+    "Fluidité /autour-du-gite 390×844 (doigt) : 0 % d'images lentes sur 1328, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1413, tâche la plus longue 0 ms",
+    "Fluidité /le-gite 390×844 (doigt) : 0 % d'images lentes sur 1339, tâche la plus longue 0 ms",
+    "Fluidité /tarifs 390×844 (doigt) : 0 % d'images lentes sur 1347, tâche la plus longue 0 ms",
+    "mouvement / 1366×768 : 6 section(s) sur 7 bougent au défilement",
+    "mouvement /autour-du-gite 1366×768 : 5 section(s) sur 5 bougent au défilement",
+    "mouvement /contact 1366×768 : 3 section(s) sur 3 bougent au défilement",
+    "mouvement /le-gite 1366×768 : 6 section(s) sur 7 bougent au défilement",
+    "mouvement /tarifs 1366×768 : 5 section(s) sur 5 bougent au défilement",
+    "mouvement / 390×844 : 6 section(s) sur 7 bougent au défilement",
+    "mouvement /autour-du-gite 390×844 : 5 section(s) sur 5 bougent au défilement",
+    "mouvement /contact 390×844 : 3 section(s) sur 3 bougent au défilement",
+    "mouvement /le-gite 390×844 : 6 section(s) sur 7 bougent au défilement",
+    "mouvement /tarifs 390×844 : 5 section(s) sur 5 bougent au défilement",
+    "Vitesse / : 0.57 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /autour-du-gite : 0.30 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.27 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /le-gite : 0.25 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /tarifs : 0.37 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": []
+}

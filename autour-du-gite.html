@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Autour du gîte · Les Murmures du Viroin</title>
+<meta name="description" content="À pied, à vélo, en voiture : nature, musées, activités et producteurs autour de Treignes, avec les distances depuis le gîte.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://murmures-du-viroin-maquette.vercel.app/autour-du-gite">
+<style>:root{--fond:#FBFAF7;--texte:#1C2421;--voile-fond:#1E3A34;--ouverture-fond:#1E3A34;--menu-fond:#FBFAF7}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/petrona-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Petrona';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Petrona secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBFAF7">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Les Murmures du Viroin">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Autour du gîte · Les Murmures du Viroin">
+<meta property="og:description" content="À pied, à vélo, en voiture : nature, musées, activités et producteurs autour de Treignes, avec les distances depuis le gîte.">
+<meta property="og:url" content="https://murmures-du-viroin-maquette.vercel.app/autour-du-gite">
+<meta property="og:image" content="https://murmures-du-viroin-maquette.vercel.app/assets/partage/autour-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La vallée du Viroin vue des hauteurs">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Les Murmures du Viroin","description":"Gîte rural classé trois épis (Gîtes de Wallonie), au bord du Viroin, dans le parc naturel Viroin-Hermeton. Jusqu’à 9 personnes.","address":{"@type":"PostalAddress","streetAddress":"28 rue du Ternia","postalCode":"5670","addressLocality":"Treignes","addressRegion":"Namur","addressCountry":"BE"},"telephone":"+32 494 93 30 22","email":"lesmurmuresduviroin@gmail.com","petsAllowed":true,"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Accès direct à la rivière","value":true},{"@type":"LocationFeatureSpecification","name":"Wifi","value":true},{"@type":"LocationFeatureSpecification","name":"Garage pour vélos","value":true}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Autour du gîte</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Les Murmures du Viroin</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Gîte au bord du Viroin · Treignes</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Les Murmures du Viroin" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span>Les Murmures du Viroin</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/le-gite" data-libelle="Le gîte">Le gîte</a></li><li><a href="/tarifs" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li><a href="/autour-du-gite" data-libelle="Autour du gîte" aria-current="page">Autour du gîte</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/tarifs#demande" data-libelle="Tarifs et réservation">Demander vos dates</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/le-gite" class="menu-lien" data-libelle="Le gîte">Le gîte</a></li><li style="--i:2"><a href="/tarifs" class="menu-lien" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li style="--i:3"><a href="/autour-du-gite" class="menu-lien" data-libelle="Autour du gîte" aria-current="page">Autour du gîte</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+32494933022">Appeler +32 494 93 30 22</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-page ouv-autour" id="debut">
+  <div class="conteneur ouv-autour-texte">
+    <p class="ouv-surtitre ouv-part">Autour du gîte · parc naturel Viroin-Hermeton</p>
+    <h1 data-anime="gsap">Tout ce qui est à portée</h1>
+    <div class="ouv-autour-bas ouv-part">
+      <p class="masque-ecran-bas">Les distances viennent de nos propres trajets depuis le gîte. Choisissez un rayon, une envie, et partez.</p>
+      <p><a class="bouton" href="#lieux" data-action-principale data-sans-transition>Choisir une envie</a></p>
+      <p class="ouv-info" data-info-cle>37 boucles de randonnée · 4 musées dans le village · le train à vapeur d’avril à octobre</p>
+    </div>
+  </div>
+  <figure class="media ouv-autour-media" data-prioritaire data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/autour-ouverture-mobile-640.webp 640w, /assets/images/autour-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/autour-ouverture-1280.webp" srcset="/assets/images/autour-ouverture-640.webp 640w, /assets/images/autour-ouverture-1280.webp 1280w, /assets/images/autour-ouverture-1920.webp 1920w" sizes="100vw" alt="La vallée du Viroin vue des hauteurs d’Olloy, le village dans les forêts" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+</section>
+<section class="lieux conteneur" id="lieux">
+  <div class="lieux-tete">
+    <h2 data-anime="lignes">Nature, musées, sport</h2>
+    <div class="filtres" role="group" aria-label="Filtrer les lieux" data-filtres>
+      <div class="filtres-rangee"><button type="button" class="filtre" data-filtre-envie="" aria-pressed="true">Toutes les envies</button><button type="button" class="filtre" data-filtre-envie="nature" aria-pressed="false">Nature</button><button type="button" class="filtre" data-filtre-envie="musees" aria-pressed="false">Musées et villages</button><button type="button" class="filtre" data-filtre-envie="sport" aria-pressed="false">Sport et plein air</button><button type="button" class="filtre" data-filtre-envie="terroir" aria-pressed="false">Terroir</button></div>
+      <div class="filtres-rangee"><button type="button" class="filtre" data-filtre-rayon="" aria-pressed="true">Toutes les distances</button><button type="button" class="filtre" data-filtre-rayon="pied" aria-pressed="false">À pied</button><button type="button" class="filtre" data-filtre-rayon="r15" aria-pressed="false">15 min et moins</button><button type="button" class="filtre" data-filtre-rayon="r35" aria-pressed="false">Jusqu’à 35 min</button></div>
+    </div>
+  </div>
+  <div class="lieux-corps">
+    <span class="sentier" data-effet="sentier" aria-hidden="true"></span>
+    <ul class="lieux-liste" data-lieux>
+      <li class="lieu" data-envie="nature" data-rayon="pied">
+        <p class="lieu-d">100 m</p>
+        <h3>Réserve naturelle du Moessia</h3>
+        <p class="lieu-t">Une pelouse calcicole à deux pas du gîte : orchidées, papillons et lézards au soleil.</p>
+        <p class="lieu-e">Nature</p>
+      </li><li class="lieu lieu--photo" data-envie="musees" data-rayon="pied">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-ecomusee-1168.webp" srcset="/assets/images/au-ecomusee-480.webp 480w, /assets/images/au-ecomusee-640.webp 640w, /assets/images/au-ecomusee-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">Dans le village</p>
+        <h3>Les musées de Treignes</h3>
+        <p class="lieu-t">Écomusée du Viroin dans la ferme-château, Musée du Malgré-Tout (préhistoire), Espace Arthur Masson et École d’autrefois.</p>
+        <p class="lieu-e">Musées et villages</p>
+      </li><li class="lieu" data-envie="musees" data-rayon="pied">
+        <p class="lieu-d">300 m du centre</p>
+        <h3>La villa gallo-romaine</h3>
+        <p class="lieu-t">Fondations, chauffage et bains, en accès libre avec panneaux.</p>
+        <p class="lieu-e">Musées et villages</p>
+      </li><li class="lieu lieu--photo" data-envie="musees" data-rayon="pied">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-ecole-1168.webp" srcset="/assets/images/au-ecole-480.webp 480w, /assets/images/au-ecole-640.webp 640w, /assets/images/au-ecole-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">3 km</p>
+        <h3>Le parcours découverte de Treignes</h3>
+        <p class="lieu-t">Une boucle dans et autour du village, au départ de l’Espace Arthur Masson, avec 11 panneaux. La carte est au gîte.</p>
+        <p class="lieu-e">Musées et villages</p>
+      </li><li class="lieu lieu--photo" data-envie="sport" data-rayon="pied">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-pelouses-1168.webp" srcset="/assets/images/au-pelouses-480.webp 480w, /assets/images/au-pelouses-640.webp 640w, /assets/images/au-pelouses-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">Depuis le gîte</p>
+        <h3>Randonnée</h3>
+        <p class="lieu-t">37 boucles de 4 à 15 km au départ des 8 villages, 250 km balisés, et une quinzaine de parcours de marche nordique.</p>
+        <p class="lieu-e">Sport et plein air</p>
+      </li><li class="lieu lieu--photo" data-envie="sport" data-rayon="pied">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-vtt-1168.webp" srcset="/assets/images/au-vtt-480.webp 480w, /assets/images/au-vtt-640.webp 640w, /assets/images/au-vtt-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">Devant la porte</p>
+        <h3>VTT et vélo</h3>
+        <p class="lieu-t">365 km balisés sur cinq communes. Deux circuits VTT passent devant le gîte, la Ronde du Viroin fait plus de 50 km.</p>
+        <p class="lieu-e">Sport et plein air</p>
+      </li><li class="lieu lieu--photo" data-envie="sport" data-rayon="pied">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-kayak-1168.webp" srcset="/assets/images/au-kayak-480.webp 480w, /assets/images/au-kayak-640.webp 640w, /assets/images/au-kayak-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">Arrivée au pont</p>
+        <h3>Kayak sur le Viroin</h3>
+        <p class="lieu-t">Descente de 7, 13 ou 20 km selon le village de départ. Venez avec votre kayak : il n’y a plus de location.</p>
+        <p class="lieu-e">Sport et plein air</p>
+      </li><li class="lieu" data-envie="nature" data-rayon="r15">
+        <p class="lieu-d">10 min</p>
+        <h3>Jardins d’Ô et petit train</h3>
+        <p class="lieu-t">À Nismes : jeux d’eau en accès libre, barques sur les canaux, et le petit train jusqu’au Fondry des Chiens.</p>
+        <p class="lieu-e">Nature</p>
+      </li><li class="lieu lieu--photo" data-envie="nature" data-rayon="r15">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-fondry-1168.webp" srcset="/assets/images/au-fondry-480.webp 480w, /assets/images/au-fondry-640.webp 640w, /assets/images/au-fondry-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">10 min</p>
+        <h3>Le Fondry des Chiens</h3>
+        <p class="lieu-t">Un petit canyon de calcaire aux rochers étranges, unique en Belgique, et sa pelouse fleurie au printemps.</p>
+        <p class="lieu-e">Nature</p>
+      </li><li class="lieu lieu--photo" data-envie="nature" data-rayon="r15">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-montagne-1168.webp" srcset="/assets/images/au-montagne-480.webp 480w, /assets/images/au-montagne-640.webp 640w, /assets/images/au-montagne-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">Entre Nismes et Dourbes</p>
+        <h3>La Montagne-aux-Buis</h3>
+        <p class="lieu-t">Le buis et une flore aux teintes méditerranéennes, la croix de la Roche-à-Lomme et la vue sur la vallée.</p>
+        <p class="lieu-e">Nature</p>
+      </li><li class="lieu" data-envie="sport" data-rayon="r15">
+        <p class="lieu-d">10 min</p>
+        <h3>Escalade</h3>
+        <p class="lieu-t">Falaise à Dourbes, salle à Doische (Altitudesport).</p>
+        <p class="lieu-e">Sport et plein air</p>
+      </li><li class="lieu" data-envie="sport" data-rayon="r15">
+        <p class="lieu-d">10 min</p>
+        <h3>Karting des Fagnes</h3>
+        <p class="lieu-t">À Mariembourg, l’un des plus longs circuits d’Europe.</p>
+        <p class="lieu-e">Sport et plein air</p>
+      </li><li class="lieu" data-envie="musees" data-rayon="r15">
+        <p class="lieu-d">15 min</p>
+        <h3>Grottes de Neptune</h3>
+        <p class="lieu-t">À Petigny : une partie de la visite se fait en barque, quand le niveau d’eau le permet.</p>
+        <p class="lieu-e">Musées et villages</p>
+      </li><li class="lieu lieu--photo" data-envie="musees" data-rayon="r15">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-meuse-1168.webp" srcset="/assets/images/au-meuse-480.webp 480w, /assets/images/au-meuse-640.webp 640w, /assets/images/au-meuse-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">15 min</p>
+        <h3>Givet, citadelle et Meuse</h3>
+        <p class="lieu-t">Citadelle avec audioguide, croisière sur la Meuse, petits bateaux électriques et le centre aqualudique Rivéa.</p>
+        <p class="lieu-e">Musées et villages</p>
+      </li><li class="lieu lieu--photo" data-envie="sport" data-rayon="r15">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-accro-1168.webp" srcset="/assets/images/au-accro-480.webp 480w, /assets/images/au-accro-640.webp 640w, /assets/images/au-accro-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">15 min</p>
+        <h3>Agimont Adventure</h3>
+        <p class="lieu-t">Paintball, airsoft et accrobranche.</p>
+        <p class="lieu-e">Sport et plein air</p>
+      </li><li class="lieu lieu--photo" data-envie="nature" data-rayon="r35">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-foret-1168.webp" srcset="/assets/images/au-foret-480.webp 480w, /assets/images/au-foret-640.webp 640w, /assets/images/au-foret-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">20 min</p>
+        <h3>Haybes et les ardoisières</h3>
+        <p class="lieu-t">Dans un méandre de la Meuse, un circuit de 6 km sur les anciennes mines d’ardoise (descriptif au gîte).</p>
+        <p class="lieu-e">Nature</p>
+      </li><li class="lieu" data-envie="musees" data-rayon="r35">
+        <p class="lieu-d">20 min</p>
+        <h3>Le bunker de Brûly-de-Pesche</h3>
+        <p class="lieu-t">Le bunker où Hitler séjourna en juin 1940, et une exposition sur la guerre et la Résistance.</p>
+        <p class="lieu-e">Musées et villages</p>
+      </li><li class="lieu" data-envie="sport" data-rayon="r35">
+        <p class="lieu-d">20 min</p>
+        <h3>Terraltitude</h3>
+        <p class="lieu-t">À Fumay : accrobranche, tyrolienne et saut à l’élastique.</p>
+        <p class="lieu-e">Sport et plein air</p>
+      </li><li class="lieu lieu--photo" data-envie="nature" data-rayon="r35">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-virelles-1168.webp" srcset="/assets/images/au-virelles-480.webp 480w, /assets/images/au-virelles-640.webp 640w, /assets/images/au-virelles-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="lieu-d">30 min</p>
+        <h3>L’étang de Virelles</h3>
+        <p class="lieu-t">Les oiseaux depuis les miradors et les cabanes, l’Aquascope ouvert toute l’année, et des balades en canoë sur réservation.</p>
+        <p class="lieu-e">Nature</p>
+      </li><li class="lieu" data-envie="musees" data-rayon="r35">
+        <p class="lieu-d">30 min</p>
+        <h3>Rocroi</h3>
+        <p class="lieu-t">La cité en étoile de Vauban : fortifications en accès libre et musée des deux batailles.</p>
+        <p class="lieu-e">Musées et villages</p>
+      </li><li class="lieu" data-envie="sport" data-rayon="r35">
+        <p class="lieu-d">30 min</p>
+        <h3>Lacs de l’Eau d’Heure</h3>
+        <p class="lieu-t">Baignade, Natura Parc, accrobranche et tyrolienne.</p>
+        <p class="lieu-e">Sport et plein air</p>
+      </li><li class="lieu" data-envie="musees" data-rayon="r35">
+        <p class="lieu-d">35 min</p>
+        <h3>Dinant</h3>
+        <p class="lieu-t">La citadelle, une croisière sur la Meuse et de nombreux musées.</p>
+        <p class="lieu-e">Musées et villages</p>
+      </li>
+    </ul>
+    <p class="lieux-vide" data-lieux-vide hidden>Aucun lieu pour ce choix : élargissez le rayon.</p>
+  </div>
+</section>
+<section class="train fond-vert" id="train">
+  <div class="conteneur train-grille">
+    <figure class="media train-media" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-train-1168.webp" srcset="/assets/images/au-train-480.webp 480w, /assets/images/au-train-640.webp 640w, /assets/images/au-train-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 50vw" alt="Le train à vapeur dans la vallée du Viroin" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <svg class="loco" viewBox="0 0 120 70" aria-hidden="true" data-effet="vapeur"><circle class="vapeur-b" cx="30" cy="14" r="7"/><circle class="vapeur-b" cx="30" cy="14" r="7"/><circle class="vapeur-b" cx="30" cy="14" r="7"/><path d="M22 24h16v12H22zM14 36h70v18H14zM84 26h22v28H84zM8 54h104"/><circle cx="30" cy="58" r="8"/><circle cx="56" cy="58" r="8"/><circle cx="94" cy="58" r="8"/></svg>
+      <h2 data-anime="lignes">Le train à vapeur passe par Treignes</h2>
+      <p data-anime>D’avril à octobre, le Chemin de fer à vapeur des 3 vallées relie Treignes à Mariembourg, avec un arrêt dans chaque village. Les horaires sont sur son site.</p>
+    </div>
+  </div>
+</section>
+<section class="terroir conteneur" id="terroir">
+  <div class="terroir-tete">
+    <h2 data-anime="lignes">Le terroir, de la ferme à la brasserie</h2>
+    <p data-anime>Le marché du terroir et de l’artisanat se tient à Nismes les 1er et 3e samedis du mois, le matin.</p>
+  </div>
+  <div class="terroir-grille">
+    <div class="terroir-photos">
+      <figure class="media terroir-p1" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-terroir-1168.webp" srcset="/assets/images/au-terroir-480.webp 480w, /assets/images/au-terroir-640.webp 640w, /assets/images/au-terroir-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="Fruits et légumes d’une épicerie bio de la région" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media terroir-p2" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-biere-1168.webp" srcset="/assets/images/au-biere-480.webp 480w, /assets/images/au-biere-640.webp 640w, /assets/images/au-biere-1168.webp 1168w" sizes="(max-width: 760px) 45vw, 15vw" alt="Un verre de bière des Fagnes" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <ul class="terroir-liste" data-anime="cascade"><li><h3>Les Jardins des Hérutis</h3><p class="terroir-ou">Olloy-sur-Viroin, 6 km</p><p>Fruits, légumes et plants bio, épicerie bio</p></li><li><h3>Le Maz’Pain</h3><p class="terroir-ou">Mazée, 2,5 km</p><p>Boulangerie artisanale bio, pain au levain</p></li><li><h3>Escavir</h3><p class="terroir-ou">Olloy-sur-Viroin</p><p>Escavèche, terrines de saumon, truite fumée</p></li><li><h3>Ferme de Saint-Roch</h3><p class="terroir-ou">Nismes, 11 km</p><p>Produits laitiers de chèvre et de vache</p></li><li><h3>Ferme du Crestia</h3><p class="terroir-ou">Doische, 10 min</p><p>Bœuf, porc, veau, agneau, desserts et glaces</p></li><li><h3>Ferme Champignol</h3><p class="terroir-ou">Surice</p><p>Légumes et fromages, à la ferme et au marché</p></li><li><h3>Brasserie des Eaux Vives</h3><p class="terroir-ou">Romerée, 7 km</p><p>Dame Bibiche et Monsieur Mouche, ouverte le week-end</p></li><li><h3>Brasserie des Fagnes</h3><p class="terroir-ou">Mariembourg</p><p>La Super des Fagnes, restaurant et petit musée</p></li><li><h3>Brasserie de Franchimont</h3><p class="terroir-ou">Philippeville</p><p>Les Chinelles et la Trignolette, visites et dégustation</p></li></ul>
+  </div>
+</section>
+<section class="bande-fin conteneur" id="fin">
+  <div>
+    <h2 data-anime="lignes">La farde d’accueil vous attend au gîte</h2>
+    <p data-anime>Nos plus belles promenades, les cartes, les adresses des réparateurs de vélos et de nos producteurs préférés.</p>
+  </div>
+  <p data-anime><a href="/tarifs#demande" class="bouton" data-libelle="Tarifs et réservation">Demander vos dates</a></p>
+</section>
+</main>
+<footer class="pied fond-vert" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-nom">Les Murmures du Viroin</p>
+      <p>Un gîte de 9 personnes au bord du Viroin, dans le parc naturel Viroin-Hermeton.</p>
+      <p>28 rue du Ternia, B-5670 Treignes<br><a href="tel:+32494933022">+32 494 93 30 22</a><br><a href="mailto:lesmurmuresduviroin@gmail.com">lesmurmuresduviroin@gmail.com</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/le-gite" data-libelle="Le gîte">Le gîte</a></li><li><a href="/tarifs" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li><a href="/autour-du-gite" data-libelle="Autour du gîte" aria-current="page">Autour du gîte</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Labels</strong></p>
+      <div class="pied-labels">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/label-epis-320.webp" srcset="/assets/images/label-epis-160.webp 160w, /assets/images/label-epis-320.webp 320w" sizes="84px" alt="Gîte de Wallonie, classé trois épis" width="320" height="362" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/label-velo-320.webp" srcset="/assets/images/label-velo-160.webp 160w, /assets/images/label-velo-320.webp 320w" sizes="84px" alt="Label Bienvenue vélo" width="320" height="485" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>Maquette de démonstration : les formulaires et le calendrier sont simulés, rien n’est envoyé.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32494933022">Appeler</a>
+  <a class="bouton" href="/tarifs#demande" data-libelle="Tarifs et réservation">Demander vos dates</a>
+</div>
+</body>
+</html>

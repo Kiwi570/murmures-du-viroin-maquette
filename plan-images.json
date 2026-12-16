@@ -1,0 +1,624 @@
+[
+ {
+  "source": "recu/verger.jpg",
+  "nom": "ouverture",
+  "role": "ouverture",
+  "alt": "Le verger du gîte : une table de pique-nique dans l'herbe, les pommiers, et le vieux pont de Treignes au bout de la pelouse",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "accueil"
+ },
+ {
+  "source": "recu/salon.jpg",
+  "nom": "maison-salon",
+  "role": "galerie",
+  "alt": "Le salon : canapés, poêle à bois et grandes fenêtres",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/murmures-viroin-109.jpg",
+  "nom": "maison-chambre",
+  "role": "galerie",
+  "alt": "Une chambre de l'étage, lumineuse, avec deux fenêtres",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/entree-arriere-terrasse-couverte.jpg",
+  "nom": "maison-terrasse",
+  "role": "galerie",
+  "alt": "La terrasse couverte à l'arrière de la maison, avec la vue sur le pont",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "3:4"
+ },
+ {
+  "source": "recu/murmures-viroin-46.jpg",
+  "nom": "mois-01",
+  "role": "galerie",
+  "alt": "Vue sur le Viroin sous la neige, depuis le balcon",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-28.jpg",
+  "nom": "mois-02",
+  "role": "galerie",
+  "alt": "Perce-neige au bord du chemin",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-56.jpg",
+  "nom": "mois-03",
+  "role": "galerie",
+  "alt": "Crocus jaunes dans l'herbe",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-80.jpg",
+  "nom": "mois-04",
+  "role": "galerie",
+  "alt": "Haie de prunelliers en fleurs",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/orchidee-poussant-pelouses-calcaires.jpg",
+  "nom": "mois-05",
+  "role": "galerie",
+  "alt": "Une orchidée sauvage sur les pelouses calcaires",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/jardin.jpg",
+  "nom": "mois-06",
+  "role": "galerie",
+  "alt": "Le jardin fleuri, au bord de l'eau",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/enfants-jouant-bord-viroin.jpg",
+  "nom": "mois-07",
+  "role": "galerie",
+  "alt": "Deux enfants les pieds dans le Viroin, sous le vieux pont",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-84.jpg",
+  "nom": "mois-08",
+  "role": "galerie",
+  "alt": "Des enfants en bateau gonflable sur le Viroin",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-44.jpg",
+  "nom": "mois-09",
+  "role": "galerie",
+  "alt": "Cueillette dans le verger, le vieux pont derrière les pommiers",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-29.jpg",
+  "nom": "mois-10",
+  "role": "galerie",
+  "alt": "Feuilles d'automne au-dessus des rapides du Viroin",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-60.jpg",
+  "nom": "mois-11",
+  "role": "galerie",
+  "alt": "Brume du matin sur la vallée, le clocher au loin",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-47.jpg",
+  "nom": "mois-12",
+  "role": "galerie",
+  "alt": "Un chat endormi devant le poêle à bois",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": false,
+  "largeurs": [
+   480,
+   800,
+   1080
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-34.jpg",
+  "nom": "pq-familles",
+  "role": "carte-service",
+  "alt": "Une famille en promenade dans la forêt d'automne",
+  "beaute": 4,
+  "ratio": "4:5",
+  "mobile": false,
+  "largeurs": [
+   480,
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/vtt-collines-autour-treignes.jpg",
+  "nom": "pq-velo",
+  "role": "carte-service",
+  "alt": "Un VTT posé contre un arbre dans la brume, sur les collines autour de Treignes",
+  "beaute": 4,
+  "ratio": "4:5",
+  "mobile": false,
+  "largeurs": [
+   480,
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/randonnee-pres-gite-murmures.jpg",
+  "nom": "pq-rando",
+  "role": "carte-service",
+  "alt": "Une randonneuse sur un sentier vert près du gîte",
+  "beaute": 4,
+  "ratio": "4:5",
+  "mobile": false,
+  "largeurs": [
+   480,
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/pecheur-mouche-viroin-cote.jpg",
+  "nom": "pq-peche",
+  "role": "carte-service",
+  "alt": "Un pêcheur à la mouche dans le Viroin, à côté du gîte",
+  "beaute": 4,
+  "ratio": "4:5",
+  "mobile": false,
+  "largeurs": [
+   480,
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/promenade-depuis-gite-murmures.jpg",
+  "nom": "pq-chiens",
+  "role": "carte-service",
+  "alt": "Pique-nique sur les hauteurs, un chien blanc couché dans l'herbe",
+  "beaute": 4,
+  "ratio": "4:5",
+  "mobile": false,
+  "largeurs": [
+   480,
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/famille-proprietaire-lors-travaux.jpg",
+  "nom": "hotes",
+  "role": "portrait",
+  "alt": "La famille propriétaire, lors des travaux de rénovation, autour de la table du jardin",
+  "beaute": 3,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/vieux-pont-enjambant-viroin.jpg",
+  "nom": "appel",
+  "role": "section-fond",
+  "alt": "Le vieux pont de Treignes et le Viroin, depuis la berge du jardin",
+  "beaute": 5,
+  "mobile": true,
+  "zone_texte": "bas"
+ },
+ {
+  "source": "recu/entree-arriere-terrasse-couverte.jpg",
+  "nom": "gite-ouverture",
+  "role": "ouverture",
+  "alt": "La terrasse couverte à l'arrière de la maison, avec la vue sur le pont",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": true,
+  "ratio": "4:3",
+  "page": "le-gite"
+ },
+ {
+  "source": "recu/murmures-viroin-36.jpg",
+  "nom": "gite-salle",
+  "role": "galerie",
+  "alt": "La salle à manger et sa grande table en bois",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/murmures-viroin-83.jpg",
+  "nom": "gite-cuisine",
+  "role": "galerie",
+  "alt": "La cuisine équipée, ouverte sur la table",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/chambre-2-personnes.jpg",
+  "nom": "gite-chambre1",
+  "role": "galerie",
+  "alt": "La chambre 1 : deux lits de 90 rapprochés en lit double",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/murmures-viroin-68.jpg",
+  "nom": "gite-chambre2",
+  "role": "galerie",
+  "alt": "La chambre familiale et son lit superposé",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/murmures-viroin-37.jpg",
+  "nom": "gite-douche",
+  "role": "galerie",
+  "alt": "La douche pluie de la salle de bain",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/murmures-viroin-7.jpg",
+  "nom": "gite-jardin",
+  "role": "galerie",
+  "alt": "Le jardin clos par une barrière en châtaignier, la rivière derrière",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/murmures-viroin-62.jpg",
+  "nom": "gite-verger",
+  "role": "galerie",
+  "alt": "Le verger au lever du soleil, le vieux pont à contre-jour",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/murmures-viroin-41.jpg",
+  "nom": "gite-balcon",
+  "role": "galerie",
+  "alt": "La vue du balcon sur le jardin, le verger et la rivière",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/murmures-viroin-38.jpg",
+  "nom": "gite-fenetre",
+  "role": "galerie",
+  "alt": "Une fenêtre ouverte sur la vallée",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/murmures-viroin-71.jpg",
+  "nom": "gite-tarte",
+  "role": "galerie",
+  "alt": "Une tarte et une théière sur la table, devant la fenêtre",
+  "beaute": 3,
+  "mobile": false,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/jeux-societe-disposition-gite.jpg",
+  "nom": "gite-jeux",
+  "role": "vignette",
+  "alt": "L'armoire des jeux de société du gîte",
+  "beaute": 3,
+  "mobile": false,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/circuit-train-bois-brio.jpg",
+  "nom": "gite-train",
+  "role": "vignette",
+  "alt": "Le circuit de train en bois pour les enfants",
+  "beaute": 3,
+  "mobile": false,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/hall-entree.jpg",
+  "nom": "gite-hall",
+  "role": "galerie",
+  "alt": "Le hall d'entrée lumineux",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/murmures-viroin-30.jpg",
+  "nom": "tarifs-ouverture",
+  "role": "galerie",
+  "alt": "La table de la salle à manger devant la baie vitrée",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "4:5",
+  "page": "tarifs"
+ },
+ {
+  "source": "recu/olloy-point-vue.jpg",
+  "nom": "autour-ouverture",
+  "role": "ouverture",
+  "alt": "La vallée du Viroin vue des hauteurs d'Olloy, le village dans les forêts",
+  "beaute": 4,
+  "mobile": "4:3",
+  "zone_texte": "bas",
+  "page": "autour"
+ },
+ {
+  "source": "recu/fondry-chiens-nismes-joyau.jpg",
+  "nom": "au-fondry",
+  "role": "carte-service",
+  "alt": "Le Fondry des Chiens à Nismes, rochers de calcaire",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/montagne-buis-paradis-naturel.jpg",
+  "nom": "au-montagne",
+  "role": "carte-service",
+  "alt": "La Montagne-aux-Buis et ses pelouses",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/etang-virelles.jpg",
+  "nom": "au-virelles",
+  "role": "carte-service",
+  "alt": "L'étang de Virelles et ses roseaux",
+  "beaute": 3,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/foret.jpg",
+  "nom": "au-foret",
+  "role": "carte-service",
+  "alt": "Un sentier dans la forêt ardennaise",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/promenade-pelouses-calcicoles-pres.jpg",
+  "nom": "au-pelouses",
+  "role": "carte-service",
+  "alt": "Promenade sur les pelouses calcicoles près de Treignes",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/train-vapeur-parcourant-vallee.jpg",
+  "nom": "au-train",
+  "role": "carte-service",
+  "alt": "Le train à vapeur dans la vallée du Viroin",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/ecole-autrefois.jpg",
+  "nom": "au-ecole",
+  "role": "carte-service",
+  "alt": "L'ardoise de l'École d'autrefois à Treignes",
+  "beaute": 3,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/ecomusee-viroin-musee-vie.jpg",
+  "nom": "au-ecomusee",
+  "role": "carte-service",
+  "alt": "Une salle de l'Écomusée du Viroin",
+  "beaute": 3,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/murmures-viroin-88.jpg",
+  "nom": "au-vtt",
+  "role": "carte-service",
+  "alt": "Un vététiste sur les collines, un château au loin",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/velo-long-meuse-france.jpg",
+  "nom": "au-meuse",
+  "role": "carte-service",
+  "alt": "À vélo le long de la Meuse",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/accrobranche-pres-viroinval.jpg",
+  "nom": "au-accro",
+  "role": "carte-service",
+  "alt": "Parcours dans les arbres près de Viroinval",
+  "beaute": 3,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/produits-terroir-region-viroinval.jpg",
+  "nom": "au-terroir",
+  "role": "carte-service",
+  "alt": "Fruits et légumes d'une épicerie bio de la région",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/bierre-fagnes.jpg",
+  "nom": "au-biere",
+  "role": "carte-service",
+  "alt": "Un verre de bière des Fagnes",
+  "beaute": 3,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/boulangerie-maz-pain-mazee.jpg",
+  "nom": "au-pain",
+  "role": "carte-service",
+  "alt": "L'enseigne de la boulangerie Le Maz'Pain à Mazée",
+  "beaute": 3,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/murmures-viroin-84.jpg",
+  "nom": "au-kayak",
+  "role": "carte-service",
+  "alt": "Des enfants en bateau gonflable sur le Viroin",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": false
+ },
+ {
+  "source": "recu/arrivee-village-treignes.jpg",
+  "nom": "contact-village",
+  "role": "vignette",
+  "alt": "L'arrivée au village de Treignes",
+  "beaute": 3,
+  "ratio": "3:2",
+  "mobile": false
+ },
+ {
+  "source": "recu/murmures-viroin-61.jpg",
+  "nom": "introuvable",
+  "role": "404",
+  "alt": "Un sentier dans les herbes sèches, dans la brume du matin",
+  "beaute": 4,
+  "mobile": true,
+  "zone_texte": "gauche",
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/logo-clair.png",
+  "nom": "label-epis",
+  "role": "logo-client",
+  "alt": "Gîte de Wallonie, classé trois épis"
+ },
+ {
+  "source": "recu/logo-3.png",
+  "nom": "label-velo",
+  "role": "logo-client",
+  "alt": "Label Bienvenue vélo"
+ }
+]

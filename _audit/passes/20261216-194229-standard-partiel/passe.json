@@ -1,0 +1,20 @@
+{
+ "id": "20261216-194229-standard-partiel",
+ "date": "2026-12-16T18:49:38.323Z",
+ "date_locale": "2026-12-16T19:49:38+01:00",
+ "niveau": "standard",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "mouvement",
+  "films",
+  "bords"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 15,
+ "nonLances": 1,
+ "manquants": 1,
+ "statut": "INCOMPLET"
+}

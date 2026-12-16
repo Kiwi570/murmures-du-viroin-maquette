@@ -1,0 +1,62 @@
+{
+ "siteActuel": "www.lesmurmuresduviroin.com",
+ "pagesTypes": [
+  "/",
+  "/le-gite",
+  "/tarifs",
+  "/autour-du-gite",
+  "/contact"
+ ],
+ "effets": [
+  "roue",
+  "lits",
+  "pictos",
+  "distances",
+  "frise",
+  "lits-rapproches",
+  "tampon",
+  "calendrier",
+  "sentier",
+  "vapeur",
+  "onde-carte",
+  "respiration"
+ ],
+ "lieuxReels": [
+  "Treignes",
+  "Viroin",
+  "Viroinval",
+  "Nismes",
+  "Fondry des Chiens",
+  "Montagne-aux-Buis",
+  "Roche-à-Lomme",
+  "Moessia",
+  "Virelles",
+  "Olloy",
+  "Mazée",
+  "Mariembourg",
+  "Givet",
+  "Dinant",
+  "Rocroi",
+  "Couvin",
+  "Haybes",
+  "Oignies",
+  "Hierges",
+  "Vierves",
+  "Doische",
+  "Dourbes",
+  "Petigny",
+  "Brûly-de-Pesche",
+  "Romerée",
+  "Chimay",
+  "Philippeville",
+  "Fumay",
+  "Agimont",
+  "Surice",
+  "Meuse"
+ ],
+ "momentGestes": [
+  ".roue-mois[data-i=\"3\"]",
+  ".roue-mois[data-i=\"6\"]",
+  ".roue-mois[data-i=\"9\"]"
+ ]
+}

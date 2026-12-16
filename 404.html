@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page introuvable · Les Murmures du Viroin</title>
+<meta name="description" content="Cette page n’existe pas ou plus.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://murmures-du-viroin-maquette.vercel.app/404">
+<style>:root{--fond:#FBFAF7;--texte:#1C2421;--voile-fond:#1E3A34;--ouverture-fond:#1E3A34;--menu-fond:#FBFAF7}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/petrona-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Petrona';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Petrona secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBFAF7">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Les Murmures du Viroin">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Page introuvable · Les Murmures du Viroin">
+<meta property="og:description" content="Cette page n’existe pas ou plus.">
+<meta property="og:url" content="https://murmures-du-viroin-maquette.vercel.app/404">
+<meta property="og:image" content="https://murmures-du-viroin-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le verger du gîte et le vieux pont de Treignes">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Les Murmures du Viroin","description":"Gîte rural classé trois épis (Gîtes de Wallonie), au bord du Viroin, dans le parc naturel Viroin-Hermeton. Jusqu’à 9 personnes.","address":{"@type":"PostalAddress","streetAddress":"28 rue du Ternia","postalCode":"5670","addressLocality":"Treignes","addressRegion":"Namur","addressCountry":"BE"},"telephone":"+32 494 93 30 22","email":"lesmurmuresduviroin@gmail.com","petsAllowed":true,"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Accès direct à la rivière","value":true},{"@type":"LocationFeatureSpecification","name":"Wifi","value":true},{"@type":"LocationFeatureSpecification","name":"Garage pour vélos","value":true}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Page introuvable</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Les Murmures du Viroin</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Gîte au bord du Viroin · Treignes</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Les Murmures du Viroin" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span>Les Murmures du Viroin</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/le-gite" data-libelle="Le gîte">Le gîte</a></li><li><a href="/tarifs" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li><a href="/autour-du-gite" data-libelle="Autour du gîte">Autour du gîte</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/tarifs#demande" data-libelle="Tarifs et réservation">Demander vos dates</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/le-gite" class="menu-lien" data-libelle="Le gîte">Le gîte</a></li><li style="--i:2"><a href="/tarifs" class="menu-lien" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li style="--i:3"><a href="/autour-du-gite" class="menu-lien" data-libelle="Autour du gîte">Autour du gîte</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+32494933022">Appeler +32 494 93 30 22</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="introuvable ouv-page" id="debut">
+  <figure class="media introuvable-media" data-prioritaire data-iris-centre style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/introuvable-mobile-640.webp 640w, /assets/images/introuvable-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/introuvable-1280.webp" srcset="/assets/images/introuvable-640.webp 640w, /assets/images/introuvable-1280.webp 1280w, /assets/images/introuvable-1600.webp 1600w" sizes="100vw" alt="Un sentier dans les herbes sèches, dans la brume du matin" width="1280" height="853" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <div class="introuvable-texte">
+    <p class="ouv-part">404</p>
+    <h1 data-anime="gsap">Ce sentier ne mène nulle part</h1>
+    <p class="ouv-part" data-info-cle>La page que vous cherchez n’existe pas ou plus. Le gîte, lui, est toujours au bord de l’eau.</p>
+    <p class="ouv-part"><a href="/" class="bouton" data-libelle="Accueil" data-action-principale>Retour à l’accueil</a> <a href="/le-gite" class="lien-fleche lien-fleche--clair" data-libelle="Le gîte">Voir le gîte</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied fond-vert" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-nom">Les Murmures du Viroin</p>
+      <p>Un gîte de 9 personnes au bord du Viroin, dans le parc naturel Viroin-Hermeton.</p>
+      <p>28 rue du Ternia, B-5670 Treignes<br><a href="tel:+32494933022">+32 494 93 30 22</a><br><a href="mailto:lesmurmuresduviroin@gmail.com">lesmurmuresduviroin@gmail.com</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/le-gite" data-libelle="Le gîte">Le gîte</a></li><li><a href="/tarifs" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li><a href="/autour-du-gite" data-libelle="Autour du gîte">Autour du gîte</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Labels</strong></p>
+      <div class="pied-labels">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/label-epis-320.webp" srcset="/assets/images/label-epis-160.webp 160w, /assets/images/label-epis-320.webp 320w" sizes="84px" alt="Gîte de Wallonie, classé trois épis" width="320" height="362" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/label-velo-320.webp" srcset="/assets/images/label-velo-160.webp 160w, /assets/images/label-velo-320.webp 320w" sizes="84px" alt="Label Bienvenue vélo" width="320" height="485" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>Maquette de démonstration : les formulaires et le calendrier sont simulés, rien n’est envoyé.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32494933022">Appeler</a>
+  <a class="bouton" href="/tarifs#demande" data-libelle="Tarifs et réservation">Demander vos dates</a>
+</div>
+</body>
+</html>

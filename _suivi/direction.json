@@ -1,0 +1,14 @@
+{
+  "nom": "La roue de l'année",
+  "ambiance": "Lumineuse et nette, comme le gîte : beaucoup de blanc, le vert profond de la rivière, la brique de la maison pour l'action.",
+  "palette": { "fond": "#FBFAF7", "second": "#1E3A34", "accent": "#A84A32", "texte": "#1C2421" },
+  "polices": { "titres": "Petrona", "texte": "Nunito Sans", "titres_traitement": "unis" },
+  "lumiere": "natural soft daylight",
+  "matieres": "linen, old wood, brick, river stone",
+  "saison": "all seasons",
+  "lieu": "a rural holiday cottage by a river in the Belgian Ardennes",
+  "sujet": "still life objects only",
+  "lieux_reels": ["Treignes", "Viroin", "Viroinval", "Nismes", "Fondry des Chiens", "Montagne-aux-Buis", "Roche-à-Lomme", "Moessia", "Virelles", "Olloy", "Mazée", "Mariembourg", "Givet", "Dinant", "Rocroi", "Couvin", "Haybes", "Oignies", "Hierges", "Vierves", "Doische", "Dourbes", "Petigny", "Brûly-de-Pesche", "Romerée", "Chimay", "Philippeville", "Fumay", "Agimont", "Surice", "Meuse"],
+  "lieu_du_client": ["cottage", "house", "gite", "garden", "orchard", "river", "bridge", "terrace", "bedroom", "living room", "kitchen", "veranda", "gîte", "maison", "jardin", "verger", "rivière", "pont", "terrasse", "chambre", "salon", "cuisine"],
+  "grok": "aucune image générée : 180 vraies photos du client couvrent tous les emplacements, lieux compris"
+}

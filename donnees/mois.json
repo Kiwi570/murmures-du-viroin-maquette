@@ -1,0 +1,183 @@
+{
+ "saisons": {
+  "b": {
+   "nom": "Basse saison",
+   "prix": "240 €",
+   "unite": "le week-end",
+   "detail": "Du vendredi 17 h au dimanche 14 h, charges comprises.",
+   "note": "Haute saison pendant les vacances scolaires et les week-ends de fête."
+  },
+  "m": {
+   "nom": "Moyenne saison",
+   "prix": "Sur demande",
+   "unite": "le week-end",
+   "detail": "Du vendredi 17 h au dimanche 14 h, charges comprises. Le tarif vous est donné avec vos dates.",
+   "note": "Haute saison pendant les vacances scolaires et les week-ends de fête."
+  },
+  "h": {
+   "nom": "Haute saison",
+   "prix": "290 €",
+   "unite": "le week-end",
+   "detail": "En juillet et août, la semaine passe d’abord : du samedi 17 h au samedi 10 h. Week-ends de dernière minute sur demande.",
+   "note": "Charges comprises."
+  }
+ },
+ "mois": [
+  {
+   "n": 1,
+   "nom": "Janvier",
+   "court": "Janv.",
+   "s": "b",
+   "photo": "mois-01",
+   "legende": "La vue du balcon sur le Viroin, sous la neige",
+   "autour": [
+    "Le poêle à bois du salon, les jeux et les livres",
+    "37 boucles balisées de 4 à 15 km, au départ des villages",
+    "Le marché du terroir de Nismes, les 1er et 3e samedis"
+   ]
+  },
+  {
+   "n": 2,
+   "nom": "Février",
+   "court": "Févr.",
+   "s": "b",
+   "photo": "mois-02",
+   "legende": "Perce-neige au bord du chemin",
+   "autour": [
+    "Les perce-neige au bord des chemins",
+    "Par temps de pluie, les quatre musées de Treignes",
+    "Le marché du terroir de Nismes, les 1er et 3e samedis"
+   ]
+  },
+  {
+   "n": 3,
+   "nom": "Mars",
+   "court": "Mars",
+   "s": "b",
+   "photo": "mois-03",
+   "legende": "Crocus dans l’herbe",
+   "autour": [
+    "Les premières fleurs dans l’herbe",
+    "Le Fondry des Chiens, petit canyon de calcaire à Nismes",
+    "La Brasserie des Eaux Vives à 7 km, ouverte le week-end"
+   ]
+  },
+  {
+   "n": 4,
+   "nom": "Avril",
+   "court": "Avril",
+   "s": "m",
+   "photo": "mois-04",
+   "legende": "Les haies en fleurs",
+   "autour": [
+    "Le train à vapeur repart entre Treignes et Mariembourg",
+    "Les pelouses calcaires commencent à fleurir",
+    "Le printemps, la saison préférée de vos hôtes"
+   ]
+  },
+  {
+   "n": 5,
+   "nom": "Mai",
+   "court": "Mai",
+   "s": "m",
+   "photo": "mois-05",
+   "legende": "Une orchidée sauvage sur les pelouses calcaires",
+   "autour": [
+    "Orchidées, anémones et hélianthèmes sur les pelouses",
+    "La Montagne-aux-Buis et la Roche-à-Lomme, la vue sur la vallée",
+    "Le train à vapeur, d’avril à octobre"
+   ]
+  },
+  {
+   "n": 6,
+   "nom": "Juin",
+   "court": "Juin",
+   "s": "m",
+   "photo": "mois-06",
+   "legende": "Le jardin fleuri, au bord de l’eau",
+   "autour": [
+    "Herbes aromatiques et petits fruits du potager, en saison",
+    "Barbecue et transats dans le jardin",
+    "Descente du Viroin en kayak : 7, 13 ou 20 km"
+   ]
+  },
+  {
+   "n": 7,
+   "nom": "Juillet",
+   "court": "Juil.",
+   "s": "h",
+   "photo": "mois-07",
+   "legende": "Les pieds dans le Viroin, sous le vieux pont",
+   "autour": [
+    "Les pieds dans l’eau, au pont de Treignes",
+    "Baignade aux lacs de l’Eau d’Heure, à 30 min",
+    "Le centre aqualudique Rivéa à Givet, à 15 min"
+   ]
+  },
+  {
+   "n": 8,
+   "nom": "Août",
+   "court": "Août",
+   "s": "h",
+   "photo": "mois-08",
+   "legende": "En bateau sur le Viroin",
+   "autour": [
+    "La rivière au bout du verger, par l’escalier",
+    "Accrobranche et tyrolienne à Agimont (15 min) ou Fumay (20 min)",
+    "Croisière sur la Meuse au départ de Givet"
+   ]
+  },
+  {
+   "n": 9,
+   "nom": "Septembre",
+   "court": "Sept.",
+   "s": "m",
+   "photo": "mois-09",
+   "legende": "Le verger en septembre, le vieux pont derrière les pommiers",
+   "autour": [
+    "Le verger qui longe la rivière",
+    "Truite arc-en-ciel, fario et omble, depuis le gîte",
+    "Le train à vapeur, jusqu’en octobre"
+   ]
+  },
+  {
+   "n": 10,
+   "nom": "Octobre",
+   "court": "Oct.",
+   "s": "m",
+   "photo": "mois-10",
+   "legende": "Feuilles d’automne au-dessus des rapides",
+   "autour": [
+    "La forêt ardennaise d’Oignies et ses anciennes ardoisières",
+    "Le circuit de 6 km de Haybes, dans un méandre de la Meuse",
+    "Le dernier mois du train à vapeur"
+   ]
+  },
+  {
+   "n": 11,
+   "nom": "Novembre",
+   "court": "Nov.",
+   "s": "b",
+   "photo": "mois-11",
+   "legende": "La brume du matin sur la vallée",
+   "autour": [
+    "Les brumes du matin sur la vallée",
+    "L’étang de Virelles et son Aquascope, ouvert toute l’année",
+    "Le poêle à bois du salon"
+   ]
+  },
+  {
+   "n": 12,
+   "nom": "Décembre",
+   "court": "Déc.",
+   "s": "b",
+   "photo": "mois-12",
+   "legende": "Au coin du feu",
+   "autour": [
+    "Le poêle à bois, les jeux de société et les livres",
+    "L’appareil à raclette pour 8, rangé à la cuisine",
+    "La citadelle de Givet, à 15 min"
+   ]
+  }
+ ]
+}

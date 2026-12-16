@@ -1,0 +1,4121 @@
+{
+  "ouverture": {
+    "nom": "ouverture",
+    "source": "recu/verger.jpg",
+    "role": "ouverture",
+    "alt": "Le verger du gîte : une table de pique-nique dans l'herbe, les pommiers, et le vieux pont de Treignes au bout de la pelouse",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1f43201bec21cf5f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "43% 50%",
+    "sujet": {
+      "x": 25,
+      "y": 35.3,
+      "l": 35.3,
+      "h": 27.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 171,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ouverture-640.webp",
+      "ouverture-1280.webp",
+      "ouverture-1920.webp",
+      "ouverture-mobile-640.webp",
+      "ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "ouverture-640.webp": 59682,
+      "ouverture-1280.webp": 236194,
+      "ouverture-1920.webp": 303956,
+      "ouverture-mobile-640.webp": 158020,
+      "ouverture-mobile-1080.webp": 296374
+    },
+    "media": "c.media({ nom: 'ouverture', alt: \"Le verger du gîte : une table de pique-nique dans l'herbe, les pommiers, et le vieux pont de Treignes au bout de la pelouse\", cadrage: '43% 50%', cadrageMobile: '50% 55%', sizes: '100vw', priorite: true })",
+    "photo_du_lieu": true
+  },
+  "maison-salon": {
+    "nom": "maison-salon",
+    "source": "recu/salon.jpg",
+    "role": "galerie",
+    "alt": "Le salon : canapés, poêle à bois et grandes fenêtres",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ed3f50842634e425",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 17.9,
+      "y": 39.7,
+      "l": 63.4,
+      "h": 29.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 427,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-salon-480.webp",
+      "maison-salon-640.webp",
+      "maison-salon-960.webp"
+    ],
+    "poids": {
+      "maison-salon-480.webp": 19194,
+      "maison-salon-640.webp": 29604,
+      "maison-salon-960.webp": 53080
+    },
+    "media": "c.media({ nom: 'maison-salon', alt: \"Le salon : canapés, poêle à bois et grandes fenêtres\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "maison-chambre": {
+    "nom": "maison-chambre",
+    "source": "recu/murmures-viroin-109.jpg",
+    "role": "galerie",
+    "alt": "Une chambre de l'étage, lumineuse, avec deux fenêtres",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "dc4e7ad6c4ccee24",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 75%",
+    "sujet": {
+      "x": 17.2,
+      "y": 66.9,
+      "l": 66.2,
+      "h": 33
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.68,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 547,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-chambre-480.webp",
+      "maison-chambre-640.webp",
+      "maison-chambre-960.webp"
+    ],
+    "poids": {
+      "maison-chambre-480.webp": 28510,
+      "maison-chambre-640.webp": 45566,
+      "maison-chambre-960.webp": 84472
+    },
+    "media": "c.media({ nom: 'maison-chambre', alt: \"Une chambre de l'étage, lumineuse, avec deux fenêtres\", cadrage: '50% 75%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "maison-terrasse": {
+    "nom": "maison-terrasse",
+    "source": "recu/entree-arriere-terrasse-couverte.jpg",
+    "role": "galerie",
+    "alt": "La terrasse couverte à l'arrière de la maison, avec la vue sur le pont",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "photo_du_lieu": true,
+    "empreinte": "f2f071a2e3868106",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 34%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 160,
+      "top": 0,
+      "width": 1000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-terrasse-480.webp",
+      "maison-terrasse-640.webp",
+      "maison-terrasse-960.webp"
+    ],
+    "poids": {
+      "maison-terrasse-480.webp": 42772,
+      "maison-terrasse-640.webp": 66004,
+      "maison-terrasse-960.webp": 115838
+    },
+    "media": "c.media({ nom: 'maison-terrasse', alt: \"La terrasse couverte à l'arrière de la maison, avec la vue sur le pont\", cadrage: '50% 34%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "mois-01": {
+    "nom": "mois-01",
+    "source": "recu/murmures-viroin-46.jpg",
+    "role": "galerie",
+    "alt": "Vue sur le Viroin sous la neige, depuis le balcon",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f39fae436ca67e91",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 30.8,
+      "y": 35.3,
+      "l": 39.8,
+      "h": 30.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 354,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-01-480.webp",
+      "mois-01-800.webp",
+      "mois-01-1080.webp"
+    ],
+    "poids": {
+      "mois-01-480.webp": 40950,
+      "mois-01-800.webp": 98320,
+      "mois-01-1080.webp": 154874
+    },
+    "media": "c.media({ nom: 'mois-01', alt: \"Vue sur le Viroin sous la neige, depuis le balcon\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-02": {
+    "nom": "mois-02",
+    "source": "recu/murmures-viroin-28.jpg",
+    "role": "galerie",
+    "alt": "Perce-neige au bord du chemin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "69740cad0ac74a34",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 44%",
+    "sujet": {
+      "x": 15.3,
+      "y": 23.5,
+      "l": 68.4,
+      "h": 41.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 354,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-02-480.webp",
+      "mois-02-800.webp",
+      "mois-02-1080.webp"
+    ],
+    "poids": {
+      "mois-02-480.webp": 30144,
+      "mois-02-800.webp": 53870,
+      "mois-02-1080.webp": 75268
+    },
+    "media": "c.media({ nom: 'mois-02', alt: \"Perce-neige au bord du chemin\", cadrage: '50% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-03": {
+    "nom": "mois-03",
+    "source": "recu/murmures-viroin-56.jpg",
+    "role": "galerie",
+    "alt": "Crocus jaunes dans l'herbe",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "59173b5781cbe123",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 16.8,
+      "y": 30.9,
+      "l": 68.4,
+      "h": 32.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 334,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-03-480.webp",
+      "mois-03-800.webp",
+      "mois-03-1080.webp"
+    ],
+    "poids": {
+      "mois-03-480.webp": 56440,
+      "mois-03-800.webp": 103902,
+      "mois-03-1080.webp": 146050
+    },
+    "media": "c.media({ nom: 'mois-03', alt: \"Crocus jaunes dans l'herbe\", cadrage: '50% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-04": {
+    "nom": "mois-04",
+    "source": "recu/murmures-viroin-80.jpg",
+    "role": "galerie",
+    "alt": "Haie de prunelliers en fleurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "07da004224d2dd94",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 150,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-04-480.webp",
+      "mois-04-800.webp",
+      "mois-04-1080.webp"
+    ],
+    "poids": {
+      "mois-04-480.webp": 103286,
+      "mois-04-800.webp": 265862,
+      "mois-04-1080.webp": 314740
+    },
+    "media": "c.media({ nom: 'mois-04', alt: \"Haie de prunelliers en fleurs\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-05": {
+    "nom": "mois-05",
+    "source": "recu/orchidee-poussant-pelouses-calcaires.jpg",
+    "role": "galerie",
+    "alt": "Une orchidée sauvage sur les pelouses calcaires",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "af8ec4f9013f9a99",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 26%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 274,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-05-480.webp",
+      "mois-05-800.webp",
+      "mois-05-1080.webp"
+    ],
+    "poids": {
+      "mois-05-480.webp": 71204,
+      "mois-05-800.webp": 182736,
+      "mois-05-1080.webp": 300756
+    },
+    "media": "c.media({ nom: 'mois-05', alt: \"Une orchidée sauvage sur les pelouses calcaires\", cadrage: '50% 26%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-06": {
+    "nom": "mois-06",
+    "source": "recu/jardin.jpg",
+    "role": "galerie",
+    "alt": "Le jardin fleuri, au bord de l'eau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "05f3e0bab9ae8007",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 29%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 63.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 94,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-06-480.webp",
+      "mois-06-800.webp",
+      "mois-06-1080.webp"
+    ],
+    "poids": {
+      "mois-06-480.webp": 61188,
+      "mois-06-800.webp": 128452,
+      "mois-06-1080.webp": 185164
+    },
+    "media": "c.media({ nom: 'mois-06', alt: \"Le jardin fleuri, au bord de l'eau\", cadrage: '50% 29%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-07": {
+    "nom": "mois-07",
+    "source": "recu/enfants-jouant-bord-viroin.jpg",
+    "role": "galerie",
+    "alt": "Deux enfants les pieds dans le Viroin, sous le vieux pont",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c6e137772a81aec3",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 59%",
+    "sujet": {
+      "x": 0,
+      "y": 4.2,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 50,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-07-480.webp",
+      "mois-07-800.webp",
+      "mois-07-1080.webp"
+    ],
+    "poids": {
+      "mois-07-480.webp": 70190,
+      "mois-07-800.webp": 169798,
+      "mois-07-1080.webp": 276746
+    },
+    "media": "c.media({ nom: 'mois-07', alt: \"Deux enfants les pieds dans le Viroin, sous le vieux pont\", cadrage: '50% 59%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-08": {
+    "nom": "mois-08",
+    "source": "recu/murmures-viroin-84.jpg",
+    "role": "galerie",
+    "alt": "Des enfants en bateau gonflable sur le Viroin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c1233198f8a4aa71",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "38% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 1200,
+      "source": [
+        1200,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-08-480.webp",
+      "mois-08-800.webp",
+      "mois-08-1080.webp"
+    ],
+    "poids": {
+      "mois-08-480.webp": 68436,
+      "mois-08-800.webp": 178420,
+      "mois-08-1080.webp": 295570
+    },
+    "media": "c.media({ nom: 'mois-08', alt: \"Des enfants en bateau gonflable sur le Viroin\", cadrage: '38% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-09": {
+    "nom": "mois-09",
+    "source": "recu/murmures-viroin-44.jpg",
+    "role": "galerie",
+    "alt": "Cueillette dans le verger, le vieux pont derrière les pommiers",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fe8d23a5d2cc209c",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "44% 33%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-09-480.webp",
+      "mois-09-800.webp",
+      "mois-09-1080.webp"
+    ],
+    "poids": {
+      "mois-09-480.webp": 79622,
+      "mois-09-800.webp": 199700,
+      "mois-09-1080.webp": 266076
+    },
+    "media": "c.media({ nom: 'mois-09', alt: \"Cueillette dans le verger, le vieux pont derrière les pommiers\", cadrage: '44% 33%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-10": {
+    "nom": "mois-10",
+    "source": "recu/murmures-viroin-29.jpg",
+    "role": "galerie",
+    "alt": "Feuilles d'automne au-dessus des rapides du Viroin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0a1afd009f3508c6",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 374,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-10-480.webp",
+      "mois-10-800.webp",
+      "mois-10-1080.webp"
+    ],
+    "poids": {
+      "mois-10-480.webp": 40368,
+      "mois-10-800.webp": 93662,
+      "mois-10-1080.webp": 147924
+    },
+    "media": "c.media({ nom: 'mois-10', alt: \"Feuilles d'automne au-dessus des rapides du Viroin\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-11": {
+    "nom": "mois-11",
+    "source": "recu/murmures-viroin-60.jpg",
+    "role": "galerie",
+    "alt": "Brume du matin sur la vallée, le clocher au loin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c7e85ea40d11eb1e",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "56% 50%",
+    "sujet": {
+      "x": 4.2,
+      "y": 0,
+      "l": 95.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 190,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-11-480.webp",
+      "mois-11-800.webp",
+      "mois-11-1080.webp"
+    ],
+    "poids": {
+      "mois-11-480.webp": 16414,
+      "mois-11-800.webp": 47534,
+      "mois-11-1080.webp": 89750
+    },
+    "media": "c.media({ nom: 'mois-11', alt: \"Brume du matin sur la vallée, le clocher au loin\", cadrage: '56% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "mois-12": {
+    "nom": "mois-12",
+    "source": "recu/murmures-viroin-47.jpg",
+    "role": "galerie",
+    "alt": "Un chat endormi devant le poêle à bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "79bec43385328f8d",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 314,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mois-12-480.webp",
+      "mois-12-800.webp",
+      "mois-12-1080.webp"
+    ],
+    "poids": {
+      "mois-12-480.webp": 14004,
+      "mois-12-800.webp": 30308,
+      "mois-12-1080.webp": 47526
+    },
+    "media": "c.media({ nom: 'mois-12', alt: \"Un chat endormi devant le poêle à bois\", cadrage: '50% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "pq-familles": {
+    "nom": "pq-familles",
+    "source": "recu/murmures-viroin-34.jpg",
+    "role": "carte-service",
+    "alt": "Une famille en promenade dans la forêt d'automne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e5ed93fc2fff6ee1",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 667,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "pq-familles-480.webp",
+      "pq-familles-640.webp",
+      "pq-familles-960.webp"
+    ],
+    "poids": {
+      "pq-familles-480.webp": 101986,
+      "pq-familles-640.webp": 163866,
+      "pq-familles-960.webp": 296866
+    },
+    "media": "c.media({ nom: 'pq-familles', alt: \"Une famille en promenade dans la forêt d'automne\", cadrage: '50% 47%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "pq-velo": {
+    "nom": "pq-velo",
+    "source": "recu/vtt-collines-autour-treignes.jpg",
+    "role": "carte-service",
+    "alt": "Un VTT posé contre un arbre dans la brume, sur les collines autour de Treignes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5413e2bdd9d6741c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 218,
+      "top": 0,
+      "width": 768,
+      "height": 960,
+      "source": [
+        1280,
+        960
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 768 px après recadrage)"
+    ],
+    "fichiers": [
+      "pq-velo-480.webp",
+      "pq-velo-640.webp",
+      "pq-velo-960.webp"
+    ],
+    "poids": {
+      "pq-velo-480.webp": 72850,
+      "pq-velo-640.webp": 119544,
+      "pq-velo-960.webp": 200264
+    },
+    "media": "c.media({ nom: 'pq-velo', alt: \"Un VTT posé contre un arbre dans la brume, sur les collines autour de Treignes\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "pq-rando": {
+    "nom": "pq-rando",
+    "source": "recu/randonnee-pres-gite-murmures.jpg",
+    "role": "carte-service",
+    "alt": "Une randonneuse sur un sentier vert près du gîte",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ae81d0d4e66b04b0",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 407,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "pq-rando-480.webp",
+      "pq-rando-640.webp",
+      "pq-rando-960.webp"
+    ],
+    "poids": {
+      "pq-rando-480.webp": 104332,
+      "pq-rando-640.webp": 188714,
+      "pq-rando-960.webp": 289862
+    },
+    "media": "c.media({ nom: 'pq-rando', alt: \"Une randonneuse sur un sentier vert près du gîte\", cadrage: '50% 66%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "pq-peche": {
+    "nom": "pq-peche",
+    "source": "recu/pecheur-mouche-viroin-cote.jpg",
+    "role": "carte-service",
+    "alt": "Un pêcheur à la mouche dans le Viroin, à côté du gîte",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0bb8548ff45c9311",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 367,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "pq-peche-480.webp",
+      "pq-peche-640.webp",
+      "pq-peche-960.webp"
+    ],
+    "poids": {
+      "pq-peche-480.webp": 87972,
+      "pq-peche-640.webp": 139780,
+      "pq-peche-960.webp": 245200
+    },
+    "media": "c.media({ nom: 'pq-peche', alt: \"Un pêcheur à la mouche dans le Viroin, à côté du gîte\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "pq-chiens": {
+    "nom": "pq-chiens",
+    "source": "recu/promenade-depuis-gite-murmures.jpg",
+    "role": "carte-service",
+    "alt": "Pique-nique sur les hauteurs, un chien blanc couché dans l'herbe",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "49d9df587a0efb9e",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 39%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 507,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "pq-chiens-480.webp",
+      "pq-chiens-640.webp",
+      "pq-chiens-960.webp"
+    ],
+    "poids": {
+      "pq-chiens-480.webp": 37540,
+      "pq-chiens-640.webp": 60914,
+      "pq-chiens-960.webp": 109016
+    },
+    "media": "c.media({ nom: 'pq-chiens', alt: \"Pique-nique sur les hauteurs, un chien blanc couché dans l'herbe\", cadrage: '50% 39%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "hotes": {
+    "nom": "hotes",
+    "source": "recu/famille-proprietaire-lors-travaux.jpg",
+    "role": "portrait",
+    "alt": "La famille propriétaire, lors des travaux de rénovation, autour de la table du jardin",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "fef3905fb4921ae4",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "40% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "hotes-480.webp",
+      "hotes-640.webp",
+      "hotes-784.webp"
+    ],
+    "poids": {
+      "hotes-480.webp": 37056,
+      "hotes-640.webp": 59886,
+      "hotes-784.webp": 82878
+    },
+    "media": "c.media({ nom: 'hotes', alt: \"La famille propriétaire, lors des travaux de rénovation, autour de la table du jardin\", cadrage: '40% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 3' })"
+  },
+  "appel": {
+    "nom": "appel",
+    "source": "recu/vieux-pont-enjambant-viroin.jpg",
+    "role": "section-fond",
+    "alt": "Le vieux pont de Treignes et le Viroin, depuis la berge du jardin",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "1ff1b467ff102347",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 59%"
+    },
+    "cadrage": "43% 51%",
+    "sujet": {
+      "x": 6.3,
+      "y": 0,
+      "l": 90.6,
+      "h": 94.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 208,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "appel-640.webp",
+      "appel-1280.webp",
+      "appel-1920.webp",
+      "appel-mobile-640.webp",
+      "appel-mobile-1080.webp"
+    ],
+    "poids": {
+      "appel-640.webp": 71906,
+      "appel-1280.webp": 251116,
+      "appel-1920.webp": 304580,
+      "appel-mobile-640.webp": 194384,
+      "appel-mobile-1080.webp": 290436
+    },
+    "media": "c.media({ nom: 'appel', alt: \"Le vieux pont de Treignes et le Viroin, depuis la berge du jardin\", cadrage: '43% 51%', cadrageMobile: '50% 59%', sizes: '100vw' })"
+  },
+  "gite-ouverture": {
+    "nom": "gite-ouverture",
+    "source": "recu/entree-arriere-terrasse-couverte.jpg",
+    "role": "ouverture",
+    "alt": "La terrasse couverte à l'arrière de la maison, avec la vue sur le pont",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4b4deb98a586e08c",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 34%"
+    },
+    "cadrage": "37% 34%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 80.9,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,08 fois (source de 1777 px après recadrage)"
+    ],
+    "fichiers": [
+      "gite-ouverture-640.webp",
+      "gite-ouverture-1280.webp",
+      "gite-ouverture-1920.webp",
+      "gite-ouverture-mobile-640.webp",
+      "gite-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "gite-ouverture-640.webp": 48112,
+      "gite-ouverture-1280.webp": 136584,
+      "gite-ouverture-1920.webp": 221866,
+      "gite-ouverture-mobile-640.webp": 65330,
+      "gite-ouverture-mobile-1080.webp": 117324
+    },
+    "media": "c.media({ nom: 'gite-ouverture', alt: \"La terrasse couverte à l'arrière de la maison, avec la vue sur le pont\", cadrage: '37% 34%', cadrageMobile: '50% 34%', sizes: '100vw', priorite: true })",
+    "photo_du_lieu": true
+  },
+  "gite-salle": {
+    "nom": "gite-salle",
+    "source": "recu/murmures-viroin-36.jpg",
+    "role": "galerie",
+    "alt": "La salle à manger et sa grande table en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "279c2d124efe6d87",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "40% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 334,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-salle-480.webp",
+      "gite-salle-640.webp",
+      "gite-salle-960.webp"
+    ],
+    "poids": {
+      "gite-salle-480.webp": 28044,
+      "gite-salle-640.webp": 42816,
+      "gite-salle-960.webp": 79786
+    },
+    "media": "c.media({ nom: 'gite-salle', alt: \"La salle à manger et sa grande table en bois\", cadrage: '40% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "gite-cuisine": {
+    "nom": "gite-cuisine",
+    "source": "recu/murmures-viroin-83.jpg",
+    "role": "galerie",
+    "alt": "La cuisine équipée, ouverte sur la table",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5e68fe17011fb8fd",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "42% 60%",
+    "sujet": {
+      "x": 9.4,
+      "y": 0,
+      "l": 84.4,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 107,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1440
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-cuisine-480.webp",
+      "gite-cuisine-640.webp",
+      "gite-cuisine-960.webp"
+    ],
+    "poids": {
+      "gite-cuisine-480.webp": 22532,
+      "gite-cuisine-640.webp": 37718,
+      "gite-cuisine-960.webp": 69434
+    },
+    "media": "c.media({ nom: 'gite-cuisine', alt: \"La cuisine équipée, ouverte sur la table\", cadrage: '42% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })",
+    "photo_du_lieu": true
+  },
+  "gite-chambre1": {
+    "nom": "gite-chambre1",
+    "source": "recu/chambre-2-personnes.jpg",
+    "role": "galerie",
+    "alt": "La chambre 1 : deux lits de 90 rapprochés en lit double",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f5ef747d7a91ac54",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 44%",
+    "sujet": {
+      "x": 6.3,
+      "y": 18.2,
+      "l": 56.3,
+      "h": 68.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-chambre1-480.webp",
+      "gite-chambre1-640.webp",
+      "gite-chambre1-960.webp"
+    ],
+    "poids": {
+      "gite-chambre1-480.webp": 10966,
+      "gite-chambre1-640.webp": 16762,
+      "gite-chambre1-960.webp": 28652
+    },
+    "media": "c.media({ nom: 'gite-chambre1', alt: \"La chambre 1 : deux lits de 90 rapprochés en lit double\", cadrage: '49% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })",
+    "photo_du_lieu": true
+  },
+  "gite-chambre2": {
+    "nom": "gite-chambre2",
+    "source": "recu/murmures-viroin-68.jpg",
+    "role": "galerie",
+    "alt": "La chambre familiale et son lit superposé",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "89796373332d6aff",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "44% 64%",
+    "sujet": {
+      "x": 0,
+      "y": 13.4,
+      "l": 100,
+      "h": 73.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.63,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-chambre2-480.webp",
+      "gite-chambre2-640.webp",
+      "gite-chambre2-960.webp"
+    ],
+    "poids": {
+      "gite-chambre2-480.webp": 13690,
+      "gite-chambre2-640.webp": 19028,
+      "gite-chambre2-960.webp": 32494
+    },
+    "media": "c.media({ nom: 'gite-chambre2', alt: \"La chambre familiale et son lit superposé\", cadrage: '44% 64%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "gite-douche": {
+    "nom": "gite-douche",
+    "source": "recu/murmures-viroin-37.jpg",
+    "role": "galerie",
+    "alt": "La douche pluie de la salle de bain",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cd75c1e51e36f2d2",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "44% 25%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 78.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.87,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-douche-480.webp",
+      "gite-douche-640.webp",
+      "gite-douche-960.webp"
+    ],
+    "poids": {
+      "gite-douche-480.webp": 21246,
+      "gite-douche-640.webp": 32296,
+      "gite-douche-960.webp": 57644
+    },
+    "media": "c.media({ nom: 'gite-douche', alt: \"La douche pluie de la salle de bain\", cadrage: '44% 25%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "gite-jardin": {
+    "nom": "gite-jardin",
+    "source": "recu/murmures-viroin-7.jpg",
+    "role": "galerie",
+    "alt": "Le jardin clos par une barrière en châtaignier, la rivière derrière",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4885d39291f3b648",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-jardin-480.webp",
+      "gite-jardin-640.webp",
+      "gite-jardin-960.webp"
+    ],
+    "poids": {
+      "gite-jardin-480.webp": 54110,
+      "gite-jardin-640.webp": 96654,
+      "gite-jardin-960.webp": 199138
+    },
+    "media": "c.media({ nom: 'gite-jardin', alt: \"Le jardin clos par une barrière en châtaignier, la rivière derrière\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })",
+    "photo_du_lieu": true
+  },
+  "gite-verger": {
+    "nom": "gite-verger",
+    "source": "recu/murmures-viroin-62.jpg",
+    "role": "galerie",
+    "alt": "Le verger au lever du soleil, le vieux pont à contre-jour",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "98160031079670f8",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "45% 38%",
+    "sujet": {
+      "x": 3.1,
+      "y": 4.7,
+      "l": 96.9,
+      "h": 75.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-verger-480.webp",
+      "gite-verger-640.webp",
+      "gite-verger-960.webp"
+    ],
+    "poids": {
+      "gite-verger-480.webp": 45188,
+      "gite-verger-640.webp": 84230,
+      "gite-verger-960.webp": 191012
+    },
+    "media": "c.media({ nom: 'gite-verger', alt: \"Le verger au lever du soleil, le vieux pont à contre-jour\", cadrage: '45% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })",
+    "photo_du_lieu": true
+  },
+  "gite-balcon": {
+    "nom": "gite-balcon",
+    "source": "recu/murmures-viroin-41.jpg",
+    "role": "galerie",
+    "alt": "La vue du balcon sur le jardin, le verger et la rivière",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d9d6cde26ecf68b1",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-balcon-480.webp",
+      "gite-balcon-640.webp",
+      "gite-balcon-960.webp"
+    ],
+    "poids": {
+      "gite-balcon-480.webp": 20094,
+      "gite-balcon-640.webp": 36868,
+      "gite-balcon-960.webp": 80630
+    },
+    "media": "c.media({ nom: 'gite-balcon', alt: \"La vue du balcon sur le jardin, le verger et la rivière\", cadrage: '48% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })",
+    "photo_du_lieu": true
+  },
+  "gite-fenetre": {
+    "nom": "gite-fenetre",
+    "source": "recu/murmures-viroin-38.jpg",
+    "role": "galerie",
+    "alt": "Une fenêtre ouverte sur la vallée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e892dbf2f8523e82",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 4.5,
+      "y": 0,
+      "l": 90.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 67,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-fenetre-480.webp",
+      "gite-fenetre-640.webp",
+      "gite-fenetre-960.webp"
+    ],
+    "poids": {
+      "gite-fenetre-480.webp": 21794,
+      "gite-fenetre-640.webp": 33910,
+      "gite-fenetre-960.webp": 63866
+    },
+    "media": "c.media({ nom: 'gite-fenetre', alt: \"Une fenêtre ouverte sur la vallée\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "gite-tarte": {
+    "nom": "gite-tarte",
+    "source": "recu/murmures-viroin-71.jpg",
+    "role": "galerie",
+    "alt": "Une tarte et une théière sur la table, devant la fenêtre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1390dd28e2b021fe",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 479,
+      "top": 0,
+      "width": 1083,
+      "height": 1354,
+      "source": [
+        2000,
+        1354
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-tarte-480.webp",
+      "gite-tarte-640.webp",
+      "gite-tarte-960.webp"
+    ],
+    "poids": {
+      "gite-tarte-480.webp": 24134,
+      "gite-tarte-640.webp": 34280,
+      "gite-tarte-960.webp": 56480
+    },
+    "media": "c.media({ nom: 'gite-tarte', alt: \"Une tarte et une théière sur la table, devant la fenêtre\", cadrage: '50% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "gite-jeux": {
+    "nom": "gite-jeux",
+    "source": "recu/jeux-societe-disposition-gite.jpg",
+    "role": "vignette",
+    "alt": "L'armoire des jeux de société du gîte",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f766167f5f104126",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "54% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 96.3,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 62,
+      "top": 0,
+      "width": 1688,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-jeux-480.webp",
+      "gite-jeux-640.webp",
+      "gite-jeux-1280.webp"
+    ],
+    "poids": {
+      "gite-jeux-480.webp": 28822,
+      "gite-jeux-640.webp": 44436,
+      "gite-jeux-1280.webp": 113698
+    },
+    "media": "c.media({ nom: 'gite-jeux', alt: \"L'armoire des jeux de société du gîte\", cadrage: '54% 58%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "gite-train": {
+    "nom": "gite-train",
+    "source": "recu/circuit-train-bois-brio.jpg",
+    "role": "vignette",
+    "alt": "Le circuit de train en bois pour les enfants",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1c5797836a55c332",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 97
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 92,
+      "width": 1280,
+      "height": 853,
+      "source": [
+        1280,
+        960
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-train-480.webp",
+      "gite-train-640.webp",
+      "gite-train-1280.webp"
+    ],
+    "poids": {
+      "gite-train-480.webp": 18118,
+      "gite-train-640.webp": 26512,
+      "gite-train-1280.webp": 64666
+    },
+    "media": "c.media({ nom: 'gite-train', alt: \"Le circuit de train en bois pour les enfants\", cadrage: '45% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "gite-hall": {
+    "nom": "gite-hall",
+    "source": "recu/hall-entree.jpg",
+    "role": "galerie",
+    "alt": "Le hall d'entrée lumineux",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1258f72210dc4630",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "43% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 91.7,
+      "h": 96.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gite-hall-480.webp",
+      "gite-hall-640.webp",
+      "gite-hall-960.webp"
+    ],
+    "poids": {
+      "gite-hall-480.webp": 23082,
+      "gite-hall-640.webp": 35006,
+      "gite-hall-960.webp": 60200
+    },
+    "media": "c.media({ nom: 'gite-hall', alt: \"Le hall d'entrée lumineux\", cadrage: '43% 56%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "tarifs-ouverture": {
+    "nom": "tarifs-ouverture",
+    "source": "recu/murmures-viroin-30.jpg",
+    "role": "galerie",
+    "alt": "La table de la salle à manger devant la baie vitrée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "56dcba98b061df20",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 847,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tarifs-ouverture-480.webp",
+      "tarifs-ouverture-640.webp",
+      "tarifs-ouverture-960.webp"
+    ],
+    "poids": {
+      "tarifs-ouverture-480.webp": 29272,
+      "tarifs-ouverture-640.webp": 45578,
+      "tarifs-ouverture-960.webp": 80676
+    },
+    "media": "c.media({ nom: 'tarifs-ouverture', alt: \"La table de la salle à manger devant la baie vitrée\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "autour-ouverture": {
+    "nom": "autour-ouverture",
+    "source": "recu/olloy-point-vue.jpg",
+    "role": "ouverture",
+    "alt": "La vallée du Viroin vue des hauteurs d'Olloy, le village dans les forêts",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8e3fe5aecd9cd4fb",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "44% 29%"
+    },
+    "cadrage": "44% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 30,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "autour-ouverture-640.webp",
+      "autour-ouverture-1280.webp",
+      "autour-ouverture-1920.webp",
+      "autour-ouverture-mobile-640.webp",
+      "autour-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "autour-ouverture-640.webp": 62872,
+      "autour-ouverture-1280.webp": 216096,
+      "autour-ouverture-1920.webp": 299024,
+      "autour-ouverture-mobile-640.webp": 87506,
+      "autour-ouverture-mobile-1080.webp": 231202
+    },
+    "media": "c.media({ nom: 'autour-ouverture', alt: \"La vallée du Viroin vue des hauteurs d'Olloy, le village dans les forêts\", cadrage: '44% 36%', cadrageMobile: '44% 29%', sizes: '100vw', priorite: true })"
+  },
+  "au-fondry": {
+    "nom": "au-fondry",
+    "source": "recu/fondry-chiens-nismes-joyau.jpg",
+    "role": "carte-service",
+    "alt": "Le Fondry des Chiens à Nismes, rochers de calcaire",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "589a465e5fbe138e",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 400,
+      "width": 1333,
+      "height": 1000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-fondry-480.webp",
+      "au-fondry-640.webp",
+      "au-fondry-1168.webp"
+    ],
+    "poids": {
+      "au-fondry-480.webp": 35178,
+      "au-fondry-640.webp": 59618,
+      "au-fondry-1168.webp": 156252
+    },
+    "media": "c.media({ nom: 'au-fondry', alt: \"Le Fondry des Chiens à Nismes, rochers de calcaire\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-montagne": {
+    "nom": "au-montagne",
+    "source": "recu/montagne-buis-paradis-naturel.jpg",
+    "role": "carte-service",
+    "alt": "La Montagne-aux-Buis et ses pelouses",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "560a88cf36be93a4",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 72,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-montagne-480.webp",
+      "au-montagne-640.webp",
+      "au-montagne-1168.webp"
+    ],
+    "poids": {
+      "au-montagne-480.webp": 27578,
+      "au-montagne-640.webp": 47464,
+      "au-montagne-1168.webp": 151804
+    },
+    "media": "c.media({ nom: 'au-montagne', alt: \"La Montagne-aux-Buis et ses pelouses\", cadrage: '50% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-virelles": {
+    "nom": "au-virelles",
+    "source": "recu/etang-virelles.jpg",
+    "role": "carte-service",
+    "alt": "L'étang de Virelles et ses roseaux",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c025dd9e225fbead",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-virelles-480.webp",
+      "au-virelles-640.webp",
+      "au-virelles-1168.webp"
+    ],
+    "poids": {
+      "au-virelles-480.webp": 24022,
+      "au-virelles-640.webp": 39906,
+      "au-virelles-1168.webp": 104686
+    },
+    "media": "c.media({ nom: 'au-virelles', alt: \"L'étang de Virelles et ses roseaux\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-foret": {
+    "nom": "au-foret",
+    "source": "recu/foret.jpg",
+    "role": "carte-service",
+    "alt": "Un sentier dans la forêt ardennaise",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d819de93799984c1",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "61% 25%",
+    "sujet": {
+      "x": 1.5,
+      "y": 0,
+      "l": 98.5,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 223,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-foret-480.webp",
+      "au-foret-640.webp",
+      "au-foret-1168.webp"
+    ],
+    "poids": {
+      "au-foret-480.webp": 62744,
+      "au-foret-640.webp": 109708,
+      "au-foret-1168.webp": 290002
+    },
+    "media": "c.media({ nom: 'au-foret', alt: \"Un sentier dans la forêt ardennaise\", cadrage: '61% 25%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-pelouses": {
+    "nom": "au-pelouses",
+    "source": "recu/promenade-pelouses-calcicoles-pres.jpg",
+    "role": "carte-service",
+    "alt": "Promenade sur les pelouses calcicoles près de Treignes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cd13c18b27aae13b",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 30%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 132,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-pelouses-480.webp",
+      "au-pelouses-640.webp",
+      "au-pelouses-1168.webp"
+    ],
+    "poids": {
+      "au-pelouses-480.webp": 35478,
+      "au-pelouses-640.webp": 59738,
+      "au-pelouses-1168.webp": 172898
+    },
+    "media": "c.media({ nom: 'au-pelouses', alt: \"Promenade sur les pelouses calcicoles près de Treignes\", cadrage: '50% 30%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-train": {
+    "nom": "au-train",
+    "source": "recu/train-vapeur-parcourant-vallee.jpg",
+    "role": "carte-service",
+    "alt": "Le train à vapeur dans la vallée du Viroin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "593bc1d0a38e0ad6",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "65% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 223,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-train-480.webp",
+      "au-train-640.webp",
+      "au-train-1168.webp"
+    ],
+    "poids": {
+      "au-train-480.webp": 32376,
+      "au-train-640.webp": 50270,
+      "au-train-1168.webp": 116124
+    },
+    "media": "c.media({ nom: 'au-train', alt: \"Le train à vapeur dans la vallée du Viroin\", cadrage: '65% 36%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-ecole": {
+    "nom": "au-ecole",
+    "source": "recu/ecole-autrefois.jpg",
+    "role": "carte-service",
+    "alt": "L'ardoise de l'École d'autrefois à Treignes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4bcea9591a9f4bda",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 21.2,
+      "y": 9.1,
+      "l": 66.9,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-ecole-480.webp",
+      "au-ecole-640.webp",
+      "au-ecole-1168.webp"
+    ],
+    "poids": {
+      "au-ecole-480.webp": 21512,
+      "au-ecole-640.webp": 32552,
+      "au-ecole-1168.webp": 78862
+    },
+    "media": "c.media({ nom: 'au-ecole', alt: \"L'ardoise de l'École d'autrefois à Treignes\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-ecomusee": {
+    "nom": "au-ecomusee",
+    "source": "recu/ecomusee-viroin-musee-vie.jpg",
+    "role": "carte-service",
+    "alt": "Une salle de l'Écomusée du Viroin",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "03371f276de9d9cd",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "52% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 223,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-ecomusee-480.webp",
+      "au-ecomusee-640.webp",
+      "au-ecomusee-1168.webp"
+    ],
+    "poids": {
+      "au-ecomusee-480.webp": 23512,
+      "au-ecomusee-640.webp": 36256,
+      "au-ecomusee-1168.webp": 87932
+    },
+    "media": "c.media({ nom: 'au-ecomusee', alt: \"Une salle de l'Écomusée du Viroin\", cadrage: '52% 46%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-vtt": {
+    "nom": "au-vtt",
+    "source": "recu/murmures-viroin-88.jpg",
+    "role": "carte-service",
+    "alt": "Un vététiste sur les collines, un château au loin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d99dfbef5e14409c",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "56% 51%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 960,
+      "source": [
+        1280,
+        960
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-vtt-480.webp",
+      "au-vtt-640.webp",
+      "au-vtt-1168.webp"
+    ],
+    "poids": {
+      "au-vtt-480.webp": 45256,
+      "au-vtt-640.webp": 78718,
+      "au-vtt-1168.webp": 248712
+    },
+    "media": "c.media({ nom: 'au-vtt', alt: \"Un vététiste sur les collines, un château au loin\", cadrage: '56% 51%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-meuse": {
+    "nom": "au-meuse",
+    "source": "recu/velo-long-meuse-france.jpg",
+    "role": "carte-service",
+    "alt": "À vélo le long de la Meuse",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1dcc8aeb0efcab9a",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "55% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 960,
+      "source": [
+        1280,
+        960
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-meuse-480.webp",
+      "au-meuse-640.webp",
+      "au-meuse-1168.webp"
+    ],
+    "poids": {
+      "au-meuse-480.webp": 37278,
+      "au-meuse-640.webp": 66494,
+      "au-meuse-1168.webp": 226486
+    },
+    "media": "c.media({ nom: 'au-meuse', alt: \"À vélo le long de la Meuse\", cadrage: '55% 42%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-accro": {
+    "nom": "au-accro",
+    "source": "recu/accrobranche-pres-viroinval.jpg",
+    "role": "carte-service",
+    "alt": "Parcours dans les arbres près de Viroinval",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "69ea03259dea2930",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "67% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 200,
+      "width": 1333,
+      "height": 1000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-accro-480.webp",
+      "au-accro-640.webp",
+      "au-accro-1168.webp"
+    ],
+    "poids": {
+      "au-accro-480.webp": 63730,
+      "au-accro-640.webp": 108436,
+      "au-accro-1168.webp": 294310
+    },
+    "media": "c.media({ nom: 'au-accro', alt: \"Parcours dans les arbres près de Viroinval\", cadrage: '67% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-terroir": {
+    "nom": "au-terroir",
+    "source": "recu/produits-terroir-region-viroinval.jpg",
+    "role": "carte-service",
+    "alt": "Fruits et légumes d'une épicerie bio de la région",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3c3db7031317166c",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-terroir-480.webp",
+      "au-terroir-640.webp",
+      "au-terroir-1168.webp"
+    ],
+    "poids": {
+      "au-terroir-480.webp": 39046,
+      "au-terroir-640.webp": 61042,
+      "au-terroir-1168.webp": 148076
+    },
+    "media": "c.media({ nom: 'au-terroir', alt: \"Fruits et légumes d'une épicerie bio de la région\", cadrage: '47% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-biere": {
+    "nom": "au-biere",
+    "source": "recu/bierre-fagnes.jpg",
+    "role": "carte-service",
+    "alt": "Un verre de bière des Fagnes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9fcce1802f822f77",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "43% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 81.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 440,
+      "width": 1333,
+      "height": 1000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-biere-480.webp",
+      "au-biere-640.webp",
+      "au-biere-1168.webp"
+    ],
+    "poids": {
+      "au-biere-480.webp": 13282,
+      "au-biere-640.webp": 19852,
+      "au-biere-1168.webp": 44436
+    },
+    "media": "c.media({ nom: 'au-biere', alt: \"Un verre de bière des Fagnes\", cadrage: '43% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-pain": {
+    "nom": "au-pain",
+    "source": "recu/boulangerie-maz-pain-mazee.jpg",
+    "role": "carte-service",
+    "alt": "L'enseigne de la boulangerie Le Maz'Pain à Mazée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "40c534615d025a82",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "61% 50%",
+    "sujet": {
+      "x": 18.2,
+      "y": 0,
+      "l": 77.3,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 280,
+      "width": 1333,
+      "height": 1000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-pain-480.webp",
+      "au-pain-640.webp",
+      "au-pain-1168.webp"
+    ],
+    "poids": {
+      "au-pain-480.webp": 27426,
+      "au-pain-640.webp": 43874,
+      "au-pain-1168.webp": 112614
+    },
+    "media": "c.media({ nom: 'au-pain', alt: \"L'enseigne de la boulangerie Le Maz'Pain à Mazée\", cadrage: '61% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "au-kayak": {
+    "nom": "au-kayak",
+    "source": "recu/murmures-viroin-84.jpg",
+    "role": "carte-service",
+    "alt": "Des enfants en bateau gonflable sur le Viroin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ebbb7573c2644faa",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "38% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 142,
+      "width": 1200,
+      "height": 900,
+      "source": [
+        1200,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "au-kayak-480.webp",
+      "au-kayak-640.webp",
+      "au-kayak-1168.webp"
+    ],
+    "poids": {
+      "au-kayak-480.webp": 51988,
+      "au-kayak-640.webp": 89896,
+      "au-kayak-1168.webp": 251968
+    },
+    "media": "c.media({ nom: 'au-kayak', alt: \"Des enfants en bateau gonflable sur le Viroin\", cadrage: '38% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "contact-village": {
+    "nom": "contact-village",
+    "source": "recu/arrivee-village-treignes.jpg",
+    "role": "vignette",
+    "alt": "L'arrivée au village de Treignes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d2d34e0c19cfbf45",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "51% 33%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "contact-village-480.webp",
+      "contact-village-640.webp",
+      "contact-village-1280.webp"
+    ],
+    "poids": {
+      "contact-village-480.webp": 22760,
+      "contact-village-640.webp": 40808,
+      "contact-village-1280.webp": 143086
+    },
+    "media": "c.media({ nom: 'contact-village', alt: \"L'arrivée au village de Treignes\", cadrage: '51% 33%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "introuvable": {
+    "nom": "introuvable",
+    "source": "recu/murmures-viroin-61.jpg",
+    "role": "404",
+    "alt": "Un sentier dans les herbes sèches, dans la brume du matin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "90ca0ee8079371e3",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 44%"
+    },
+    "cadrage": "56% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 380,
+      "width": 1500,
+      "height": 1000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "introuvable-640.webp",
+      "introuvable-1280.webp",
+      "introuvable-1600.webp",
+      "introuvable-mobile-640.webp",
+      "introuvable-mobile-1080.webp"
+    ],
+    "poids": {
+      "introuvable-640.webp": 42692,
+      "introuvable-1280.webp": 180242,
+      "introuvable-1600.webp": 242324,
+      "introuvable-mobile-640.webp": 133538,
+      "introuvable-mobile-1080.webp": 291142
+    },
+    "media": "c.media({ nom: 'introuvable', alt: \"Un sentier dans les herbes sèches, dans la brume du matin\", cadrage: '56% 50%', cadrageMobile: '50% 44%', sizes: '100vw', ratio: '3 / 2' })"
+  },
+  "label-epis": {
+    "nom": "label-epis",
+    "source": "recu/logo-clair.png",
+    "role": "logo-client",
+    "alt": "Gîte de Wallonie, classé trois épis",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "495cf921e8cf52ea",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "label-epis-160.webp",
+      "label-epis-320.webp"
+    ],
+    "poids": {
+      "label-epis-160.webp": 3574,
+      "label-epis-320.webp": 8016
+    },
+    "media": "c.media({ nom: 'label-epis', alt: \"Gîte de Wallonie, classé trois épis\", sizes: '160px' })"
+  },
+  "label-velo": {
+    "nom": "label-velo",
+    "source": "recu/logo-3.png",
+    "role": "logo-client",
+    "alt": "Label Bienvenue vélo",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "ea1c7fe5eb54ce03",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "label-velo-160.webp",
+      "label-velo-320.webp"
+    ],
+    "poids": {
+      "label-velo-160.webp": 4654,
+      "label-velo-320.webp": 10870
+    },
+    "media": "c.media({ nom: 'label-velo', alt: \"Label Bienvenue vélo\", sizes: '160px' })"
+  }
+}

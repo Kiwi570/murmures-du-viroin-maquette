@@ -1,0 +1,63 @@
+[
+ {
+  "nom": "ordinateur",
+  "nombre": 1,
+  "part": 99,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 0,
+  "main": 33,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Avril",
+    "Juillet",
+    "Octobre"
+   ]
+  }
+ },
+ {
+  "nom": "telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 1.4,
+  "epingle": null,
+  "change": null,
+  "seul": 6,
+  "main": 66,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Avril",
+    "Juillet",
+    "Octobre"
+   ]
+  }
+ },
+ {
+  "nom": "petit-telephone",
+  "nombre": 1,
+  "part": null,
+  "longueur": 1.6,
+  "epingle": null,
+  "change": null,
+  "seul": 11,
+  "main": 98,
+  "arret": 1,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Avril",
+    "Juillet",
+    "Octobre"
+   ]
+  },
+  "erreur": "page.evaluate: TypeError: Cannot read properties of null (reading 'querySelectorAll')"
+ }
+]

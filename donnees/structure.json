@@ -1,0 +1,34 @@
+{
+ "@context": "https://schema.org",
+ "@type": "LodgingBusiness",
+ "name": "Les Murmures du Viroin",
+ "description": "Gîte rural classé trois épis (Gîtes de Wallonie), au bord du Viroin, dans le parc naturel Viroin-Hermeton. Jusqu’à 9 personnes.",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "28 rue du Ternia",
+  "postalCode": "5670",
+  "addressLocality": "Treignes",
+  "addressRegion": "Namur",
+  "addressCountry": "BE"
+ },
+ "telephone": "+32 494 93 30 22",
+ "email": "lesmurmuresduviroin@gmail.com",
+ "petsAllowed": true,
+ "amenityFeature": [
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Accès direct à la rivière",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Wifi",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Garage pour vélos",
+   "value": true
+  }
+ ]
+}

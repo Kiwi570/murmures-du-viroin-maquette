@@ -1,0 +1,18 @@
+{
+ "id": "20261216-195157-standard-cible-partiel",
+ "date": "2026-12-16T18:53:39.213Z",
+ "date_locale": "2026-12-16T19:53:39+01:00",
+ "niveau": "standard",
+ "pages": "/contact,/tarifs",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "films"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 10,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}
