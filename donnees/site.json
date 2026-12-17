@@ -2,14 +2,40 @@
   "nom": "Les Murmures du Viroin",
   "adresse": "https://murmures-du-viroin-maquette.vercel.app",
   "siteActuel": "www.lesmurmuresduviroin.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "le-gite", "tarifs", "autour", "contact"],
-  "actionEntete": { "page": "tarifs", "ancre": "demande" },
-  "couleurs": { "fond": "#FBFAF7", "texte": "#1C2421", "voile": "#1E3A34", "theme": "#FBFAF7", "ouverture": "#1E3A34", "menu": "#FBFAF7" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "le-gite",
+    "tarifs",
+    "autour",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "tarifs",
+    "ancre": "demande"
+  },
+  "couleurs": {
+    "fond": "#FBFAF7",
+    "texte": "#1C2421",
+    "voile": "#1E3A34",
+    "theme": "#FBFAF7",
+    "ouverture": "#1E3A34",
+    "menu": "#FBFAF7"
+  },
   "formeVoile": "iris",
-  "contact": { "telephone": "+32 494 93 30 22", "telephoneLien": "+32494933022", "email": "lesmurmuresduviroin@gmail.com", "adresse": "28 rue du Ternia, B-5670 Treignes" },
-  "polices": ["/assets/fonts/petrona-500.woff2", "/assets/fonts/nunito-sans-400.woff2"],
+  "contact": {
+    "telephone": "+32 494 93 30 22",
+    "telephoneLien": "+32494933022",
+    "email": "lesmurmuresduviroin@gmail.com",
+    "adresse": "28 rue du Ternia, B-5670 Treignes"
+  },
+  "polices": [
+    "/assets/fonts/petrona-500.woff2",
+    "/assets/fonts/nunito-sans-400.woff2"
+  ],
   "imagePartage": "ouverture-1280.webp",
   "curseur": false
 }

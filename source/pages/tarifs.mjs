@@ -22,6 +22,7 @@ const T = {
     ['La semaine', 'En haute saison, du samedi 17 h au samedi 10 h. En juillet et août, elle passe avant les week-ends.'],
     ['Le milieu de semaine', 'Et les séjours hors semaines complètes : sur demande.'],
   ],
+  barre: { titre: 'L’année en un coup d’œil', note: 'Touchez un mois : son premier week-end se met dans la demande. Les vacances scolaires et les week-ends de fête passent en haute saison, quel que soit le mois.' },
   supplTitre: 'Suppléments, à la carte',
   suppl: [['60 €', 'Nettoyage de fin de séjour'], ['20 €', 'Par séjour, jusqu’à deux chiens'], ['15 €', 'Par set de linge de lit (draps, housse, taie)'], ['10 €', 'Par personne, linge de bain (2 serviettes, 1 gant)']],
   demandeTitre: 'Demander vos dates',
@@ -59,8 +60,15 @@ export default (c) => html`
 <section class="saisons conteneur" id="saisons">
   <h2 data-anime="lignes">${T.saisonsTitre}</h2>
   <ul class="saisons-liste" data-anime="cascade">
-    ${T.saisons.map((s) => html`<li class="saison saison--${s.cle}"><p class="saison-nom">${s.nom}</p><p class="saison-prix" data-prix><b>${s.prix}</b> ${s.unite}</p><p class="saison-mois">${s.mois}</p></li>`)}
+    ${T.saisons.map((s) => html`<li class="saison saison--${s.cle}"><p class="saison-nom">${s.nom}</p><p class="saison-prix" data-prix><b>${s.prix}</b> <span class="saison-unite">${s.unite}</span></p><p class="saison-mois">${s.mois}</p></li>`)}
   </ul>
+  <div class="annee-barre-bloc">
+    <p class="annee-barre-titre" data-anime>${T.barre.titre}</p>
+    <ol class="annee-barre" data-effet="barre-saisons">
+      ${c.donnees.mois.mois.map((m, i) => html`<li class="ab ab--${m.s}" style="--i:${i}">${c.lien('tarifs', { ancre: 'demande', params: `mois=${m.n}`, classe: 'ab-lien', texte: html`<span class="ab-m" aria-hidden="true">${m.court}</span><span class="visuellement-cache">${m.nom}, ${c.donnees.mois.saisons[m.s].nom.toLowerCase()}</span>`, attrs: `data-mois-lien="${m.n}" data-sans-transition` })}</li>`)}
+    </ol>
+    <p class="annee-barre-note" data-anime>${T.barre.note}</p>
+  </div>
   <dl class="formules" data-anime="cascade">${T.formules.map(([a, b]) => html`<div><dt>${a}</dt><dd>${b}</dd></div>`)}</dl>
   <div class="suppl">
     <h3 data-anime="lignes">${T.supplTitre}</h3>
@@ -146,6 +154,7 @@ export default (c) => html`
 
 <section class="carte-appel conteneur" id="question">
   <div class="carte-appel-boite">
+    ${c.media({ nom: 'hotes', alt: 'La famille propriétaire du gîte, autour de la table du jardin', classe: 'carte-appel-media', sizes: '160px', attrs: 'data-anime="rideau"' })}
     <h2 data-anime="lignes">${T.question.titre}</h2>
     <p data-anime>${T.question.texte}</p>
     <p class="carte-appel-actions" data-anime><a class="bouton" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} ${c.site.contact.telephone}</a><a class="lien-fleche" href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>

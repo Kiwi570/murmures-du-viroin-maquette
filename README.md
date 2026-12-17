@@ -44,12 +44,13 @@ Toutes les images sont de vraies photos du site actuel du client. Aucune illustr
 - Prix à la semaine (haute saison) : non affichés, « le prix exact vous est confirmé ».
 - Disponibilités : le calendrier de la page Tarifs est une démonstration (nuits « réservé » d'exemple). À brancher sur le vrai calendrier ou l'outil de réservation du gîte.
 - Noms des hôtes : la section « Une famille installée dans la vallée » ne les donne pas. À fournir si le client le souhaite.
-- Photos : il n'y a pas de belle photo de la façade de la maison ; les photos des chambres et de la salle de bain sont un peu floues. Merci de fournir, si possible : la façade côté rue et côté jardin, chaque chambre en lumière du jour, la salle de bain, le garage, l'escalier du verger jusqu'à l'eau.
+- Photos : il n'y a pas de belle photo de la façade de la maison (la carte « À vélo » montre une maison de brique avec des cyclistes : à confirmer que c'est le gîte) ; les photos des chambres et de la salle de bain sont un peu floues. Merci de fournir, si possible : la façade côté rue et côté jardin, chaque chambre en lumière du jour, la salle de bain, le garage, l'escalier du verger jusqu'à l'eau.
 - Légendes de la galerie : les 25 photos de la galerie actuelle n'ont aucune légende ; les mois de la roue ont reçu une légende descriptive (« Perce-neige au bord du chemin »), à vérifier.
 
 **Incohérences du site actuel, à trancher par le client**
 - Linge : 15 € le set de lit et 10 € par personne pour le bain (page Tarifs), contre 10 € et 5 € par personne (Règlement). La maquette reprend la page Tarifs.
 - Capacité : « jusqu'à 8 personnes » (FAQ) contre « 8 couchages + 1 lit bébé, soit 9 personnes maximum » (Règlement). La maquette dit 9 personnes au plus.
+- Répartition des couchages (accueil, « Où chacun dort ») : 2 dans la chambre 1, 4 dans la chambre familiale (deux lits de 90 et le superposé), 2 sur le canapé convertible du salon, plus le lit bébé. Déduite des 8 couchages annoncés : à confirmer par le client.
 - Permis de pêche : à la supérette du village (page Pêcheurs) ou à l'ASBL La Treignoise (page Loisirs). La maquette dit « au village ».
 - Parc naturel Viroin-Hermeton (plusieurs pages) contre « Parc national de l'Entre-Sambre-et-Meuse » (FAQ). La maquette dit parc naturel Viroin-Hermeton.
 - Distances : « 15 ou 20 minutes » selon les versions du texte d'accueil.

@@ -1,0 +1,46 @@
+… fichiers
+  fait en 1 s
+… ouverture
+  fait en 34 s
+… mesures
+  18/234
+  44/234
+  74/234
+  92/234
+  119/234
+  144/234
+  168/234
+  197/234
+  217/234
+  fait en 290 s
+… mesures:balayage
+  fait en 46 s
+… films
+  fait en 137 s
+… bords
+  fait en 65 s
+… parcours:intro
+  fait en 60 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 138 s
+… parcours:hauteur
+  fait en 58 s
+… parcours:projet
+  fait en 0 s
+… ecran
+  fait en 14 s
+… fluidite
+  fait en 176 s
+… mouvement
+  fait en 104 s
+… vitesse
+  fait en 16 s
+… captures
+  fait en 141 s
+… safari
+  fait en 0 s
+
+Échecs : 0 · À regarder : 15 · Non lancé : 1
+Rapport : /home/claude/murmures-du-viroin-maquette/_audit/rapport/rapport.md (passe 20261216-201752-complet)

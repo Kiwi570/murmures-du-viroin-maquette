@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/petrona-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/nunito-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Petrona';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Petrona secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBFAF7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -127,8 +127,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="saisons conteneur" id="saisons">
   <h2 data-anime="lignes">Trois saisons, deux formules</h2>
   <ul class="saisons-liste" data-anime="cascade">
-    <li class="saison saison--b"><p class="saison-nom">Basse saison</p><p class="saison-prix" data-prix><b>240 €</b> le week-end</p><p class="saison-mois">Janvier, février, mars, novembre, décembre, hors vacances scolaires</p></li><li class="saison saison--m"><p class="saison-nom">Moyenne saison</p><p class="saison-prix" data-prix><b>Sur demande</b> le week-end</p><p class="saison-mois">Avril, mai, juin, septembre, octobre, hors vacances scolaires</p></li><li class="saison saison--h"><p class="saison-nom">Haute saison</p><p class="saison-prix" data-prix><b>290 €</b> le week-end</p><p class="saison-mois">Juillet, août, vacances scolaires et week-ends de fête</p></li>
+    <li class="saison saison--b"><p class="saison-nom">Basse saison</p><p class="saison-prix" data-prix><b>240 €</b> <span class="saison-unite">le week-end</span></p><p class="saison-mois">Janvier, février, mars, novembre, décembre, hors vacances scolaires</p></li><li class="saison saison--m"><p class="saison-nom">Moyenne saison</p><p class="saison-prix" data-prix><b>Sur demande</b> <span class="saison-unite">le week-end</span></p><p class="saison-mois">Avril, mai, juin, septembre, octobre, hors vacances scolaires</p></li><li class="saison saison--h"><p class="saison-nom">Haute saison</p><p class="saison-prix" data-prix><b>290 €</b> <span class="saison-unite">le week-end</span></p><p class="saison-mois">Juillet, août, vacances scolaires et week-ends de fête</p></li>
   </ul>
+  <div class="annee-barre-bloc">
+    <p class="annee-barre-titre" data-anime>L’année en un coup d’œil</p>
+    <ol class="annee-barre" data-effet="barre-saisons">
+      <li class="ab ab--b" style="--i:0"><a href="/tarifs?mois=1#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="1" data-sans-transition><span class="ab-m" aria-hidden="true">Janv.</span><span class="visuellement-cache">Janvier, basse saison</span></a></li><li class="ab ab--b" style="--i:1"><a href="/tarifs?mois=2#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="2" data-sans-transition><span class="ab-m" aria-hidden="true">Févr.</span><span class="visuellement-cache">Février, basse saison</span></a></li><li class="ab ab--b" style="--i:2"><a href="/tarifs?mois=3#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="3" data-sans-transition><span class="ab-m" aria-hidden="true">Mars</span><span class="visuellement-cache">Mars, basse saison</span></a></li><li class="ab ab--m" style="--i:3"><a href="/tarifs?mois=4#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="4" data-sans-transition><span class="ab-m" aria-hidden="true">Avril</span><span class="visuellement-cache">Avril, moyenne saison</span></a></li><li class="ab ab--m" style="--i:4"><a href="/tarifs?mois=5#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="5" data-sans-transition><span class="ab-m" aria-hidden="true">Mai</span><span class="visuellement-cache">Mai, moyenne saison</span></a></li><li class="ab ab--m" style="--i:5"><a href="/tarifs?mois=6#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="6" data-sans-transition><span class="ab-m" aria-hidden="true">Juin</span><span class="visuellement-cache">Juin, moyenne saison</span></a></li><li class="ab ab--h" style="--i:6"><a href="/tarifs?mois=7#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="7" data-sans-transition><span class="ab-m" aria-hidden="true">Juil.</span><span class="visuellement-cache">Juillet, haute saison</span></a></li><li class="ab ab--h" style="--i:7"><a href="/tarifs?mois=8#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="8" data-sans-transition><span class="ab-m" aria-hidden="true">Août</span><span class="visuellement-cache">Août, haute saison</span></a></li><li class="ab ab--m" style="--i:8"><a href="/tarifs?mois=9#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="9" data-sans-transition><span class="ab-m" aria-hidden="true">Sept.</span><span class="visuellement-cache">Septembre, moyenne saison</span></a></li><li class="ab ab--m" style="--i:9"><a href="/tarifs?mois=10#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="10" data-sans-transition><span class="ab-m" aria-hidden="true">Oct.</span><span class="visuellement-cache">Octobre, moyenne saison</span></a></li><li class="ab ab--b" style="--i:10"><a href="/tarifs?mois=11#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="11" data-sans-transition><span class="ab-m" aria-hidden="true">Nov.</span><span class="visuellement-cache">Novembre, basse saison</span></a></li><li class="ab ab--b" style="--i:11"><a href="/tarifs?mois=12#demande" class="ab-lien" data-libelle="Tarifs et réservation" data-mois-lien="12" data-sans-transition><span class="ab-m" aria-hidden="true">Déc.</span><span class="visuellement-cache">Décembre, basse saison</span></a></li>
+    </ol>
+    <p class="annee-barre-note" data-anime>Touchez un mois : son premier week-end se met dans la demande. Les vacances scolaires et les week-ends de fête passent en haute saison, quel que soit le mois.</p>
+  </div>
   <dl class="formules" data-anime="cascade"><div><dt>Le week-end</dt><dd>Du vendredi 17 h au dimanche 14 h, ou à convenir.</dd></div><div><dt>La semaine</dt><dd>En haute saison, du samedi 17 h au samedi 10 h. En juillet et août, elle passe avant les week-ends.</dd></div><div><dt>Le milieu de semaine</dt><dd>Et les séjours hors semaines complètes : sur demande.</dd></div></dl>
   <div class="suppl">
     <h3 data-anime="lignes">Suppléments, à la carte</h3>
@@ -211,6 +218,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="carte-appel conteneur" id="question">
   <div class="carte-appel-boite">
+    <figure class="media carte-appel-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/hotes-784.webp" srcset="/assets/images/hotes-480.webp 480w, /assets/images/hotes-640.webp 640w, /assets/images/hotes-784.webp 784w" sizes="160px" alt="La famille propriétaire du gîte, autour de la table du jardin" width="784" height="588" loading="lazy" decoding="async">
+  </picture>
+</figure>
     <h2 data-anime="lignes">Une question avant de réserver ?</h2>
     <p data-anime>Appelez-nous ou écrivez-nous : nous connaissons chaque sentier de la vallée.</p>
     <p class="carte-appel-actions" data-anime><a class="bouton" href="tel:+32494933022">Appeler +32 494 93 30 22</a><a class="lien-fleche" href="mailto:lesmurmuresduviroin@gmail.com">lesmurmuresduviroin@gmail.com</a></p>

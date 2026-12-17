@@ -17,7 +17,7 @@ const graduations = Array.from({ length: 60 }, (_, i) => {
 
 const pourqui = [
   { cle: 'familles', titre: 'En famille', photo: 'pq-familles', points: ['Lit de voyage, chaise haute, baignoire, chauffe-biberon', 'Deux barrières d’escalier, jardin fermé', 'Porte-bébé jusqu’à 18 kg, jeux et DVD'] },
-  { cle: 'velo', titre: 'À vélo', photo: 'pq-velo', points: ['Label Bienvenue vélo, garage fermé', 'Pompe, rustines, clés, tuyau pour laver', 'La Ronde du Viroin passe devant la porte'] },
+  { cle: 'velo', titre: 'À vélo', photo: 'pq-velo', cadrage: '50% 92%', points: ['Label Bienvenue vélo, garage fermé', 'Pompe, rustines, clés, tuyau pour laver', 'La Ronde du Viroin passe devant la porte'] },
   { cle: 'rando', titre: 'À pied', photo: 'pq-rando', points: ['37 boucles de 4 à 15 km, 250 km balisés', 'Cartes, guides et sac à dos prêtés', 'Boîtes à tartines et gourdes pour le pique-nique'] },
   { cle: 'peche', titre: 'Pour la pêche', photo: 'pq-peche', points: ['Un escalier du verger jusqu’à l’eau', 'Truite arc-en-ciel, fario et omble', 'Matériel au garage, grand congélateur'] },
   { cle: 'chiens', titre: 'Avec votre chien', photo: 'pq-chiens', points: ['Jusqu’à deux chiens, 20 € le séjour', 'Tapis retirés, fauteuils couverts', 'Les chambres restent sans animaux'] },
@@ -31,6 +31,15 @@ const pictos = {
   peche: '<path d="M4 34c6-4 10-4 16 0s10 4 16 0 6-2 8-2"/><g class="pq-bouge"><path d="M14 22c4-5 12-5 16 0-4 5-12 5-16 0z"/><path d="M30 22l5-4v8z"/></g>',
   chiens: '<path d="M10 36V24l-4-6 5 1 3-5 2 6h12a6 6 0 0 1 6 6v10"/><path d="M14 36v-6M30 36v-6"/><path class="pq-bouge" d="M34 26l6-6"/>',
 };
+
+/* Où chacun dort : 8 couchages (2 + 4 + 2) et un lit bébé, vus d'en haut. Lit de 90 : 18 × 32 ; superposé : deux lits décalés. */
+const LIT = (x, c = 'cp-lit') => `<g class="${c}" transform="translate(${x} 0)"><rect x="0" y="2" width="18" height="34" rx="3"/><rect class="cp-oreiller" x="3" y="5" width="12" height="7" rx="2"/><path d="M0 16h18"/></g>`;
+const couchages = [
+  { nom: 'Chambre 1', n: '2', icones: `<svg viewBox="0 0 44 38">${LIT(2)}${LIT(24)}</svg>` },
+  { nom: 'Chambre familiale', n: '4', icones: `<svg viewBox="0 0 70 38">${LIT(2)}${LIT(24)}<g class="cp-lit cp-sup" transform="translate(46 0)"><rect x="4" y="0" width="18" height="34" rx="3"/><rect x="0" y="4" width="18" height="34" rx="3"/><rect class="cp-oreiller" x="3" y="7" width="12" height="7" rx="2"/></g></svg>` },
+  { nom: 'Canapé convertible du salon', n: '2', icones: `<svg viewBox="0 0 48 38"><g class="cp-lit"><rect x="2" y="8" width="44" height="26" rx="4"/><path d="M2 16h44M24 16v18"/><rect x="0" y="6" width="6" height="30" rx="3"/><rect x="42" y="6" width="6" height="30" rx="3"/></g></svg>` },
+  { nom: 'Lit bébé', n: '+ 1', bebe: true, icones: `<svg viewBox="0 0 30 38"><g class="cp-lit"><rect x="3" y="8" width="24" height="26" rx="3"/><path d="M9 8v26M15 8v26M21 8v26"/></g></svg>` },
+];
 
 const apied = [
   { d: '20 m', v: 20, quoi: 'Le vétérinaire' },
@@ -74,15 +83,18 @@ export default (c) => {
       <li><b data-compteur="8">8</b><span>${c.t('accueil.maison.c3')}</span></li>
       <li><b data-compteur="2">2</b><span>${c.t('accueil.maison.c4')}</span></li>
     </ul>
-    <div class="lits" data-effet="lits" aria-hidden="true">
-      ${Array.from({ length: 9 }, (_, i) => html`<span class="lit${i === 8 ? ' lit--bebe' : ''}" style="--i:${i}"></span>`)}
-    </div>
+    <figure class="couchages" data-effet="lits">
+      <figcaption class="couchages-titre">${c.t('accueil.maison.lits')}</figcaption>
+      <ul class="couchages-pieces">
+        ${couchages.map((p, k) => html`<li class="cp${p.bebe ? ' cp--bebe' : ''}" style="--i:${k}"><span class="cp-icones" aria-hidden="true">${brut(p.icones)}</span><b>${p.n}</b><span class="cp-nom">${p.nom}</span></li>`)}
+      </ul>
+    </figure>
     <p data-anime>${c.lien('le-gite', { classe: 'lien-fleche', texte: c.t('accueil.maison.lien') })}</p>
   </div>
   <div class="maison-photos">
-    ${c.media({ nom: 'maison-salon', alt: 'Le salon : canapés, poêle à bois et grandes fenêtres', classe: 'maison-p1', sizes: '(max-width: 760px) 60vw, 26vw', attrs: 'data-anime="rideau"' })}
-    ${c.media({ nom: 'maison-terrasse', alt: 'La terrasse couverte à l’arrière de la maison, avec la vue sur le pont', classe: 'maison-p2', sizes: '(max-width: 760px) 90vw, 34vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-    ${c.media({ nom: 'maison-chambre', alt: 'Une chambre de l’étage, lumineuse, avec deux fenêtres', classe: 'maison-p3', sizes: '(max-width: 760px) 50vw, 22vw', attrs: 'data-anime="rideau"' })}
+    ${c.media({ nom: 'maison-verger', alt: 'Le verger au bord du Viroin : la grande table de pique-nique, le vieux pont et le clocher', classe: 'maison-p2', sizes: '(max-width: 860px) 100vw, 52vw', attrs: 'data-anime="rideau"' })}
+    ${c.media({ nom: 'maison-table', alt: 'La table dressée pour le dîner, la vallée derrière la baie vitrée', classe: 'maison-p1', sizes: '(max-width: 860px) 50vw, 26vw', attrs: 'data-fx="parallaxe" data-fx-force="6"' })}
+    ${c.media({ nom: 'maison-chambre', alt: 'Une chambre de l’étage, le lit fait et les lampes de chevet allumées', classe: 'maison-p3', sizes: '(max-width: 860px) 50vw, 26vw', attrs: 'data-fx="parallaxe" data-fx-force="12"' })}
   </div>
 </section>
 
@@ -102,10 +114,12 @@ export default (c) => {
       </g>
     </svg>
     <span class="roue-repere" aria-hidden="true"></span>
+    <p class="roue-indice" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-1a6 6 0 0 1-4.7-2.3L4 15.5a1.6 1.6 0 0 1 2.4-2l2.6 2.4"/></svg>${c.t('accueil.annee.indice')}</p>
     <div class="roue-mois-liste">
       ${M.mois.map((m, i) => html`<button type="button" class="roue-mois" data-i="${i}" style="--i:${i}" aria-pressed="${i === 11 ? 'true' : 'false'}" aria-label="${m.nom}">${m.court}</button>`)}
     </div>
   </div>
+  <div class="annee-droite">
   <div class="annee-fiches" aria-live="polite">
     ${M.mois.map((m, i) => {
       const s = sais[m.s];
@@ -121,7 +135,12 @@ export default (c) => {
     </article>`;
     })}
   </div>
-  <p class="annee-legende" aria-hidden="true"><span class="cle cle--h"></span>${c.t('accueil.annee.haute')} <span class="cle cle--m"></span>${c.t('accueil.annee.moyenne')} <span class="cle cle--b"></span>${c.t('accueil.annee.basse')}<span class="annee-aide">${c.t('accueil.annee.aide')}</span></p>
+  <button type="button" class="annee-retour" data-roue-retour hidden>${c.t('accueil.annee.retour')} <span data-roue-retour-mois>décembre</span></button>
+  </div>
+  <div class="annee-bas">
+    <p class="annee-legende" aria-hidden="true"><span class="cle cle--h"></span>${c.t('accueil.annee.haute')} <span class="cle cle--m"></span>${c.t('accueil.annee.moyenne')} <span class="cle cle--b"></span>${c.t('accueil.annee.basse')}</p>
+    <p class="visuellement-cache">${c.t('accueil.annee.aide')}</p>
+  </div>
 </section>
 
 ${brut(`<script>/* Mois du jour, à l'heure du gîte (Europe/Bruxelles), posé avant le premier affichage : la pastille de l'ouverture
@@ -131,33 +150,38 @@ if(!(m>=1&&m<=12))m=new Date().getMonth()+1;var i=m-1,M=${JSON.stringify(M.mois.
 var nb=function(t){return t.replace(/ €/g,'\u00a0€');},s=S[M[i][1]],q=function(x){return document.querySelector(x);};
 var p=q('[data-pastille-nom]');if(p){p.textContent=M[i][0];q('[data-pastille-saison]').textContent=s[0];q('[data-pastille-prix]').textContent=nb(s[1]);q('[data-pastille-unite]').textContent=s[2];}
 var r=q('[data-roue]');if(r){r.style.setProperty('--rot',-i*30);document.querySelectorAll('.roue-photo').forEach(function(e,k){e.classList.toggle('est-actif',k===i);});
-document.querySelectorAll('.mois-fiche').forEach(function(e,k){e.classList.toggle('est-actif',k===i);});document.querySelectorAll('.roue-mois').forEach(function(e,k){e.setAttribute('aria-pressed',k===i?'true':'false');});}})();</script>`)}
+document.querySelectorAll('.mois-fiche').forEach(function(e,k){e.classList.toggle('est-actif',k===i);});document.querySelectorAll('.roue-mois').forEach(function(e,k){e.setAttribute('aria-pressed',k===i?'true':'false');e.classList.toggle('est-ce-mois',k===i);});r.setAttribute('data-ce-mois',i);var t=q('[data-roue-retour-mois]');if(t)t.textContent=M[i][0].toLowerCase();}})();</script>`)}
 
 <section class="pourqui conteneur" id="pour-qui">
   <div class="pourqui-tete">
     <h2 data-anime="lignes">${c.t('accueil.pourqui.titre')}</h2>
     <p data-anime>${c.t('accueil.pourqui.texte')}</p>
   </div>
-  <ul class="pourqui-liste" data-anime="cascade">
+  <ul class="pourqui-liste" data-anime="cascade" tabindex="0" aria-label="${c.s('accueil.pourqui.liste')}">
     ${pourqui.map((p) => html`<li class="pq pq--${p.cle}">
-      ${c.media({ nom: p.photo, alt: '', classe: 'pq-media', sizes: '(max-width: 760px) 80vw, 20vw' })}
+      ${c.media({ nom: p.photo, alt: '', classe: 'pq-media', sizes: '(max-width: 760px) 80vw, 20vw', cadrage: p.cadrage || '50% 50%' })}
       <svg class="pq-picto" viewBox="0 0 44 44" aria-hidden="true" data-effet="pictos">${brut(pictos[p.cle])}</svg>
       <h3>${p.titre}</h3>
       <ul>${p.points.map((x) => html`<li>${x}</li>`)}</ul>
     </li>`)}
   </ul>
+  <p class="pq-points" aria-hidden="true">${pourqui.map((p, k) => html`<span${k === 0 ? brut(' class="est-actif"') : ''}></span>`)}</p>
 </section>
 
-<section class="apied" id="a-pied">
+<section class="apied fond-sauge" id="a-pied">
   <div class="conteneur apied-grille">
     <div class="apied-tete">
       <h2 data-anime="lignes">${c.t('accueil.apied.titre')}</h2>
       <p data-anime>${c.t('accueil.apied.texte')}</p>
       <p data-anime>${c.lien('autour', { classe: 'lien-fleche', texte: c.t('accueil.apied.lien') })}</p>
+      ${c.media({ nom: 'apied-village', alt: 'Le vieux pont de Treignes et l’église, à deux pas du gîte', classe: 'apied-media', sizes: '(max-width: 760px) 100vw, 36vw', attrs: 'data-anime="rideau"' })}
     </div>
-    <ol class="apied-liste" data-effet="distances">
-      ${apied.map((a, i) => html`<li style="--i:${i}"><span class="apied-d" data-repere>${a.d}</span><span class="apied-quoi">${a.quoi}</span></li>`)}
-    </ol>
+    <div class="apied-chemin" data-effet="marche">
+      <span class="apied-marcheur" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="2.2"/><path d="M12.5 8l-2 6.5"/><path class="am-bras" d="M8 12l3-3.5 3.5 2.5"/><path class="am-j1" d="M10.5 14.5l-2.5 6"/><path class="am-j2" d="M10.5 14.5l3.5 2.5 1 4"/></svg></span>
+      <ol class="apied-liste" data-effet="distances">
+        ${apied.map((a, i) => html`<li style="--i:${i}"><span class="apied-d" data-repere>${a.d}</span><span class="apied-quoi">${a.quoi}</span></li>`)}
+      </ol>
+    </div>
   </div>
 </section>
 

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/petrona-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/nunito-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Petrona';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Petrona secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBFAF7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -138,25 +138,28 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <li><b data-compteur="8">8</b><span>couchages, plus un lit bébé</span></li>
       <li><b data-compteur="2">2</b><span>terrasses couvertes</span></li>
     </ul>
-    <div class="lits" data-effet="lits" aria-hidden="true">
-      <span class="lit" style="--i:0"></span><span class="lit" style="--i:1"></span><span class="lit" style="--i:2"></span><span class="lit" style="--i:3"></span><span class="lit" style="--i:4"></span><span class="lit" style="--i:5"></span><span class="lit" style="--i:6"></span><span class="lit" style="--i:7"></span><span class="lit lit--bebe" style="--i:8"></span>
-    </div>
+    <figure class="couchages" data-effet="lits">
+      <figcaption class="couchages-titre">Où chacun dort</figcaption>
+      <ul class="couchages-pieces">
+        <li class="cp" style="--i:0"><span class="cp-icones" aria-hidden="true"><svg viewBox="0 0 44 38"><g class="cp-lit" transform="translate(2 0)"><rect x="0" y="2" width="18" height="34" rx="3"/><rect class="cp-oreiller" x="3" y="5" width="12" height="7" rx="2"/><path d="M0 16h18"/></g><g class="cp-lit" transform="translate(24 0)"><rect x="0" y="2" width="18" height="34" rx="3"/><rect class="cp-oreiller" x="3" y="5" width="12" height="7" rx="2"/><path d="M0 16h18"/></g></svg></span><b>2</b><span class="cp-nom">Chambre 1</span></li><li class="cp" style="--i:1"><span class="cp-icones" aria-hidden="true"><svg viewBox="0 0 70 38"><g class="cp-lit" transform="translate(2 0)"><rect x="0" y="2" width="18" height="34" rx="3"/><rect class="cp-oreiller" x="3" y="5" width="12" height="7" rx="2"/><path d="M0 16h18"/></g><g class="cp-lit" transform="translate(24 0)"><rect x="0" y="2" width="18" height="34" rx="3"/><rect class="cp-oreiller" x="3" y="5" width="12" height="7" rx="2"/><path d="M0 16h18"/></g><g class="cp-lit cp-sup" transform="translate(46 0)"><rect x="4" y="0" width="18" height="34" rx="3"/><rect x="0" y="4" width="18" height="34" rx="3"/><rect class="cp-oreiller" x="3" y="7" width="12" height="7" rx="2"/></g></svg></span><b>4</b><span class="cp-nom">Chambre familiale</span></li><li class="cp" style="--i:2"><span class="cp-icones" aria-hidden="true"><svg viewBox="0 0 48 38"><g class="cp-lit"><rect x="2" y="8" width="44" height="26" rx="4"/><path d="M2 16h44M24 16v18"/><rect x="0" y="6" width="6" height="30" rx="3"/><rect x="42" y="6" width="6" height="30" rx="3"/></g></svg></span><b>2</b><span class="cp-nom">Canapé convertible du salon</span></li><li class="cp cp--bebe" style="--i:3"><span class="cp-icones" aria-hidden="true"><svg viewBox="0 0 30 38"><g class="cp-lit"><rect x="3" y="8" width="24" height="26" rx="3"/><path d="M9 8v26M15 8v26M21 8v26"/></g></svg></span><b>+ 1</b><span class="cp-nom">Lit bébé</span></li>
+      </ul>
+    </figure>
     <p data-anime><a href="/le-gite" class="lien-fleche" data-libelle="Le gîte">Visiter le gîte pièce par pièce</a></p>
   </div>
   <div class="maison-photos">
-    <figure class="media maison-p1" data-anime="rideau" style="--cadrage:50% 50%">
+    <figure class="media maison-p2" data-anime="rideau" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maison-salon-960.webp" srcset="/assets/images/maison-salon-480.webp 480w, /assets/images/maison-salon-640.webp 640w, /assets/images/maison-salon-960.webp 960w" sizes="(max-width: 760px) 60vw, 26vw" alt="Le salon : canapés, poêle à bois et grandes fenêtres" width="960" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/maison-verger-1280.webp" srcset="/assets/images/maison-verger-640.webp 640w, /assets/images/maison-verger-960.webp 960w, /assets/images/maison-verger-1280.webp 1280w" sizes="(max-width: 860px) 100vw, 52vw" alt="Le verger au bord du Viroin : la grande table de pique-nique, le vieux pont et le clocher" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <figure class="media maison-p2" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+    <figure class="media maison-p1" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maison-terrasse-960.webp" srcset="/assets/images/maison-terrasse-480.webp 480w, /assets/images/maison-terrasse-640.webp 640w, /assets/images/maison-terrasse-960.webp 960w" sizes="(max-width: 760px) 90vw, 34vw" alt="La terrasse couverte à l’arrière de la maison, avec la vue sur le pont" width="960" height="1280" loading="lazy" decoding="async">
+    <img src="/assets/images/maison-table-960.webp" srcset="/assets/images/maison-table-480.webp 480w, /assets/images/maison-table-640.webp 640w, /assets/images/maison-table-960.webp 960w" sizes="(max-width: 860px) 50vw, 26vw" alt="La table dressée pour le dîner, la vallée derrière la baie vitrée" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <figure class="media maison-p3" data-anime="rideau" style="--cadrage:50% 50%">
+    <figure class="media maison-p3" data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maison-chambre-960.webp" srcset="/assets/images/maison-chambre-480.webp 480w, /assets/images/maison-chambre-640.webp 640w, /assets/images/maison-chambre-960.webp 960w" sizes="(max-width: 760px) 50vw, 22vw" alt="Une chambre de l’étage, lumineuse, avec deux fenêtres" width="960" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/maison-chambre-960.webp" srcset="/assets/images/maison-chambre-480.webp 480w, /assets/images/maison-chambre-640.webp 640w, /assets/images/maison-chambre-960.webp 960w" sizes="(max-width: 860px) 50vw, 26vw" alt="Une chambre de l’étage, le lit fait et les lampes de chevet allumées" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
   </div>
@@ -225,10 +228,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </g>
     </svg>
     <span class="roue-repere" aria-hidden="true"></span>
+    <p class="roue-indice" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-1a6 6 0 0 1-4.7-2.3L4 15.5a1.6 1.6 0 0 1 2.4-2l2.6 2.4"/></svg>Glissez ou touchez un mois</p>
     <div class="roue-mois-liste">
       <button type="button" class="roue-mois" data-i="0" style="--i:0" aria-pressed="false" aria-label="Janvier">Janv.</button><button type="button" class="roue-mois" data-i="1" style="--i:1" aria-pressed="false" aria-label="Février">Févr.</button><button type="button" class="roue-mois" data-i="2" style="--i:2" aria-pressed="false" aria-label="Mars">Mars</button><button type="button" class="roue-mois" data-i="3" style="--i:3" aria-pressed="false" aria-label="Avril">Avril</button><button type="button" class="roue-mois" data-i="4" style="--i:4" aria-pressed="false" aria-label="Mai">Mai</button><button type="button" class="roue-mois" data-i="5" style="--i:5" aria-pressed="false" aria-label="Juin">Juin</button><button type="button" class="roue-mois" data-i="6" style="--i:6" aria-pressed="false" aria-label="Juillet">Juil.</button><button type="button" class="roue-mois" data-i="7" style="--i:7" aria-pressed="false" aria-label="Août">Août</button><button type="button" class="roue-mois" data-i="8" style="--i:8" aria-pressed="false" aria-label="Septembre">Sept.</button><button type="button" class="roue-mois" data-i="9" style="--i:9" aria-pressed="false" aria-label="Octobre">Oct.</button><button type="button" class="roue-mois" data-i="10" style="--i:10" aria-pressed="false" aria-label="Novembre">Nov.</button><button type="button" class="roue-mois" data-i="11" style="--i:11" aria-pressed="true" aria-label="Décembre">Déc.</button>
     </div>
   </div>
+  <div class="annee-droite">
   <div class="annee-fiches" aria-live="polite">
     <article class="mois-fiche" data-fiche="1" data-saison="b">
       <h3 class="mois-nom">Janvier</h3>
@@ -340,7 +345,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="mois-legende masque-ecran-bas">Au coin du feu</p>
     </article>
   </div>
-  <p class="annee-legende" aria-hidden="true"><span class="cle cle--h"></span>Haute <span class="cle cle--m"></span>Moyenne <span class="cle cle--b"></span>Basse<span class="annee-aide">Faites tourner la roue ou touchez un mois.</span></p>
+  <button type="button" class="annee-retour" data-roue-retour hidden>Revenir à <span data-roue-retour-mois>décembre</span></button>
+  </div>
+  <div class="annee-bas">
+    <p class="annee-legende" aria-hidden="true"><span class="cle cle--h"></span>Haute <span class="cle cle--m"></span>Moyenne <span class="cle cle--b"></span>Basse</p>
+    <p class="visuellement-cache">Faites tourner la roue ou touchez un mois.</p>
+  </div>
 </section>
 <script>/* Mois du jour, à l'heure du gîte (Europe/Bruxelles), posé avant le premier affichage : la pastille de l'ouverture
    et la roue s'ouvrent sur ce mois. Même calcul partout (une seule fonction). */
@@ -349,13 +359,13 @@ if(!(m>=1&&m<=12))m=new Date().getMonth()+1;var i=m-1,M=[["Janvier","b"],["Févr
 var nb=function(t){return t.replace(/ €/g,' €');},s=S[M[i][1]],q=function(x){return document.querySelector(x);};
 var p=q('[data-pastille-nom]');if(p){p.textContent=M[i][0];q('[data-pastille-saison]').textContent=s[0];q('[data-pastille-prix]').textContent=nb(s[1]);q('[data-pastille-unite]').textContent=s[2];}
 var r=q('[data-roue]');if(r){r.style.setProperty('--rot',-i*30);document.querySelectorAll('.roue-photo').forEach(function(e,k){e.classList.toggle('est-actif',k===i);});
-document.querySelectorAll('.mois-fiche').forEach(function(e,k){e.classList.toggle('est-actif',k===i);});document.querySelectorAll('.roue-mois').forEach(function(e,k){e.setAttribute('aria-pressed',k===i?'true':'false');});}})();</script>
+document.querySelectorAll('.mois-fiche').forEach(function(e,k){e.classList.toggle('est-actif',k===i);});document.querySelectorAll('.roue-mois').forEach(function(e,k){e.setAttribute('aria-pressed',k===i?'true':'false');e.classList.toggle('est-ce-mois',k===i);});r.setAttribute('data-ce-mois',i);var t=q('[data-roue-retour-mois]');if(t)t.textContent=M[i][0].toLowerCase();}})();</script>
 <section class="pourqui conteneur" id="pour-qui">
   <div class="pourqui-tete">
     <h2 data-anime="lignes">Pensé pour vous, quoi que vous veniez faire</h2>
     <p data-anime>Tout est sur place, prêté ou rangé au garage.</p>
   </div>
-  <ul class="pourqui-liste" data-anime="cascade">
+  <ul class="pourqui-liste" data-anime="cascade" tabindex="0" aria-label="Cinq façons de venir au gîte">
     <li class="pq pq--familles">
       <figure class="media pq-media" style="--cadrage:50% 50%">
   <picture>
@@ -366,7 +376,7 @@ document.querySelectorAll('.mois-fiche').forEach(function(e,k){e.classList.toggl
       <h3>En famille</h3>
       <ul><li>Lit de voyage, chaise haute, baignoire, chauffe-biberon</li><li>Deux barrières d’escalier, jardin fermé</li><li>Porte-bébé jusqu’à 18 kg, jeux et DVD</li></ul>
     </li><li class="pq pq--velo">
-      <figure class="media pq-media" style="--cadrage:50% 50%">
+      <figure class="media pq-media" style="--cadrage:50% 92%">
   <picture>
     <img src="/assets/images/pq-velo-960.webp" srcset="/assets/images/pq-velo-480.webp 480w, /assets/images/pq-velo-640.webp 640w, /assets/images/pq-velo-960.webp 960w" sizes="(max-width: 760px) 80vw, 20vw" alt="" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
@@ -403,17 +413,26 @@ document.querySelectorAll('.mois-fiche').forEach(function(e,k){e.classList.toggl
       <ul><li>Jusqu’à deux chiens, 20 € le séjour</li><li>Tapis retirés, fauteuils couverts</li><li>Les chambres restent sans animaux</li></ul>
     </li>
   </ul>
+  <p class="pq-points" aria-hidden="true"><span class="est-actif"></span><span></span><span></span><span></span><span></span></p>
 </section>
-<section class="apied" id="a-pied">
+<section class="apied fond-sauge" id="a-pied">
   <div class="conteneur apied-grille">
     <div class="apied-tete">
       <h2 data-anime="lignes">Tout le village à deux pas</h2>
       <p data-anime>Garez la voiture : le reste se fait à pied.</p>
       <p data-anime><a href="/autour-du-gite" class="lien-fleche" data-libelle="Autour du gîte">Tout ce qui est autour du gîte</a></p>
+      <figure class="media apied-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/apied-village-960.webp" srcset="/assets/images/apied-village-480.webp 480w, /assets/images/apied-village-640.webp 640w, /assets/images/apied-village-960.webp 960w" sizes="(max-width: 760px) 100vw, 36vw" alt="Le vieux pont de Treignes et l’église, à deux pas du gîte" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
     </div>
-    <ol class="apied-liste" data-effet="distances">
-      <li style="--i:0"><span class="apied-d" data-repere>20 m</span><span class="apied-quoi">Le vétérinaire</span></li><li style="--i:1"><span class="apied-d" data-repere>50 m</span><span class="apied-quoi">La réparation de vélos</span></li><li style="--i:2"><span class="apied-d" data-repere>100 m</span><span class="apied-quoi">La réserve naturelle du Moessia et le restaurant Le Montjoie</span></li><li style="--i:3"><span class="apied-d" data-repere>200 m</span><span class="apied-quoi">L’épicerie (fermée le lundi) et la pharmacie</span></li><li style="--i:4"><span class="apied-d" data-repere>300 m</span><span class="apied-quoi">La villa gallo-romaine, en accès libre</span></li><li style="--i:5"><span class="apied-d" data-repere>3 km</span><span class="apied-quoi">Le parcours découverte de Treignes et ses 11 panneaux</span></li>
-    </ol>
+    <div class="apied-chemin" data-effet="marche">
+      <span class="apied-marcheur" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="2.2"/><path d="M12.5 8l-2 6.5"/><path class="am-bras" d="M8 12l3-3.5 3.5 2.5"/><path class="am-j1" d="M10.5 14.5l-2.5 6"/><path class="am-j2" d="M10.5 14.5l3.5 2.5 1 4"/></svg></span>
+      <ol class="apied-liste" data-effet="distances">
+        <li style="--i:0"><span class="apied-d" data-repere>20 m</span><span class="apied-quoi">Le vétérinaire</span></li><li style="--i:1"><span class="apied-d" data-repere>50 m</span><span class="apied-quoi">La réparation de vélos</span></li><li style="--i:2"><span class="apied-d" data-repere>100 m</span><span class="apied-quoi">La réserve naturelle du Moessia et le restaurant Le Montjoie</span></li><li style="--i:3"><span class="apied-d" data-repere>200 m</span><span class="apied-quoi">L’épicerie (fermée le lundi) et la pharmacie</span></li><li style="--i:4"><span class="apied-d" data-repere>300 m</span><span class="apied-quoi">La villa gallo-romaine, en accès libre</span></li><li style="--i:5"><span class="apied-d" data-repere>3 km</span><span class="apied-quoi">Le parcours découverte de Treignes et ses 11 panneaux</span></li>
+      </ol>
+    </div>
   </div>
 </section>
 <section class="hotes conteneur" id="hotes">

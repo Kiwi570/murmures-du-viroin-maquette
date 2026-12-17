@@ -21,24 +21,14 @@
   "ratio": "4:5"
  },
  {
-  "source": "recu/murmures-viroin-109.jpg",
+  "source": "recu/chambre-2-personnes-2.jpg",
   "nom": "maison-chambre",
   "role": "galerie",
-  "alt": "Une chambre de l'étage, lumineuse, avec deux fenêtres",
-  "beaute": 3,
+  "alt": "Une chambre de l’étage, le lit fait et les lampes de chevet allumées",
+  "beaute": 4,
   "photo_du_lieu": true,
   "mobile": false,
   "ratio": "4:5"
- },
- {
-  "source": "recu/entree-arriere-terrasse-couverte.jpg",
-  "nom": "maison-terrasse",
-  "role": "galerie",
-  "alt": "La terrasse couverte à l'arrière de la maison, avec la vue sur le pont",
-  "beaute": 3,
-  "photo_du_lieu": true,
-  "mobile": false,
-  "ratio": "3:4"
  },
  {
   "source": "recu/murmures-viroin-46.jpg",
@@ -223,10 +213,10 @@
   ]
  },
  {
-  "source": "recu/vtt-collines-autour-treignes.jpg",
+  "source": "recu/murmures-viroin-85.jpg",
   "nom": "pq-velo",
   "role": "carte-service",
-  "alt": "Un VTT posé contre un arbre dans la brume, sur les collines autour de Treignes",
+  "alt": "Une famille casquée, prête à partir à vélo devant une maison de brique",
   "beaute": 4,
   "ratio": "4:5",
   "mobile": false,
@@ -348,34 +338,14 @@
   "ratio": "4:5"
  },
  {
-  "source": "recu/murmures-viroin-37.jpg",
+  "source": "recu/murmures-viroin-39.jpg",
   "nom": "gite-douche",
   "role": "galerie",
-  "alt": "La douche pluie de la salle de bain",
+  "alt": "La salle de bain, son lavabo et son miroir rond",
   "beaute": 3,
   "photo_du_lieu": true,
   "mobile": false,
   "ratio": "4:5"
- },
- {
-  "source": "recu/murmures-viroin-7.jpg",
-  "nom": "gite-jardin",
-  "role": "galerie",
-  "alt": "Le jardin clos par une barrière en châtaignier, la rivière derrière",
-  "beaute": 4,
-  "photo_du_lieu": true,
-  "mobile": false,
-  "ratio": "3:2"
- },
- {
-  "source": "recu/murmures-viroin-62.jpg",
-  "nom": "gite-verger",
-  "role": "galerie",
-  "alt": "Le verger au lever du soleil, le vieux pont à contre-jour",
-  "beaute": 4,
-  "photo_du_lieu": true,
-  "mobile": false,
-  "ratio": "3:2"
  },
  {
   "source": "recu/murmures-viroin-41.jpg",
@@ -620,5 +590,83 @@
   "nom": "label-velo",
   "role": "logo-client",
   "alt": "Label Bienvenue vélo"
+ },
+ {
+  "source": "recu/murmures-viroin-75.jpg",
+  "nom": "maison-verger",
+  "role": "galerie",
+  "alt": "Le verger au bord du Viroin : la grande table de pique-nique, le vieux pont et le clocher",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-35.jpg",
+  "nom": "maison-table",
+  "role": "galerie",
+  "alt": "La table dressée pour le dîner, la vallée derrière la baie vitrée",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/murmures-viroin-107.jpg",
+  "nom": "apied-village",
+  "role": "galerie",
+  "alt": "Le vieux pont de Treignes et l’église, à deux pas du gîte",
+  "beaute": 4,
+  "mobile": false,
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "lieu_reel": "Treignes"
+ },
+ {
+  "source": "recu/murmures-viroin-54.jpg",
+  "nom": "dehors-jardin",
+  "role": "galerie",
+  "alt": "Le jardin clos et sa barrière, la rivière et le vieux pont derrière",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/pommier-pres-viroin-gite.jpg",
+  "nom": "dehors-pomme",
+  "role": "galerie",
+  "alt": "Une pomme du verger, au-dessus du Viroin",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "mobile": false,
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/murmures-viroin-76.jpg",
+  "nom": "fin-promenade",
+  "role": "galerie",
+  "alt": "Une maman et son enfant en promenade sur un chemin de prairie",
+  "beaute": 4,
+  "mobile": false,
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   480
+  ]
  }
 ]

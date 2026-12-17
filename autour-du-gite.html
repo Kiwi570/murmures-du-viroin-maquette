@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/petrona-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/nunito-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Petrona';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Petrona secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBFAF7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -130,176 +130,233 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="filtres-rangee"><button type="button" class="filtre" data-filtre-rayon="" aria-pressed="true">Toutes les distances</button><button type="button" class="filtre" data-filtre-rayon="pied" aria-pressed="false">À pied</button><button type="button" class="filtre" data-filtre-rayon="r15" aria-pressed="false">15 min et moins</button><button type="button" class="filtre" data-filtre-rayon="r35" aria-pressed="false">Jusqu’à 35 min</button></div>
     </div>
   </div>
-  <div class="lieux-corps">
+  <div class="lieux-corps" data-lieux>
     <span class="sentier" data-effet="sentier" aria-hidden="true"></span>
-    <ul class="lieux-liste" data-lieux>
-      <li class="lieu" data-envie="nature" data-rayon="pied">
-        <p class="lieu-d">100 m</p>
-        <h3>Réserve naturelle du Moessia</h3>
-        <p class="lieu-t">Une pelouse calcicole à deux pas du gîte : orchidées, papillons et lézards au soleil.</p>
-        <p class="lieu-e">Nature</p>
+    <div class="lieux-groupe" data-groupe="pied">
+      <h3 class="lieux-groupe-titre"><span class="lg-point" aria-hidden="true"></span>Depuis la porte du gîte</h3>
+      <ul class="lieux-liste">
+      <li class="lieu lieu--texte" data-envie="nature" data-rayon="pied">
+        <div class="lieu-corps">
+          <p class="lieu-d">100 m</p>
+          <h4>Réserve naturelle du Moessia</h4>
+          <p class="lieu-t">Une pelouse calcicole à deux pas du gîte : orchidées, papillons et lézards au soleil.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18C6 10 11 5 19 5c0 8-5 13-13 13z"/><path d="M6 18l8-8"/></svg>Nature</p>
+        </div>
       </li><li class="lieu lieu--photo" data-envie="musees" data-rayon="pied">
         <figure class="media lieu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/au-ecomusee-1168.webp" srcset="/assets/images/au-ecomusee-480.webp 480w, /assets/images/au-ecomusee-640.webp 640w, /assets/images/au-ecomusee-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+    <img src="/assets/images/au-ecomusee-1168.webp" srcset="/assets/images/au-ecomusee-480.webp 480w, /assets/images/au-ecomusee-640.webp 640w, /assets/images/au-ecomusee-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="lieu-d">Dans le village</p>
-        <h3>Les musées de Treignes</h3>
-        <p class="lieu-t">Écomusée du Viroin dans la ferme-château, Musée du Malgré-Tout (préhistoire), Espace Arthur Masson et École d’autrefois.</p>
-        <p class="lieu-e">Musées et villages</p>
-      </li><li class="lieu" data-envie="musees" data-rayon="pied">
-        <p class="lieu-d">300 m du centre</p>
-        <h3>La villa gallo-romaine</h3>
-        <p class="lieu-t">Fondations, chauffage et bains, en accès libre avec panneaux.</p>
-        <p class="lieu-e">Musées et villages</p>
+        <div class="lieu-corps">
+          <p class="lieu-d">Dans le village</p>
+          <h4>Les musées de Treignes</h4>
+          <p class="lieu-t">Écomusée du Viroin dans la ferme-château, Musée du Malgré-Tout (préhistoire), Espace Arthur Masson et École d’autrefois.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5M5 9v9M10 9v9M14 9v9M19 9v9M3 20h18"/></svg>Musées et villages</p>
+        </div>
+      </li><li class="lieu lieu--texte" data-envie="musees" data-rayon="pied">
+        <div class="lieu-corps">
+          <p class="lieu-d">300 m du centre</p>
+          <h4>La villa gallo-romaine</h4>
+          <p class="lieu-t">Fondations, chauffage et bains, en accès libre avec panneaux.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5M5 9v9M10 9v9M14 9v9M19 9v9M3 20h18"/></svg>Musées et villages</p>
+        </div>
       </li><li class="lieu lieu--photo" data-envie="musees" data-rayon="pied">
         <figure class="media lieu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/au-ecole-1168.webp" srcset="/assets/images/au-ecole-480.webp 480w, /assets/images/au-ecole-640.webp 640w, /assets/images/au-ecole-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+    <img src="/assets/images/au-ecole-1168.webp" srcset="/assets/images/au-ecole-480.webp 480w, /assets/images/au-ecole-640.webp 640w, /assets/images/au-ecole-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="lieu-d">3 km</p>
-        <h3>Le parcours découverte de Treignes</h3>
-        <p class="lieu-t">Une boucle dans et autour du village, au départ de l’Espace Arthur Masson, avec 11 panneaux. La carte est au gîte.</p>
-        <p class="lieu-e">Musées et villages</p>
+        <div class="lieu-corps">
+          <p class="lieu-d">3 km</p>
+          <h4>Le parcours découverte de Treignes</h4>
+          <p class="lieu-t">Une boucle dans et autour du village, au départ de l’Espace Arthur Masson, avec 11 panneaux. La carte est au gîte.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5M5 9v9M10 9v9M14 9v9M19 9v9M3 20h18"/></svg>Musées et villages</p>
+        </div>
       </li><li class="lieu lieu--photo" data-envie="sport" data-rayon="pied">
         <figure class="media lieu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/au-pelouses-1168.webp" srcset="/assets/images/au-pelouses-480.webp 480w, /assets/images/au-pelouses-640.webp 640w, /assets/images/au-pelouses-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+    <img src="/assets/images/au-pelouses-1168.webp" srcset="/assets/images/au-pelouses-480.webp 480w, /assets/images/au-pelouses-640.webp 640w, /assets/images/au-pelouses-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="lieu-d">Depuis le gîte</p>
-        <h3>Randonnée</h3>
-        <p class="lieu-t">37 boucles de 4 à 15 km au départ des 8 villages, 250 km balisés, et une quinzaine de parcours de marche nordique.</p>
-        <p class="lieu-e">Sport et plein air</p>
+        <div class="lieu-corps">
+          <p class="lieu-d">Depuis le gîte</p>
+          <h4>Randonnée</h4>
+          <p class="lieu-t">37 boucles de 4 à 15 km au départ des 8 villages, 250 km balisés, et une quinzaine de parcours de marche nordique.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="5" r="2"/></svg>Sport et plein air</p>
+        </div>
       </li><li class="lieu lieu--photo" data-envie="sport" data-rayon="pied">
         <figure class="media lieu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/au-vtt-1168.webp" srcset="/assets/images/au-vtt-480.webp 480w, /assets/images/au-vtt-640.webp 640w, /assets/images/au-vtt-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+    <img src="/assets/images/au-vtt-1168.webp" srcset="/assets/images/au-vtt-480.webp 480w, /assets/images/au-vtt-640.webp 640w, /assets/images/au-vtt-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="lieu-d">Devant la porte</p>
-        <h3>VTT et vélo</h3>
-        <p class="lieu-t">365 km balisés sur cinq communes. Deux circuits VTT passent devant le gîte, la Ronde du Viroin fait plus de 50 km.</p>
-        <p class="lieu-e">Sport et plein air</p>
+        <div class="lieu-corps">
+          <p class="lieu-d">Devant la porte</p>
+          <h4>VTT et vélo</h4>
+          <p class="lieu-t">365 km balisés sur cinq communes. Deux circuits VTT passent devant le gîte, la Ronde du Viroin fait plus de 50 km.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="5" r="2"/></svg>Sport et plein air</p>
+        </div>
       </li><li class="lieu lieu--photo" data-envie="sport" data-rayon="pied">
         <figure class="media lieu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/au-kayak-1168.webp" srcset="/assets/images/au-kayak-480.webp 480w, /assets/images/au-kayak-640.webp 640w, /assets/images/au-kayak-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+    <img src="/assets/images/au-kayak-1168.webp" srcset="/assets/images/au-kayak-480.webp 480w, /assets/images/au-kayak-640.webp 640w, /assets/images/au-kayak-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="lieu-d">Arrivée au pont</p>
-        <h3>Kayak sur le Viroin</h3>
-        <p class="lieu-t">Descente de 7, 13 ou 20 km selon le village de départ. Venez avec votre kayak : il n’y a plus de location.</p>
-        <p class="lieu-e">Sport et plein air</p>
-      </li><li class="lieu" data-envie="nature" data-rayon="r15">
-        <p class="lieu-d">10 min</p>
-        <h3>Jardins d’Ô et petit train</h3>
-        <p class="lieu-t">À Nismes : jeux d’eau en accès libre, barques sur les canaux, et le petit train jusqu’au Fondry des Chiens.</p>
-        <p class="lieu-e">Nature</p>
+        <div class="lieu-corps">
+          <p class="lieu-d">Arrivée au pont</p>
+          <h4>Kayak sur le Viroin</h4>
+          <p class="lieu-t">Descente de 7, 13 ou 20 km selon le village de départ. Venez avec votre kayak : il n’y a plus de location.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="5" r="2"/></svg>Sport et plein air</p>
+        </div>
+      </li>
+      </ul>
+    </div><div class="lieux-groupe" data-groupe="r15">
+      <h3 class="lieux-groupe-titre"><span class="lg-point" aria-hidden="true"></span>À 15 minutes et moins</h3>
+      <ul class="lieux-liste">
+      <li class="lieu lieu--texte" data-envie="nature" data-rayon="r15">
+        <div class="lieu-corps">
+          <p class="lieu-d">10 min</p>
+          <h4>Jardins d’Ô et petit train</h4>
+          <p class="lieu-t">À Nismes : jeux d’eau en accès libre, barques sur les canaux, et le petit train jusqu’au Fondry des Chiens.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18C6 10 11 5 19 5c0 8-5 13-13 13z"/><path d="M6 18l8-8"/></svg>Nature</p>
+        </div>
       </li><li class="lieu lieu--photo" data-envie="nature" data-rayon="r15">
         <figure class="media lieu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/au-fondry-1168.webp" srcset="/assets/images/au-fondry-480.webp 480w, /assets/images/au-fondry-640.webp 640w, /assets/images/au-fondry-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+    <img src="/assets/images/au-fondry-1168.webp" srcset="/assets/images/au-fondry-480.webp 480w, /assets/images/au-fondry-640.webp 640w, /assets/images/au-fondry-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="lieu-d">10 min</p>
-        <h3>Le Fondry des Chiens</h3>
-        <p class="lieu-t">Un petit canyon de calcaire aux rochers étranges, unique en Belgique, et sa pelouse fleurie au printemps.</p>
-        <p class="lieu-e">Nature</p>
+        <div class="lieu-corps">
+          <p class="lieu-d">10 min</p>
+          <h4>Le Fondry des Chiens</h4>
+          <p class="lieu-t">Un petit canyon de calcaire aux rochers étranges, unique en Belgique, et sa pelouse fleurie au printemps.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18C6 10 11 5 19 5c0 8-5 13-13 13z"/><path d="M6 18l8-8"/></svg>Nature</p>
+        </div>
       </li><li class="lieu lieu--photo" data-envie="nature" data-rayon="r15">
         <figure class="media lieu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/au-montagne-1168.webp" srcset="/assets/images/au-montagne-480.webp 480w, /assets/images/au-montagne-640.webp 640w, /assets/images/au-montagne-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+    <img src="/assets/images/au-montagne-1168.webp" srcset="/assets/images/au-montagne-480.webp 480w, /assets/images/au-montagne-640.webp 640w, /assets/images/au-montagne-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="lieu-d">Entre Nismes et Dourbes</p>
-        <h3>La Montagne-aux-Buis</h3>
-        <p class="lieu-t">Le buis et une flore aux teintes méditerranéennes, la croix de la Roche-à-Lomme et la vue sur la vallée.</p>
-        <p class="lieu-e">Nature</p>
-      </li><li class="lieu" data-envie="sport" data-rayon="r15">
-        <p class="lieu-d">10 min</p>
-        <h3>Escalade</h3>
-        <p class="lieu-t">Falaise à Dourbes, salle à Doische (Altitudesport).</p>
-        <p class="lieu-e">Sport et plein air</p>
-      </li><li class="lieu" data-envie="sport" data-rayon="r15">
-        <p class="lieu-d">10 min</p>
-        <h3>Karting des Fagnes</h3>
-        <p class="lieu-t">À Mariembourg, l’un des plus longs circuits d’Europe.</p>
-        <p class="lieu-e">Sport et plein air</p>
-      </li><li class="lieu" data-envie="musees" data-rayon="r15">
-        <p class="lieu-d">15 min</p>
-        <h3>Grottes de Neptune</h3>
-        <p class="lieu-t">À Petigny : une partie de la visite se fait en barque, quand le niveau d’eau le permet.</p>
-        <p class="lieu-e">Musées et villages</p>
+        <div class="lieu-corps">
+          <p class="lieu-d">Entre Nismes et Dourbes</p>
+          <h4>La Montagne-aux-Buis</h4>
+          <p class="lieu-t">Le buis et une flore aux teintes méditerranéennes, la croix de la Roche-à-Lomme et la vue sur la vallée.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18C6 10 11 5 19 5c0 8-5 13-13 13z"/><path d="M6 18l8-8"/></svg>Nature</p>
+        </div>
+      </li><li class="lieu lieu--texte" data-envie="sport" data-rayon="r15">
+        <div class="lieu-corps">
+          <p class="lieu-d">10 min</p>
+          <h4>Escalade</h4>
+          <p class="lieu-t">Falaise à Dourbes, salle à Doische (Altitudesport).</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="5" r="2"/></svg>Sport et plein air</p>
+        </div>
+      </li><li class="lieu lieu--texte" data-envie="sport" data-rayon="r15">
+        <div class="lieu-corps">
+          <p class="lieu-d">10 min</p>
+          <h4>Karting des Fagnes</h4>
+          <p class="lieu-t">À Mariembourg, l’un des plus longs circuits d’Europe.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="5" r="2"/></svg>Sport et plein air</p>
+        </div>
+      </li><li class="lieu lieu--texte" data-envie="musees" data-rayon="r15">
+        <div class="lieu-corps">
+          <p class="lieu-d">15 min</p>
+          <h4>Grottes de Neptune</h4>
+          <p class="lieu-t">À Petigny : une partie de la visite se fait en barque, quand le niveau d’eau le permet.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5M5 9v9M10 9v9M14 9v9M19 9v9M3 20h18"/></svg>Musées et villages</p>
+        </div>
       </li><li class="lieu lieu--photo" data-envie="musees" data-rayon="r15">
         <figure class="media lieu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/au-meuse-1168.webp" srcset="/assets/images/au-meuse-480.webp 480w, /assets/images/au-meuse-640.webp 640w, /assets/images/au-meuse-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+    <img src="/assets/images/au-meuse-1168.webp" srcset="/assets/images/au-meuse-480.webp 480w, /assets/images/au-meuse-640.webp 640w, /assets/images/au-meuse-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="lieu-d">15 min</p>
-        <h3>Givet, citadelle et Meuse</h3>
-        <p class="lieu-t">Citadelle avec audioguide, croisière sur la Meuse, petits bateaux électriques et le centre aqualudique Rivéa.</p>
-        <p class="lieu-e">Musées et villages</p>
+        <div class="lieu-corps">
+          <p class="lieu-d">15 min</p>
+          <h4>Givet, citadelle et Meuse</h4>
+          <p class="lieu-t">Citadelle avec audioguide, croisière sur la Meuse, petits bateaux électriques et le centre aqualudique Rivéa.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5M5 9v9M10 9v9M14 9v9M19 9v9M3 20h18"/></svg>Musées et villages</p>
+        </div>
       </li><li class="lieu lieu--photo" data-envie="sport" data-rayon="r15">
         <figure class="media lieu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/au-accro-1168.webp" srcset="/assets/images/au-accro-480.webp 480w, /assets/images/au-accro-640.webp 640w, /assets/images/au-accro-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+    <img src="/assets/images/au-accro-1168.webp" srcset="/assets/images/au-accro-480.webp 480w, /assets/images/au-accro-640.webp 640w, /assets/images/au-accro-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="lieu-d">15 min</p>
-        <h3>Agimont Adventure</h3>
-        <p class="lieu-t">Paintball, airsoft et accrobranche.</p>
-        <p class="lieu-e">Sport et plein air</p>
-      </li><li class="lieu lieu--photo" data-envie="nature" data-rayon="r35">
-        <figure class="media lieu-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/au-foret-1168.webp" srcset="/assets/images/au-foret-480.webp 480w, /assets/images/au-foret-640.webp 640w, /assets/images/au-foret-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <p class="lieu-d">20 min</p>
-        <h3>Haybes et les ardoisières</h3>
-        <p class="lieu-t">Dans un méandre de la Meuse, un circuit de 6 km sur les anciennes mines d’ardoise (descriptif au gîte).</p>
-        <p class="lieu-e">Nature</p>
-      </li><li class="lieu" data-envie="musees" data-rayon="r35">
-        <p class="lieu-d">20 min</p>
-        <h3>Le bunker de Brûly-de-Pesche</h3>
-        <p class="lieu-t">Le bunker où Hitler séjourna en juin 1940, et une exposition sur la guerre et la Résistance.</p>
-        <p class="lieu-e">Musées et villages</p>
-      </li><li class="lieu" data-envie="sport" data-rayon="r35">
-        <p class="lieu-d">20 min</p>
-        <h3>Terraltitude</h3>
-        <p class="lieu-t">À Fumay : accrobranche, tyrolienne et saut à l’élastique.</p>
-        <p class="lieu-e">Sport et plein air</p>
-      </li><li class="lieu lieu--photo" data-envie="nature" data-rayon="r35">
-        <figure class="media lieu-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/au-virelles-1168.webp" srcset="/assets/images/au-virelles-480.webp 480w, /assets/images/au-virelles-640.webp 640w, /assets/images/au-virelles-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <p class="lieu-d">30 min</p>
-        <h3>L’étang de Virelles</h3>
-        <p class="lieu-t">Les oiseaux depuis les miradors et les cabanes, l’Aquascope ouvert toute l’année, et des balades en canoë sur réservation.</p>
-        <p class="lieu-e">Nature</p>
-      </li><li class="lieu" data-envie="musees" data-rayon="r35">
-        <p class="lieu-d">30 min</p>
-        <h3>Rocroi</h3>
-        <p class="lieu-t">La cité en étoile de Vauban : fortifications en accès libre et musée des deux batailles.</p>
-        <p class="lieu-e">Musées et villages</p>
-      </li><li class="lieu" data-envie="sport" data-rayon="r35">
-        <p class="lieu-d">30 min</p>
-        <h3>Lacs de l’Eau d’Heure</h3>
-        <p class="lieu-t">Baignade, Natura Parc, accrobranche et tyrolienne.</p>
-        <p class="lieu-e">Sport et plein air</p>
-      </li><li class="lieu" data-envie="musees" data-rayon="r35">
-        <p class="lieu-d">35 min</p>
-        <h3>Dinant</h3>
-        <p class="lieu-t">La citadelle, une croisière sur la Meuse et de nombreux musées.</p>
-        <p class="lieu-e">Musées et villages</p>
+        <div class="lieu-corps">
+          <p class="lieu-d">15 min</p>
+          <h4>Agimont Adventure</h4>
+          <p class="lieu-t">Paintball, airsoft et accrobranche.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="5" r="2"/></svg>Sport et plein air</p>
+        </div>
       </li>
-    </ul>
+      </ul>
+    </div><div class="lieux-groupe" data-groupe="r35">
+      <h3 class="lieux-groupe-titre"><span class="lg-point" aria-hidden="true"></span>De 20 à 35 minutes</h3>
+      <ul class="lieux-liste">
+      <li class="lieu lieu--photo" data-envie="nature" data-rayon="r35">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-foret-1168.webp" srcset="/assets/images/au-foret-480.webp 480w, /assets/images/au-foret-640.webp 640w, /assets/images/au-foret-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="lieu-corps">
+          <p class="lieu-d">20 min</p>
+          <h4>Haybes et les ardoisières</h4>
+          <p class="lieu-t">Dans un méandre de la Meuse, un circuit de 6 km sur les anciennes mines d’ardoise (descriptif au gîte).</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18C6 10 11 5 19 5c0 8-5 13-13 13z"/><path d="M6 18l8-8"/></svg>Nature</p>
+        </div>
+      </li><li class="lieu lieu--texte" data-envie="musees" data-rayon="r35">
+        <div class="lieu-corps">
+          <p class="lieu-d">20 min</p>
+          <h4>Le bunker de Brûly-de-Pesche</h4>
+          <p class="lieu-t">Le bunker où Hitler séjourna en juin 1940, et une exposition sur la guerre et la Résistance.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5M5 9v9M10 9v9M14 9v9M19 9v9M3 20h18"/></svg>Musées et villages</p>
+        </div>
+      </li><li class="lieu lieu--texte" data-envie="sport" data-rayon="r35">
+        <div class="lieu-corps">
+          <p class="lieu-d">20 min</p>
+          <h4>Terraltitude</h4>
+          <p class="lieu-t">À Fumay : accrobranche, tyrolienne et saut à l’élastique.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="5" r="2"/></svg>Sport et plein air</p>
+        </div>
+      </li><li class="lieu lieu--photo" data-envie="nature" data-rayon="r35">
+        <figure class="media lieu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/au-virelles-1168.webp" srcset="/assets/images/au-virelles-480.webp 480w, /assets/images/au-virelles-640.webp 640w, /assets/images/au-virelles-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 30vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="lieu-corps">
+          <p class="lieu-d">30 min</p>
+          <h4>L’étang de Virelles</h4>
+          <p class="lieu-t">Les oiseaux depuis les miradors et les cabanes, l’Aquascope ouvert toute l’année, et des balades en canoë sur réservation.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18C6 10 11 5 19 5c0 8-5 13-13 13z"/><path d="M6 18l8-8"/></svg>Nature</p>
+        </div>
+      </li><li class="lieu lieu--texte" data-envie="musees" data-rayon="r35">
+        <div class="lieu-corps">
+          <p class="lieu-d">30 min</p>
+          <h4>Rocroi</h4>
+          <p class="lieu-t">La cité en étoile de Vauban : fortifications en accès libre et musée des deux batailles.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5M5 9v9M10 9v9M14 9v9M19 9v9M3 20h18"/></svg>Musées et villages</p>
+        </div>
+      </li><li class="lieu lieu--texte" data-envie="sport" data-rayon="r35">
+        <div class="lieu-corps">
+          <p class="lieu-d">30 min</p>
+          <h4>Lacs de l’Eau d’Heure</h4>
+          <p class="lieu-t">Baignade, Natura Parc, accrobranche et tyrolienne.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="5" r="2"/></svg>Sport et plein air</p>
+        </div>
+      </li><li class="lieu lieu--texte" data-envie="musees" data-rayon="r35">
+        <div class="lieu-corps">
+          <p class="lieu-d">35 min</p>
+          <h4>Dinant</h4>
+          <p class="lieu-t">La citadelle, une croisière sur la Meuse et de nombreux musées.</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5M5 9v9M10 9v9M14 9v9M19 9v9M3 20h18"/></svg>Musées et villages</p>
+        </div>
+      </li>
+      </ul>
+    </div>
     <p class="lieux-vide" data-lieux-vide hidden>Aucun lieu pour ce choix : élargissez le rayon.</p>
   </div>
 </section>
@@ -339,6 +396,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="bande-fin conteneur" id="fin">
+  <figure class="media bande-fin-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/fin-promenade-480.webp" srcset="/assets/images/fin-promenade-320.webp 320w, /assets/images/fin-promenade-480.webp 480w" sizes="120px" alt="" width="480" height="480" loading="lazy" decoding="async">
+  </picture>
+</figure>
   <div>
     <h2 data-anime="lignes">La farde d’accueil vous attend au gîte</h2>
     <p data-anime>Nos plus belles promenades, les cartes, les adresses des réparateurs de vélos et de nos producteurs préférés.</p>

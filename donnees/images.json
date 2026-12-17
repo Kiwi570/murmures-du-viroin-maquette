@@ -156,13 +156,13 @@
   },
   "maison-chambre": {
     "nom": "maison-chambre",
-    "source": "recu/murmures-viroin-109.jpg",
+    "source": "recu/chambre-2-personnes-2.jpg",
     "role": "galerie",
-    "alt": "Une chambre de l'étage, lumineuse, avec deux fenêtres",
+    "alt": "Une chambre de l’étage, le lit fait et les lampes de chevet allumées",
     "grok": false,
     "mention": null,
-    "beaute": 3,
-    "empreinte": "dc4e7ad6c4ccee24",
+    "beaute": 4,
+    "empreinte": "c789a569b49ea062",
     "ratio": "4:5",
     "largeurs": [
       480,
@@ -170,44 +170,44 @@
       960
     ],
     "mobile": null,
-    "cadrage": "50% 75%",
+    "cadrage": "57% 62%",
     "sujet": {
-      "x": 17.2,
-      "y": 66.9,
-      "l": 66.2,
-      "h": 33
+      "x": 0,
+      "y": 2.5,
+      "l": 95.5,
+      "h": 93.8
     },
     "zones_calmes": [
       {
-        "cote": "gauche",
-        "score": 0.68,
-        "ton": "moyen"
-      },
-      {
         "cote": "haut",
-        "score": 0.53,
+        "score": 0.65,
         "ton": "moyen"
       },
       {
-        "cote": "bas",
-        "score": 0.35,
+        "cote": "gauche",
+        "score": 0.43,
         "ton": "moyen"
       },
       {
         "cote": "droite",
-        "score": 0.2,
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
         "ton": "moyen"
       }
     ],
     "zone_texte": null,
     "recadrage": {
-      "left": 547,
-      "top": 0,
-      "width": 1066,
-      "height": 1333,
+      "left": 0,
+      "top": 334,
+      "width": 1333,
+      "height": 1666,
       "source": [
-        2000,
-        1333
+        1333,
+        2000
       ]
     },
     "faible": false,
@@ -219,84 +219,12 @@
       "maison-chambre-960.webp"
     ],
     "poids": {
-      "maison-chambre-480.webp": 28510,
-      "maison-chambre-640.webp": 45566,
-      "maison-chambre-960.webp": 84472
+      "maison-chambre-480.webp": 14890,
+      "maison-chambre-640.webp": 24042,
+      "maison-chambre-960.webp": 48006
     },
-    "media": "c.media({ nom: 'maison-chambre', alt: \"Une chambre de l'étage, lumineuse, avec deux fenêtres\", cadrage: '50% 75%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
+    "media": "c.media({ nom: 'maison-chambre', alt: \"Une chambre de l’étage, le lit fait et les lampes de chevet allumées\", cadrage: '57% 62%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
     "photo_du_lieu": true
-  },
-  "maison-terrasse": {
-    "nom": "maison-terrasse",
-    "source": "recu/entree-arriere-terrasse-couverte.jpg",
-    "role": "galerie",
-    "alt": "La terrasse couverte à l'arrière de la maison, avec la vue sur le pont",
-    "grok": false,
-    "mention": null,
-    "beaute": 3,
-    "photo_du_lieu": true,
-    "empreinte": "f2f071a2e3868106",
-    "ratio": "3:4",
-    "largeurs": [
-      480,
-      640,
-      960
-    ],
-    "mobile": null,
-    "cadrage": "50% 34%",
-    "sujet": {
-      "x": 0,
-      "y": 0,
-      "l": 100,
-      "h": 95.5
-    },
-    "zones_calmes": [
-      {
-        "cote": "droite",
-        "score": 0.2,
-        "ton": "moyen"
-      },
-      {
-        "cote": "bas",
-        "score": 0.04,
-        "ton": "moyen"
-      },
-      {
-        "cote": "gauche",
-        "score": 0,
-        "ton": "moyen"
-      },
-      {
-        "cote": "haut",
-        "score": 0,
-        "ton": "moyen"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 160,
-      "top": 0,
-      "width": 1000,
-      "height": 1333,
-      "source": [
-        2000,
-        1333
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [],
-    "fichiers": [
-      "maison-terrasse-480.webp",
-      "maison-terrasse-640.webp",
-      "maison-terrasse-960.webp"
-    ],
-    "poids": {
-      "maison-terrasse-480.webp": 42772,
-      "maison-terrasse-640.webp": 66004,
-      "maison-terrasse-960.webp": 115838
-    },
-    "media": "c.media({ nom: 'maison-terrasse', alt: \"La terrasse couverte à l'arrière de la maison, avec la vue sur le pont\", cadrage: '50% 34%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
   },
   "mois-01": {
     "nom": "mois-01",
@@ -1223,13 +1151,13 @@
   },
   "pq-velo": {
     "nom": "pq-velo",
-    "source": "recu/vtt-collines-autour-treignes.jpg",
+    "source": "recu/murmures-viroin-85.jpg",
     "role": "carte-service",
-    "alt": "Un VTT posé contre un arbre dans la brume, sur les collines autour de Treignes",
+    "alt": "Une famille casquée, prête à partir à vélo devant une maison de brique",
     "grok": false,
     "mention": null,
     "beaute": 4,
-    "empreinte": "5413e2bdd9d6741c",
+    "empreinte": "1885af0d2b590017",
     "ratio": "4:5",
     "largeurs": [
       480,
@@ -1242,7 +1170,7 @@
       "x": 0,
       "y": 0,
       "l": 100,
-      "h": 100
+      "h": 95.8
     },
     "zones_calmes": [
       {
@@ -1263,12 +1191,12 @@
       {
         "cote": "bas",
         "score": 0,
-        "ton": "sombre"
+        "ton": "moyen"
       }
     ],
     "zone_texte": null,
     "recadrage": {
-      "left": 218,
+      "left": 166,
       "top": 0,
       "width": 768,
       "height": 960,
@@ -1288,11 +1216,11 @@
       "pq-velo-960.webp"
     ],
     "poids": {
-      "pq-velo-480.webp": 72850,
-      "pq-velo-640.webp": 119544,
-      "pq-velo-960.webp": 200264
+      "pq-velo-480.webp": 69488,
+      "pq-velo-640.webp": 110654,
+      "pq-velo-960.webp": 179666
     },
-    "media": "c.media({ nom: 'pq-velo', alt: \"Un VTT posé contre un arbre dans la brume, sur les collines autour de Treignes\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+    "media": "c.media({ nom: 'pq-velo', alt: \"Une famille casquée, prête à partir à vélo devant une maison de brique\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
   },
   "pq-rando": {
     "nom": "pq-rando",
@@ -2035,13 +1963,13 @@
   },
   "gite-douche": {
     "nom": "gite-douche",
-    "source": "recu/murmures-viroin-37.jpg",
+    "source": "recu/murmures-viroin-39.jpg",
     "role": "galerie",
-    "alt": "La douche pluie de la salle de bain",
+    "alt": "La salle de bain, son lavabo et son miroir rond",
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "cd75c1e51e36f2d2",
+    "empreinte": "5f22ec8d184d3c50",
     "ratio": "4:5",
     "largeurs": [
       480,
@@ -2049,39 +1977,39 @@
       960
     ],
     "mobile": null,
-    "cadrage": "44% 25%",
+    "cadrage": "56% 47%",
     "sujet": {
-      "x": 0,
-      "y": 0,
-      "l": 95.5,
-      "h": 78.8
+      "x": 4.5,
+      "y": 13.7,
+      "l": 90.9,
+      "h": 86.3
     },
     "zones_calmes": [
       {
-        "cote": "bas",
-        "score": 0.87,
-        "ton": "moyen"
-      },
-      {
-        "cote": "droite",
-        "score": 0.58,
+        "cote": "haut",
+        "score": 0.73,
         "ton": "moyen"
       },
       {
         "cote": "gauche",
-        "score": 0.5,
+        "score": 0.4,
         "ton": "moyen"
       },
       {
-        "cote": "haut",
-        "score": 0.31,
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
         "ton": "moyen"
       }
     ],
     "zone_texte": null,
     "recadrage": {
       "left": 0,
-      "top": 0,
+      "top": 334,
       "width": 1333,
       "height": 1666,
       "source": [
@@ -2098,155 +2026,11 @@
       "gite-douche-960.webp"
     ],
     "poids": {
-      "gite-douche-480.webp": 21246,
-      "gite-douche-640.webp": 32296,
-      "gite-douche-960.webp": 57644
+      "gite-douche-480.webp": 16606,
+      "gite-douche-640.webp": 24386,
+      "gite-douche-960.webp": 41076
     },
-    "media": "c.media({ nom: 'gite-douche', alt: \"La douche pluie de la salle de bain\", cadrage: '44% 25%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
-    "photo_du_lieu": true
-  },
-  "gite-jardin": {
-    "nom": "gite-jardin",
-    "source": "recu/murmures-viroin-7.jpg",
-    "role": "galerie",
-    "alt": "Le jardin clos par une barrière en châtaignier, la rivière derrière",
-    "grok": false,
-    "mention": null,
-    "beaute": 4,
-    "empreinte": "4885d39291f3b648",
-    "ratio": "3:2",
-    "largeurs": [
-      480,
-      640,
-      960
-    ],
-    "mobile": null,
-    "cadrage": "48% 50%",
-    "sujet": {
-      "x": 0,
-      "y": 4.5,
-      "l": 100,
-      "h": 90.9
-    },
-    "zones_calmes": [
-      {
-        "cote": "haut",
-        "score": 0.01,
-        "ton": "sombre"
-      },
-      {
-        "cote": "bas",
-        "score": 0.01,
-        "ton": "moyen"
-      },
-      {
-        "cote": "gauche",
-        "score": 0,
-        "ton": "moyen"
-      },
-      {
-        "cote": "droite",
-        "score": 0,
-        "ton": "moyen"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 0,
-      "top": 0,
-      "width": 2000,
-      "height": 1333,
-      "source": [
-        2000,
-        1333
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [],
-    "fichiers": [
-      "gite-jardin-480.webp",
-      "gite-jardin-640.webp",
-      "gite-jardin-960.webp"
-    ],
-    "poids": {
-      "gite-jardin-480.webp": 54110,
-      "gite-jardin-640.webp": 96654,
-      "gite-jardin-960.webp": 199138
-    },
-    "media": "c.media({ nom: 'gite-jardin', alt: \"Le jardin clos par une barrière en châtaignier, la rivière derrière\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })",
-    "photo_du_lieu": true
-  },
-  "gite-verger": {
-    "nom": "gite-verger",
-    "source": "recu/murmures-viroin-62.jpg",
-    "role": "galerie",
-    "alt": "Le verger au lever du soleil, le vieux pont à contre-jour",
-    "grok": false,
-    "mention": null,
-    "beaute": 4,
-    "empreinte": "98160031079670f8",
-    "ratio": "3:2",
-    "largeurs": [
-      480,
-      640,
-      960
-    ],
-    "mobile": null,
-    "cadrage": "45% 38%",
-    "sujet": {
-      "x": 3.1,
-      "y": 4.7,
-      "l": 96.9,
-      "h": 75.1
-    },
-    "zones_calmes": [
-      {
-        "cote": "bas",
-        "score": 0.27,
-        "ton": "sombre"
-      },
-      {
-        "cote": "gauche",
-        "score": 0.05,
-        "ton": "moyen"
-      },
-      {
-        "cote": "droite",
-        "score": 0.04,
-        "ton": "sombre"
-      },
-      {
-        "cote": "haut",
-        "score": 0,
-        "ton": "moyen"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 0,
-      "top": 0,
-      "width": 2000,
-      "height": 1333,
-      "source": [
-        2000,
-        1500
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [],
-    "fichiers": [
-      "gite-verger-480.webp",
-      "gite-verger-640.webp",
-      "gite-verger-960.webp"
-    ],
-    "poids": {
-      "gite-verger-480.webp": 45188,
-      "gite-verger-640.webp": 84230,
-      "gite-verger-960.webp": 191012
-    },
-    "media": "c.media({ nom: 'gite-verger', alt: \"Le verger au lever du soleil, le vieux pont à contre-jour\", cadrage: '45% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })",
+    "media": "c.media({ nom: 'gite-douche', alt: \"La salle de bain, son lavabo et son miroir rond\", cadrage: '56% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
     "photo_du_lieu": true
   },
   "gite-balcon": {
@@ -4117,5 +3901,433 @@
       "label-velo-320.webp": 10870
     },
     "media": "c.media({ nom: 'label-velo', alt: \"Label Bienvenue vélo\", sizes: '160px' })"
+  },
+  "maison-verger": {
+    "nom": "maison-verger",
+    "source": "recu/murmures-viroin-75.jpg",
+    "role": "galerie",
+    "alt": "Le verger au bord du Viroin : la grande table de pique-nique, le vieux pont et le clocher",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d9a3c186f41a6524",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 93.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 140,
+      "top": 0,
+      "width": 1600,
+      "height": 900,
+      "source": [
+        2000,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-verger-640.webp",
+      "maison-verger-960.webp",
+      "maison-verger-1280.webp"
+    ],
+    "poids": {
+      "maison-verger-640.webp": 59064,
+      "maison-verger-960.webp": 133946,
+      "maison-verger-1280.webp": 227726
+    },
+    "media": "c.media({ nom: 'maison-verger', alt: \"Le verger au bord du Viroin : la grande table de pique-nique, le vieux pont et le clocher\", cadrage: '50% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })",
+    "photo_du_lieu": true
+  },
+  "maison-table": {
+    "nom": "maison-table",
+    "source": "recu/murmures-viroin-35.jpg",
+    "role": "galerie",
+    "alt": "La table dressée pour le dîner, la vallée derrière la baie vitrée",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fcbc6785a8cc66c8",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 387,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-table-480.webp",
+      "maison-table-640.webp",
+      "maison-table-960.webp"
+    ],
+    "poids": {
+      "maison-table-480.webp": 22930,
+      "maison-table-640.webp": 32460,
+      "maison-table-960.webp": 53984
+    },
+    "media": "c.media({ nom: 'maison-table', alt: \"La table dressée pour le dîner, la vallée derrière la baie vitrée\", cadrage: '50% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "apied-village": {
+    "nom": "apied-village",
+    "source": "recu/murmures-viroin-107.jpg",
+    "role": "galerie",
+    "alt": "Le vieux pont de Treignes et l’église, à deux pas du gîte",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9d8a8666d25e9bbb",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "54% 35%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 91.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 33,
+      "top": 0,
+      "width": 1967,
+      "height": 1475,
+      "source": [
+        2000,
+        1475
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "apied-village-480.webp",
+      "apied-village-640.webp",
+      "apied-village-960.webp"
+    ],
+    "poids": {
+      "apied-village-480.webp": 32240,
+      "apied-village-640.webp": 55148,
+      "apied-village-960.webp": 113054
+    },
+    "media": "c.media({ nom: 'apied-village', alt: \"Le vieux pont de Treignes et l’église, à deux pas du gîte\", cadrage: '54% 35%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })",
+    "lieu_reel": "Treignes"
+  },
+  "dehors-jardin": {
+    "nom": "dehors-jardin",
+    "source": "recu/murmures-viroin-54.jpg",
+    "role": "galerie",
+    "alt": "Le jardin clos et sa barrière, la rivière et le vieux pont derrière",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "58abeecb4348fa40",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 33%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-jardin-480.webp",
+      "dehors-jardin-640.webp",
+      "dehors-jardin-960.webp"
+    ],
+    "poids": {
+      "dehors-jardin-480.webp": 27730,
+      "dehors-jardin-640.webp": 50858,
+      "dehors-jardin-960.webp": 113250
+    },
+    "media": "c.media({ nom: 'dehors-jardin', alt: \"Le jardin clos et sa barrière, la rivière et le vieux pont derrière\", cadrage: '49% 33%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })",
+    "photo_du_lieu": true
+  },
+  "dehors-pomme": {
+    "nom": "dehors-pomme",
+    "source": "recu/pommier-pres-viroin-gite.jpg",
+    "role": "galerie",
+    "alt": "Une pomme du verger, au-dessus du Viroin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7421df04d74adcc9",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "58% 48%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-pomme-480.webp",
+      "dehors-pomme-640.webp",
+      "dehors-pomme-960.webp"
+    ],
+    "poids": {
+      "dehors-pomme-480.webp": 25058,
+      "dehors-pomme-640.webp": 37252,
+      "dehors-pomme-960.webp": 61114
+    },
+    "media": "c.media({ nom: 'dehors-pomme', alt: \"Une pomme du verger, au-dessus du Viroin\", cadrage: '58% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })",
+    "photo_du_lieu": true
+  },
+  "fin-promenade": {
+    "nom": "fin-promenade",
+    "source": "recu/murmures-viroin-76.jpg",
+    "role": "galerie",
+    "alt": "Une maman et son enfant en promenade sur un chemin de prairie",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e5c860cd1434d474",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      480
+    ],
+    "mobile": null,
+    "cadrage": "50% 39%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 250,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "fin-promenade-320.webp",
+      "fin-promenade-480.webp"
+    ],
+    "poids": {
+      "fin-promenade-320.webp": 18072,
+      "fin-promenade-480.webp": 39508
+    },
+    "media": "c.media({ nom: 'fin-promenade', alt: \"Une maman et son enfant en promenade sur un chemin de prairie\", cadrage: '50% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
   }
 }

@@ -1,11 +1,19 @@
 /* Autour du gîte : ouverture « grand titre puis bandeau », les lieux filtrables par distance et par envie (filtres gardés
    dans l'adresse), le train à vapeur (sa vapeur), le terroir, une bande de fin. Distances telles que le site du client les donne. */
-import { html } from '../../outils/gabarit.mjs';
+import { html, brut } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'autour', fichier: 'autour-du-gite', imagePartage: 'autour-ouverture-1280.webp' };
 
 const ENVIES = { nature: 'Nature', musees: 'Musées et villages', sport: 'Sport et plein air', terroir: 'Terroir' };
 const RAYONS = { pied: 'À pied', r15: '15 min et moins', r35: 'Jusqu’à 35 min' };
+const GROUPES = { pied: 'Depuis la porte du gîte', r15: 'À 15 minutes et moins', r35: 'De 20 à 35 minutes' };
+/* Pictogramme de chaque envie (cartes sans photo). */
+const ICONES = {
+  nature: '<path d="M6 18C6 10 11 5 19 5c0 8-5 13-13 13z"/><path d="M6 18l8-8"/>',
+  musees: '<path d="M3 9l9-5 9 5M5 9v9M10 9v9M14 9v9M19 9v9M3 20h18"/>',
+  sport: '<path d="M3 19l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="5" r="2"/>',
+  terroir: '<path d="M12 21V8M12 8c-3 0-5-2-5-5 3 0 5 2 5 5zm0 0c3 0 5-2 5-5-3 0-5 2-5 5zm0 6c-3 0-5-2-5-5 3 0 5 2 5 5zm0 0c3 0 5-2 5-5-3 0-5 2-5 5z"/>',
+};
 
 /* rayon : pied (moins de 3 km), r15 (15 min et moins), r35 (jusqu'à 35 min). */
 const LIEUX = [
@@ -79,17 +87,22 @@ export default (c) => html`
       <div class="filtres-rangee"><button type="button" class="filtre" data-filtre-rayon="" aria-pressed="true">${T.tous}</button>${Object.entries(RAYONS).map(([k, v]) => html`<button type="button" class="filtre" data-filtre-rayon="${k}" aria-pressed="false">${v}</button>`)}</div>
     </div>
   </div>
-  <div class="lieux-corps">
+  <div class="lieux-corps" data-lieux>
     <span class="sentier" data-effet="sentier" aria-hidden="true"></span>
-    <ul class="lieux-liste" data-lieux>
-      ${LIEUX.map((l) => html`<li class="lieu${l.photo ? ' lieu--photo' : ''}" data-envie="${l.e}" data-rayon="${l.r}">
-        ${l.photo ? c.media({ nom: l.photo, alt: '', classe: 'lieu-media', sizes: '(max-width: 760px) 90vw, 30vw' }) : ''}
-        <p class="lieu-d">${l.d}</p>
-        <h3>${l.nom}</h3>
-        <p class="lieu-t">${l.t}</p>
-        <p class="lieu-e">${ENVIES[l.e]}</p>
+    ${Object.entries(GROUPES).map(([r, titre]) => html`<div class="lieux-groupe" data-groupe="${r}">
+      <h3 class="lieux-groupe-titre"><span class="lg-point" aria-hidden="true"></span>${titre}</h3>
+      <ul class="lieux-liste">
+      ${LIEUX.filter((l) => l.r === r).map((l) => html`<li class="lieu${l.photo ? ' lieu--photo' : ' lieu--texte'}" data-envie="${l.e}" data-rayon="${l.r}">
+        ${l.photo ? c.media({ nom: l.photo, alt: '', classe: 'lieu-media', sizes: '(max-width: 760px) 40vw, 30vw' }) : ''}
+        <div class="lieu-corps">
+          <p class="lieu-d">${l.d}</p>
+          <h4>${l.nom}</h4>
+          <p class="lieu-t">${l.t}</p>
+          <p class="lieu-e"><svg class="lieu-ico" viewBox="0 0 24 24" aria-hidden="true">${brut(ICONES[l.e])}</svg>${ENVIES[l.e]}</p>
+        </div>
       </li>`)}
-    </ul>
+      </ul>
+    </div>`)}
     <p class="lieux-vide" data-lieux-vide hidden>${T.aucun}</p>
   </div>
 </section>
@@ -120,6 +133,7 @@ export default (c) => html`
 </section>
 
 <section class="bande-fin conteneur" id="fin">
+  ${c.media({ nom: 'fin-promenade', alt: '', classe: 'bande-fin-media', sizes: '120px', attrs: 'data-anime="rideau"' })}
   <div>
     <h2 data-anime="lignes">${T.fin.titre}</h2>
     <p data-anime>${T.fin.texte}</p>

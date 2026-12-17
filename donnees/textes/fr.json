@@ -1,134 +1,137 @@
 {
- "commun": {
-  "navigation": "Navigation principale",
-  "menu": "Menu",
-  "fermer": "Fermer",
-  "langueAutre": "Autre langue",
-  "actionEntete": "Demander vos dates",
-  "appeler": "Appeler",
-  "sommaire": "Le site",
-  "labels": "Labels",
-  "retourHaut": "Retour en haut",
-  "maquette": "Maquette de démonstration : les formulaires et le calendrier sont simulés, rien n’est envoyé.",
-  "mentions": "Mentions légales",
-  "confidentialite": "Politique de confidentialité",
-  "aCompleter": "à compléter",
-  "evitement": "Aller au contenu",
-  "mentionIa": "Illustration générée",
-  "pause": "Pause",
-  "lecture": "Lecture",
-  "introLigne": "Gîte au bord du Viroin · Treignes",
-  "labelEpis": "Gîte de Wallonie, classé trois épis",
-  "labelVelo": "Label Bienvenue vélo",
-  "piedTexte": "Un gîte de 9 personnes au bord du Viroin, dans le parc naturel Viroin-Hermeton."
- },
- "pages": {
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Demander vos dates",
+    "appeler": "Appeler",
+    "sommaire": "Le site",
+    "labels": "Labels",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : les formulaires et le calendrier sont simulés, rien n’est envoyé.",
+    "mentions": "Mentions légales",
+    "confidentialite": "Politique de confidentialité",
+    "aCompleter": "à compléter",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Gîte au bord du Viroin · Treignes",
+    "labelEpis": "Gîte de Wallonie, classé trois épis",
+    "labelVelo": "Label Bienvenue vélo",
+    "piedTexte": "Un gîte de 9 personnes au bord du Viroin, dans le parc naturel Viroin-Hermeton."
+  },
+  "pages": {
+    "404": {
+      "titre": "Page introuvable · Les Murmures du Viroin",
+      "description": "Cette page n’existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    },
+    "accueil": {
+      "titre": "Les Murmures du Viroin · gîte au bord de l’eau à Treignes",
+      "description": "Gîte rural de 9 personnes à Treignes, au bord du Viroin, dans le parc naturel Viroin-Hermeton. Verger jusqu’à la rivière, vieux pont, forêt.",
+      "nav": "Accueil",
+      "partageAlt": "Le verger du gîte et le vieux pont de Treignes",
+      "accroche": "Un gîte lumineux au bord du Viroin"
+    },
+    "le-gite": {
+      "titre": "Le gîte · Les Murmures du Viroin",
+      "description": "La maison pièce par pièce : deux chambres, 9 couchages, poêle à bois, deux terrasses couvertes, jardin clos et verger au bord de l’eau.",
+      "nav": "Le gîte",
+      "partageAlt": "La terrasse couverte du gîte, avec la vue sur le pont",
+      "accroche": "La maison, pièce par pièce"
+    },
+    "tarifs": {
+      "titre": "Tarifs et réservation · Les Murmures du Viroin",
+      "description": "Saisons, prix du week-end, semaines d’été, suppléments, conditions et demande de séjour.",
+      "nav": "Tarifs et réservation",
+      "partageAlt": "La table de la salle à manger du gîte, devant la baie vitrée",
+      "accroche": "Week-end dès 240 €"
+    },
+    "autour": {
+      "titre": "Autour du gîte · Les Murmures du Viroin",
+      "description": "À pied, à vélo, en voiture : nature, musées, activités et producteurs autour de Treignes, avec les distances depuis le gîte.",
+      "nav": "Autour du gîte",
+      "partageAlt": "La vallée du Viroin vue des hauteurs",
+      "accroche": "Tout ce qui est à portée"
+    },
+    "contact": {
+      "titre": "Contact et accès · Les Murmures du Viroin",
+      "description": "28 rue du Ternia à Treignes : accès par la E411 ou la N5, téléphone, e-mail et commerces à deux pas.",
+      "nav": "Contact",
+      "partageAlt": "Les Murmures du Viroin, contact et accès",
+      "accroche": "Venir au gîte"
+    }
+  },
   "accueil": {
-   "titre": "Les Murmures du Viroin · gîte au bord de l’eau à Treignes",
-   "description": "Gîte rural de 9 personnes à Treignes, au bord du Viroin, dans le parc naturel Viroin-Hermeton. Verger jusqu’à la rivière, vieux pont, forêt.",
-   "nav": "Accueil",
-   "partageAlt": "Le verger du gîte et le vieux pont de Treignes",
-   "accroche": "Un gîte lumineux au bord du Viroin"
+    "ouv": {
+      "sur": "Treignes · parc naturel Viroin-Hermeton",
+      "titre": "Un gîte lumineux au bord du Viroin",
+      "texte": "Une maison de brique, un verger qui descend jusqu’à l’eau, le vieux pont sous les fenêtres. Jusqu’à 9 personnes.",
+      "action": "Demander vos dates",
+      "voir": "Voir la maison"
+    },
+    "maison": {
+      "titre": "Une maison les pieds dans le verger",
+      "texte": "Achetée en 2018, rénovée à l’été 2019 avec des meubles de seconde main : un salon avec poêle à bois, une grande salle à manger, deux chambres à l’étage, deux terrasses couvertes et un garage pour les vélos.",
+      "lien": "Visiter le gîte pièce par pièce",
+      "c1": "personnes au plus",
+      "c2": "chambres à l’étage",
+      "c3": "couchages, plus un lit bébé",
+      "c4": "terrasses couvertes",
+      "lits": "Où chacun dort"
+    },
+    "annee": {
+      "sur": "L’année au bord de l’eau",
+      "titre": "Chaque saison a son charme. Tournez la roue.",
+      "aide": "Faites tourner la roue ou touchez un mois.",
+      "autour": "Autour, ce mois-là",
+      "demande": "Demander mes dates en {mois}",
+      "haute": "Haute",
+      "moyenne": "Moyenne",
+      "basse": "Basse",
+      "legende": "Saisons",
+      "photo": "Photo prise au gîte ou autour",
+      "region": "Roue des douze mois",
+      "indice": "Glissez ou touchez un mois",
+      "retour": "Revenir à"
+    },
+    "pourqui": {
+      "titre": "Pensé pour vous, quoi que vous veniez faire",
+      "texte": "Tout est sur place, prêté ou rangé au garage.",
+      "liste": "Cinq façons de venir au gîte"
+    },
+    "apied": {
+      "titre": "Tout le village à deux pas",
+      "texte": "Garez la voiture : le reste se fait à pied.",
+      "lien": "Tout ce qui est autour du gîte"
+    },
+    "hotes": {
+      "titre": "Une famille installée dans la vallée depuis plus de vingt ans",
+      "texte": "Nous avons acheté la maison en 2018 et l’avons rénovée pendant l’été 2019, à notre façon : mobilier de seconde main, chaudière à pellets, savons solides bio, produits d’entretien écologiques et une farde d’accueil pleine de nos promenades et de nos producteurs préférés.",
+      "f1": "Nous découvrons la vallée",
+      "f2": "Nous achetons la maison",
+      "f3": "Rénovation pendant l’été",
+      "f4": "Vous êtes les bienvenus",
+      "a1": "il y a plus de 20 ans",
+      "a2": "2018",
+      "a3": "2019",
+      "a4": "aujourd’hui"
+    },
+    "appel": {
+      "titre": "Le Viroin vous attend",
+      "texte": "Dites-nous vos dates : nous vous répondons avec le prix et les disponibilités.",
+      "action": "Demander vos dates",
+      "ou": "ou appelez le"
+    }
   },
-  "le-gite": {
-   "titre": "Le gîte · Les Murmures du Viroin",
-   "description": "La maison pièce par pièce : deux chambres, 9 couchages, poêle à bois, deux terrasses couvertes, jardin clos et verger au bord de l’eau.",
-   "nav": "Le gîte",
-   "partageAlt": "La terrasse couverte du gîte, avec la vue sur le pont",
-   "accroche": "La maison, pièce par pièce"
-  },
-  "tarifs": {
-   "titre": "Tarifs et réservation · Les Murmures du Viroin",
-   "description": "Saisons, prix du week-end, semaines d’été, suppléments, conditions et demande de séjour.",
-   "nav": "Tarifs et réservation",
-   "partageAlt": "La table de la salle à manger du gîte, devant la baie vitrée",
-   "accroche": "Week-end dès 240 €"
-  },
-  "autour": {
-   "titre": "Autour du gîte · Les Murmures du Viroin",
-   "description": "À pied, à vélo, en voiture : nature, musées, activités et producteurs autour de Treignes, avec les distances depuis le gîte.",
-   "nav": "Autour du gîte",
-   "partageAlt": "La vallée du Viroin vue des hauteurs",
-   "accroche": "Tout ce qui est à portée"
-  },
-  "contact": {
-   "titre": "Contact et accès · Les Murmures du Viroin",
-   "description": "28 rue du Ternia à Treignes : accès par la E411 ou la N5, téléphone, e-mail et commerces à deux pas.",
-   "nav": "Contact",
-   "partageAlt": "Les Murmures du Viroin, contact et accès",
-   "accroche": "Venir au gîte"
-  },
-  "404": {
-   "titre": "Page introuvable · Les Murmures du Viroin",
-   "description": "Cette page n’existe pas ou plus.",
-   "nav": "Page introuvable",
-   "partageAlt": "Page introuvable",
-   "accroche": "Page introuvable"
+  "introuvable": {
+    "titre": "Ce sentier ne mène nulle part",
+    "texte": "La page que vous cherchez n’existe pas ou plus. Le gîte, lui, est toujours au bord de l’eau.",
+    "retour": "Retour à l’accueil",
+    "gite": "Voir le gîte"
   }
- },
- "accueil": {
-  "ouv": {
-   "sur": "Treignes · parc naturel Viroin-Hermeton",
-   "titre": "Un gîte lumineux au bord du Viroin",
-   "texte": "Une maison de brique, un verger qui descend jusqu’à l’eau, le vieux pont sous les fenêtres. Jusqu’à 9 personnes.",
-   "action": "Demander vos dates",
-   "voir": "Voir la maison"
-  },
-  "maison": {
-   "titre": "Une maison les pieds dans le verger",
-   "texte": "Achetée en 2018, rénovée à l’été 2019 avec des meubles de seconde main : un salon avec poêle à bois, une grande salle à manger, deux chambres à l’étage, deux terrasses couvertes et un garage pour les vélos.",
-   "lien": "Visiter le gîte pièce par pièce",
-   "c1": "personnes au plus",
-   "c2": "chambres à l’étage",
-   "c3": "couchages, plus un lit bébé",
-   "c4": "terrasses couvertes",
-   "lits": "Où chacun dort"
-  },
-  "annee": {
-   "sur": "L’année au bord de l’eau",
-   "titre": "Chaque saison a son charme. Tournez la roue.",
-   "aide": "Faites tourner la roue ou touchez un mois.",
-   "autour": "Autour, ce mois-là",
-   "demande": "Demander mes dates en {mois}",
-   "haute": "Haute",
-   "moyenne": "Moyenne",
-   "basse": "Basse",
-   "legende": "Saisons",
-   "photo": "Photo prise au gîte ou autour",
-   "region": "Roue des douze mois"
-  },
-  "pourqui": {
-   "titre": "Pensé pour vous, quoi que vous veniez faire",
-   "texte": "Tout est sur place, prêté ou rangé au garage."
-  },
-  "apied": {
-   "titre": "Tout le village à deux pas",
-   "texte": "Garez la voiture : le reste se fait à pied.",
-   "lien": "Tout ce qui est autour du gîte"
-  },
-  "hotes": {
-   "titre": "Une famille installée dans la vallée depuis plus de vingt ans",
-   "texte": "Nous avons acheté la maison en 2018 et l’avons rénovée pendant l’été 2019, à notre façon : mobilier de seconde main, chaudière à pellets, savons solides bio, produits d’entretien écologiques et une farde d’accueil pleine de nos promenades et de nos producteurs préférés.",
-   "f1": "Nous découvrons la vallée",
-   "f2": "Nous achetons la maison",
-   "f3": "Rénovation pendant l’été",
-   "f4": "Vous êtes les bienvenus",
-   "a1": "il y a plus de 20 ans",
-   "a2": "2018",
-   "a3": "2019",
-   "a4": "aujourd’hui"
-  },
-  "appel": {
-   "titre": "Le Viroin vous attend",
-   "texte": "Dites-nous vos dates : nous vous répondons avec le prix et les disponibilités.",
-   "action": "Demander vos dates",
-   "ou": "ou appelez le"
-  }
- },
- "introuvable": {
-  "titre": "Ce sentier ne mène nulle part",
-  "texte": "La page que vous cherchez n’existe pas ou plus. Le gîte, lui, est toujours au bord de l’eau.",
-  "retour": "Retour à l’accueil",
-  "gite": "Voir le gîte"
- }
 }

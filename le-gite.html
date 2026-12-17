@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/petrona-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/nunito-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Petrona';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Petrona secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBFAF7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -147,9 +147,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 data-anime="lignes">À l’étage, deux chambres et la douche pluie</h2>
       <p data-anime>Quatre lits boxspring de 90 × 200 cm, que l’on rapproche ou que l’on écarte, un lit superposé et une salle de bain avec douche pluie et WC.</p>
       <figure class="lits-rap" data-effet="lits-rapproches" aria-hidden="true">
-        <div class="lr-scene"><span class="lr-lit"></span><span class="lr-lit"></span></div>
-        <p class="lr-etiquette lr-etiquette--simples">Deux lits simples</p>
-        <p class="lr-etiquette lr-etiquette--double">Un lit double</p>
+        <svg class="lr-plan" viewBox="0 0 320 200">
+          <rect class="lr-tapis" x="58" y="120" width="204" height="70" rx="6"/>
+          <g class="lr-chevet"><rect x="26" y="24" width="28" height="28" rx="4"/><circle class="lr-lampe" cx="40" cy="38" r="7"/></g>
+          <g class="lr-chevet"><rect x="266" y="24" width="28" height="28" rx="4"/><circle class="lr-lampe" cx="280" cy="38" r="7"/></g>
+          <g class="lr-lit"><rect class="lr-cadre" x="72" y="20" width="72" height="160" rx="6"/><rect class="lr-oreiller" x="80" y="28" width="56" height="24" rx="8"/><rect class="lr-drap" x="72" y="64" width="72" height="116" rx="4"/><path class="lr-pli" d="M72 78h72"/></g>
+          <g class="lr-lit"><rect class="lr-cadre" x="176" y="20" width="72" height="160" rx="6"/><rect class="lr-oreiller" x="184" y="28" width="56" height="24" rx="8"/><rect class="lr-drap lr-drap--2" x="176" y="64" width="72" height="116" rx="4"/><path class="lr-pli" d="M176 78h72"/></g>
+          <g class="lr-couette"><rect x="86" y="62" width="148" height="120" rx="5"/><path d="M86 78h148"/></g>
+        </svg>
+        <p class="lr-etiquette lr-etiquette--simples">Deux lits simples · 90 × 200 cm</p>
+        <p class="lr-etiquette lr-etiquette--double">Un lit double · 180 × 200 cm</p>
       </figure>
       <p class="lr-legende" data-anime>Les lits de 90 se rapprochent ou s’écartent, selon qui dort là.</p>
       <ul class="total" data-anime="cascade"><li><b>8</b> couchages pour adultes ou enfants</li><li><b>+ 1</b> lit bébé</li><li><b>= 9</b> personnes au plus</li></ul>
@@ -165,7 +172,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure><div><h3>Chambre familiale</h3><p>Deux lits de 90 × 200 cm et un lit superposé de 90 × 200 cm.</p></div></li><li class="chambre"><figure class="media chambre-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/gite-douche-960.webp" srcset="/assets/images/gite-douche-480.webp 480w, /assets/images/gite-douche-640.webp 640w, /assets/images/gite-douche-960.webp 960w" sizes="(max-width: 760px) 90vw, 24vw" alt="La douche pluie de la salle de bain" width="960" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/gite-douche-960.webp" srcset="/assets/images/gite-douche-480.webp 480w, /assets/images/gite-douche-640.webp 640w, /assets/images/gite-douche-960.webp 960w" sizes="(max-width: 760px) 90vw, 24vw" alt="La salle de bain, son lavabo et son miroir rond" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure><div><h3>Salle de bain</h3><p>Douche pluie et WC. Savon et shampoing solides bio fournis.</p></div></li>
     </ul>
@@ -181,12 +188,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="dehors-photos">
       <figure class="media dehors-p1" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/gite-verger-960.webp" srcset="/assets/images/gite-verger-480.webp 480w, /assets/images/gite-verger-640.webp 640w, /assets/images/gite-verger-960.webp 960w" sizes="(max-width: 760px) 90vw, 40vw" alt="Le verger au lever du soleil, le vieux pont à contre-jour" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/dehors-jardin-960.webp" srcset="/assets/images/dehors-jardin-480.webp 480w, /assets/images/dehors-jardin-640.webp 640w, /assets/images/dehors-jardin-960.webp 960w" sizes="(max-width: 760px) 90vw, 40vw" alt="Le jardin clos et sa barrière, la rivière et le vieux pont derrière" width="960" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
       <figure class="media dehors-p2" data-anime="rideau" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/gite-jardin-960.webp" srcset="/assets/images/gite-jardin-480.webp 480w, /assets/images/gite-jardin-640.webp 640w, /assets/images/gite-jardin-960.webp 960w" sizes="(max-width: 760px) 70vw, 26vw" alt="Le jardin clos par une barrière en châtaignier, la rivière derrière" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/dehors-pomme-960.webp" srcset="/assets/images/dehors-pomme-480.webp 480w, /assets/images/dehors-pomme-640.webp 640w, /assets/images/dehors-pomme-960.webp 960w" sizes="(max-width: 760px) 50vw, 20vw" alt="Une pomme du verger, au-dessus du Viroin" width="960" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
     </div>
@@ -197,41 +204,54 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <h2 data-anime="lignes">Tout est déjà là</h2>
     <p data-anime>Il ne reste qu’à apporter un sac de couchage pour le lit de voyage.</p>
   </div>
-  <div class="equip-grille" data-anime="cascade">
-    <div class="equip-col"><h3>Cuisine</h3><ul><li>Senseo, bouilloire, cuit-vapeur</li><li>Mixeur, appareil à croque-monsieur</li><li>Raclette Tefal pour 8 personnes</li><li>Huile, sel, poivre et épices de base</li></ul></div><div class="equip-col"><h3>Pour les petits</h3><ul><li>Lit de voyage, chaise haute, petit pot</li><li>Baignoire et siège de bain, matelas à langer</li><li>Chauffe-biberon, Babycook, vaisselle adaptée</li><li>Barrières d’escalier, cache-prises</li></ul></div><div class="equip-col"><h3>Détente</h3><ul><li>Jeux de société pour tous les âges, puzzles</li><li>Train en bois, balancelle, football</li><li>Livres pour enfants, lecteur DVD</li><li>Wifi et télévision</li></ul></div><div class="equip-col"><h3>Pratique</h3><ul><li>Lave-linge et sèche-linge</li><li>Trousse de secours, tire-tique</li><li>Produits d’entretien bio, tri des déchets</li><li>Sac isotherme et panier pour les courses</li></ul></div>
+  <div class="equip-grille" data-anime="cascade" data-effet="dessins">
+    <div class="equip-col"><svg class="equip-picto" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 18h28v12a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6z" pathLength="1"/><path d="M4 18h36" pathLength="1"/><path d="M16 13c0-3 2-3 2-6M22 13c0-3 2-3 2-6M28 13c0-3 2-3 2-6" pathLength="1"/></svg><h3>Cuisine</h3><ul><li>Senseo, bouilloire, cuit-vapeur</li><li>Mixeur, appareil à croque-monsieur</li><li>Raclette Tefal pour 8 personnes</li><li>Huile, sel, poivre et épices de base</li></ul></div><div class="equip-col"><svg class="equip-picto" viewBox="0 0 44 44" aria-hidden="true"><path d="M17 15h10v19a5 5 0 0 1-10 0z" pathLength="1"/><path d="M19 15v-4a3 3 0 0 1 6 0v4" pathLength="1"/><path d="M17 22h4M17 28h4" pathLength="1"/></svg><h3>Pour les petits</h3><ul><li>Lit de voyage, chaise haute, petit pot</li><li>Baignoire et siège de bain, matelas à langer</li><li>Chauffe-biberon, Babycook, vaisselle adaptée</li><li>Barrières d’escalier, cache-prises</li></ul></div><div class="equip-col"><svg class="equip-picto" viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="8" width="28" height="28" rx="6" pathLength="1"/><path d="M16 16h.01M22 22h.01M28 28h.01M28 16h.01M16 28h.01" pathLength="1"/></svg><h3>Détente</h3><ul><li>Jeux de société pour tous les âges, puzzles</li><li>Train en bois, balancelle, football</li><li>Livres pour enfants, lecteur DVD</li><li>Wifi et télévision</li></ul></div><div class="equip-col"><svg class="equip-picto" viewBox="0 0 44 44" aria-hidden="true"><rect x="9" y="6" width="26" height="32" rx="4" pathLength="1"/><path d="M9 13h26M13 9.5h4" pathLength="1"/><circle cx="22" cy="25" r="7" pathLength="1"/></svg><h3>Pratique</h3><ul><li>Lave-linge et sèche-linge</li><li>Trousse de secours, tire-tique</li><li>Produits d’entretien bio, tri des déchets</li><li>Sac isotherme et panier pour les courses</li></ul></div>
   </div>
 </section>
 <section class="galerie-gite conteneur" id="galerie">
   <h2 data-anime="lignes">Quelques regards de plus</h2>
+  <p class="galerie-aide" data-anime>Touchez une photo pour l’agrandir.</p>
   <ul class="galerie-grille" data-anime="cascade">
-    <li><figure class="media galerie-media" style="--cadrage:50% 50%">
+    <li><a class="galerie-lien" href="/assets/images/gite-hall-960.webp" data-agrandir data-alt="Le hall d’entrée lumineux" aria-label="Agrandir : Le hall d’entrée lumineux"><figure class="media galerie-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/gite-hall-960.webp" srcset="/assets/images/gite-hall-480.webp 480w, /assets/images/gite-hall-640.webp 640w, /assets/images/gite-hall-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Le hall d’entrée lumineux" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure></li><li><figure class="media galerie-media" style="--cadrage:50% 50%">
+</figure><span class="galerie-loupe" aria-hidden="true"></span></a></li><li><a class="galerie-lien" href="/assets/images/gite-fenetre-960.webp" data-agrandir data-alt="Une fenêtre ouverte sur la vallée" aria-label="Agrandir : Une fenêtre ouverte sur la vallée"><figure class="media galerie-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/gite-fenetre-960.webp" srcset="/assets/images/gite-fenetre-480.webp 480w, /assets/images/gite-fenetre-640.webp 640w, /assets/images/gite-fenetre-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Une fenêtre ouverte sur la vallée" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure></li><li><figure class="media galerie-media" style="--cadrage:50% 50%">
+</figure><span class="galerie-loupe" aria-hidden="true"></span></a></li><li><a class="galerie-lien" href="/assets/images/gite-tarte-960.webp" data-agrandir data-alt="Une tarte et une théière sur la table" aria-label="Agrandir : Une tarte et une théière sur la table"><figure class="media galerie-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/gite-tarte-960.webp" srcset="/assets/images/gite-tarte-480.webp 480w, /assets/images/gite-tarte-640.webp 640w, /assets/images/gite-tarte-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Une tarte et une théière sur la table" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure></li><li><figure class="media galerie-media" style="--cadrage:50% 50%">
+</figure><span class="galerie-loupe" aria-hidden="true"></span></a></li><li><a class="galerie-lien" href="/assets/images/gite-jeux-1280.webp" data-agrandir data-alt="L’armoire des jeux de société" aria-label="Agrandir : L’armoire des jeux de société"><figure class="media galerie-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/gite-jeux-1280.webp" srcset="/assets/images/gite-jeux-480.webp 480w, /assets/images/gite-jeux-640.webp 640w, /assets/images/gite-jeux-1280.webp 1280w" sizes="(max-width: 760px) 50vw, 30vw" alt="L’armoire des jeux de société" width="1280" height="853" loading="lazy" decoding="async">
   </picture>
-</figure></li><li><figure class="media galerie-media" style="--cadrage:50% 50%">
+</figure><span class="galerie-loupe" aria-hidden="true"></span></a></li><li><a class="galerie-lien" href="/assets/images/gite-train-1280.webp" data-agrandir data-alt="Le circuit de train en bois" aria-label="Agrandir : Le circuit de train en bois"><figure class="media galerie-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/gite-train-1280.webp" srcset="/assets/images/gite-train-480.webp 480w, /assets/images/gite-train-640.webp 640w, /assets/images/gite-train-1280.webp 1280w" sizes="(max-width: 760px) 50vw, 30vw" alt="Le circuit de train en bois" width="1280" height="853" loading="lazy" decoding="async">
   </picture>
-</figure></li><li><figure class="media galerie-media" style="--cadrage:50% 50%">
+</figure><span class="galerie-loupe" aria-hidden="true"></span></a></li><li><a class="galerie-lien" href="/assets/images/gite-balcon-960.webp" data-agrandir data-alt="La vue du balcon sur le jardin et la rivière" aria-label="Agrandir : La vue du balcon sur le jardin et la rivière"><figure class="media galerie-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/gite-balcon-960.webp" srcset="/assets/images/gite-balcon-480.webp 480w, /assets/images/gite-balcon-640.webp 640w, /assets/images/gite-balcon-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="La vue du balcon sur le jardin et la rivière" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure></li>
+</figure><span class="galerie-loupe" aria-hidden="true"></span></a></li>
   </ul>
+  <dialog class="visionneuse" data-visionneuse autofocus aria-label="Quelques regards de plus">
+    <figure class="v-figure"><img alt="Le hall d’entrée lumineux" src="/assets/images/gite-hall-960.webp" loading="lazy" decoding="async"><figcaption class="v-legende" data-v-legende></figcaption></figure>
+    <p class="v-compte" data-v-compte></p>
+    <button type="button" class="v-btn v-prec" data-v-prec aria-label="Photo précédente">←</button>
+    <button type="button" class="v-btn v-suiv" data-v-suiv aria-label="Photo suivante">→</button>
+    <button type="button" class="v-btn v-fermer" data-v-fermer aria-label="Fermer">×</button>
+  </dialog>
 </section>
 <section class="bande-fin conteneur" id="fin">
+  <figure class="media bande-fin-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/appel-mobile-640.webp 640w, /assets/images/appel-mobile-1080.webp 1080w" sizes="120px">
+    <img src="/assets/images/appel-1280.webp" srcset="/assets/images/appel-640.webp 640w, /assets/images/appel-1280.webp 1280w, /assets/images/appel-1920.webp 1920w" sizes="120px" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
   <div>
     <h2 data-anime="lignes">Les dates vous tentent ?</h2>
     <p data-anime>Week-end dès 240 €, charges comprises.</p>
